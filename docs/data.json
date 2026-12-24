@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:03:33.014410+00:00",
+ "generated": "2026-12-24T08:10:56.997752+00:00",
  "sections": {
   "national": [
    {
@@ -44,26 +44,6 @@
       "source": "El País",
       "title": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
       "link": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html"
-     }
-    ]
-   },
-   {
-    "title": "‘Puedes verlo todo’: ¿Y si Nathan Fielder nos está engañando?",
-    "summary": "Los últimos 34 días antes de entrar en prisión de Elizabeth Holmes, la fundadora de Theranos se convierten en un juego entre realidad, ficción y manipulación",
-    "source": "El País",
-    "link": "https://elpais.com/podcasts/la-culturra/2026-12-24/puedes-verlo-todo-y-si-nathan-fielder-nos-esta-enganando.html",
-    "why": "Elegimos El País porque incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia usa un tono más sensacionalista. ABC aporta menos detalle.",
-    "covered_by": 3,
-    "others": [
-     {
-      "source": "ABC",
-      "title": "Todo lo que tienes que saber antes de ver 'Puedes verlo todo'",
-      "link": "https://www.abc.es/cultura/libros/saber-ver-puedes-verlo-20261224010658-nt.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Así es ‘Puedes verlo todo’, el documental más revolucionario del año",
-      "link": "https://www.lavanguardia.com/cultura/cine/20261224/11713876/nathan-fielder-cuela-cama-elizabeth-holmes-puedes-verlo.html"
      }
     ]
    },
@@ -129,6 +109,21 @@
       "source": "La Vanguardia",
       "title": "La corbata de Labordeta",
       "link": "https://www.lavanguardia.com/opinion/20261224/11715762/corbata-labordeta.html"
+     }
+    ]
+   },
+   {
+    "title": "‘Puedes verlo todo’: ¿Y si Nathan Fielder nos está engañando?",
+    "summary": "Los últimos 34 días antes de entrar en prisión de Elizabeth Holmes, la fundadora de Theranos se convierten en un juego entre realidad, ficción y manipulación",
+    "source": "El País",
+    "link": "https://elpais.com/podcasts/la-culturra/2026-12-24/puedes-verlo-todo-y-si-nathan-fielder-nos-esta-enganando.html",
+    "why": "Elegimos El País porque incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia usa un tono más sensacionalista.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "Así es ‘Puedes verlo todo’, el documental más revolucionario del año",
+      "link": "https://www.lavanguardia.com/cultura/cine/20261224/11713876/nathan-fielder-cuela-cama-elizabeth-holmes-puedes-verlo.html"
      }
     ]
    },
@@ -208,6 +203,24 @@
     ]
    },
    {
+    "title": "Comprueba el documento con todos los premios",
+    "summary": "Ya se conoce la lista completa con todos los números premiados del Sorteo Extraordinario de la Lotería de Navidad 2026 . Los niños de San Ildefonso cantaron durante la mañana de el martes 22 de diciembre las combinaciones ganadoras y provocaron en España una lluvia de millones .Consulta todos los premios de la Lotería de Navidad 2026 que te pueden tocar y no olvides revisar tu décimo para comproba",
+    "source": "ABC",
+    "link": "https://www.abc.es/loteria-de-navidad/comprobar-loteria-navidad-2026-consulta-numeros-premiados-20261224050000-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Cristina Pedroche, ¿embarazada de nuevo?",
+    "summary": "La semana que viene, concretamente el próximo 28 de diciembre, se cumplen dos años desde que Cristina Pedroche y Dabiz Muñoz anunciasen que esperaban su segundo hijo. Lo hicieron a través de un vídeo publicado en sus respectivas cuentas de Instagram, en el que se les podía ver esperando el resultado de un test de embarazo, que termina siendo positivo. Un anuncio que en un principio hizo dudar a mu",
+    "source": "ABC",
+    "link": "https://www.abc.es/gente/cristina-pedroche-embarazada-nuevo-20261224084946-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
     "title": "Nochebuena sin lluvias, pero con nieblas “densas” y fuertes rachas de viento",
     "summary": "Durante este jueves predominará una situación anticiclónica de estabilidad en gran parte del país Se busca ave del año 2027: las tres candidatas que aspiran a este reconocimiento La Nochebuena transcurrirá sin sobresaltos , en lo que al tiempo se refiere. Predominará el anticiclón en la península y Baleares, con cielos poco nubosos y ausencia de precipitaciones, de acuerdo con la previsión de la A",
     "source": "elDiario.es",
@@ -215,27 +228,129 @@
     "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "others": []
-   },
-   {
-    "title": "Vicente Vallés, 63 años: «Tenemos la costumbre de hacer dos viajes fuera de España. Uno en verano y otro en Navidad»",
-    "summary": "La Navidad se puede celebrar de muchas maneras, ya que cada persona tiene sus propias costumbres y preferencias. Mientras algunos optan por quedarse en casa y disfrutar de estas fechas en compañía de sus familiares, otros aprovechan las vacaciones para hacer una escapada .Esta segunda opción es la favorita de Vicente Vallés . Y es que visitar otras ciudades del mundo es una oportunidad para conoce",
-    "source": "ABC",
-    "link": "https://www.abc.es/gente/vicente-valles-anos-costumbre-dos-viajes-espana-20261224081211-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Raphael: «Desayuno un yogur o una porción de leche desnatada con cereales y una tostada»",
-    "summary": "Raphael vuelve a colarse este jueves de Nochebuena en los hogares españoles de la mano de TVE. A sus 83 años, el cantante de Linares protagoniza 'Yo sigo siendo aquel', un especial musical en el que repasa sus más de seis décadas de trayectoria acompañado de artistas de la talla de David Bisbal, Ana Belén o Melendi.Pero llegar a esa edad con una carrera todavía activa no es algo habitual. Menos aú",
-    "source": "ABC",
-    "link": "https://www.abc.es/gente/rapahel-anos-desayuno-yogur-porcion-leche-desnatada-20261224160000-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
    }
   ],
   "local": [
+   {
+    "title": "El Barcelona renueva el contrato de Marc Bernal hasta 2031",
+    "summary": "El Barcelona renueva el contrato de Marc Bernal hasta 2031 سانا",
+    "source": "سانا",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53clV1VjlKcUdLY09EZHdDbFBicEJoNGVCRi1JTWZ2a3dXRVFtWkQzbjRjNU1Zdmc5ZHhTM0pVSTJmYWlZRXpEag?oc=5",
+    "why": "Elegimos سانا porque incluye datos concretos, tiene un titular claro y sobrio. FOX Deportes, El Imparcial - Diario liberal e independiente, COPE aportan menos detalle.",
+    "covered_by": 4,
+    "others": [
+     {
+      "source": "FOX Deportes",
+      "title": "Marc Bernal renueva su contrato con el Barcelona",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmd4VU5tdjl4a0VERkpzZDBVaWxiSkRCaGo3OFVvVmdlYVpFdHdBS2U4MzVURzZYT3F1YU44X0FVbmdhTzNNN1JlN2JpM0RtMFc2NUtycEw4dWFFSlRHUkx3QW1SczVGZVZyUDJDZ2FvLXJmVjlaa0RxTEI3TjVxLUxiT2tqZXdJVThuMVg3SzV3T3M?oc=5"
+     },
+     {
+      "source": "El Imparcial - Diario liberal e independiente",
+      "title": "El Barcelona renueva a Bernal",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMUZXRVhsUHl6Nl9qSmpZUFFyeko5ZXpHNkpzMk1UeUV5VVppRHAyeEZKVjAxS2Q5ZkYyRzROR0JkY0dxaE45TUwycDF3NUVxbjE0U1ZKVF8tOUpBaXB3T3c0VnNsNVFkVnloTERiUWxxWkJNa25jRXlrV3FZLUp2UU5pOFhIY2hwUUFoOW55d1k1RTZNR0FHSWswM0s?oc=5"
+     },
+     {
+      "source": "COPE",
+      "title": "El Barcelona renueva a Marc Bernal",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUZtWlktMDRJelRYLXkzeFhWRjRZZDRLQzVmSXdTUUFDNXFIQm1sRFBUNlVFTXJoYndSdmZTZDhfV0pzSHBFeTk0TUtLSFdlMG1melJ1cDN5SVdCdEwzblBRNnRKRGY0SERLelJRSUc0aDJSdEFDdkFjX1Q2T3hVN0xrLWF1d3FTV2ZGbHUzMHc4SHpLZ09ielI0dVZWZERLVUxNc0hVamJLd9IBrwFBVV95cUxPTGk0b013c00tdUNrWXh0QWxLRW5XaE45UFhrc2VIXy1IN094VGt2RkdwNmM2cFpEbGU3N0FMZGlJcjQtcUVzVDY0WWlFTkpoT0pBMVIwcjlVX2RtOWVYTGdhaFF5cEpFNE1jWEdPcmVvSlBiR29Qa2pPaWFERExFZ2dEazhWbmVmUW1HRjFzU2dCWXRTMWZySzhFbjhCa1F2VVBXOGw3ZmRHb1hWWGtV?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "La oposición reprueba al concejal de Cultura de Barcelona, Xavier Marcé, por la polémica de la residencia literaria en castellano",
+    "summary": "La oposición reprueba al concejal de Cultura de Barcelona, Xavier Marcé, por la polémica de la residencia literaria en castellano La Razón",
+    "source": "La Razón",
+    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRW84MTVuM0dJN2QzVHBZNnE0allZdWpKdlMzeHJHTlljN0JDUUlBQVlmMnpqMTVqTF9GQ0RuT2o5MVZaclJWZXd2cW1ENzFBbF9CUXdyOFZmZTlvNFNJNGs4Sl9SME1MM1JCQ0h5REZoOGVDNjZrLV9xdFZmVGVwRjVTdVljV3VvdEdVNGxMdGI2Y1NFbzBIWTFQZ3pEakpBVGxrcXNOV3lyMExSRnJKN1dXTzg2U1EwU2dPTVY0dXdxcWZKX21GNTd2dG5qRHlmRTMyZ2tGckNxVGd4ZlFTMXJMWC1SUXNVc1VOanNoUDNfYl9rdVAtaDhlTy00UdIBkgJBVV95cUxOVk94VHZlUHlOSC1HUHpiM0NWQjE3MTVpUy0tZFdHdGY5V3N6ZkFuY2FYcEZFSnFEbDVmM3hrdENkN2ZoOWd4TzBwX21QeG14RGJRTUZKM1M5RXVvcUtHRXJyRGhNeGJCZDJJaDdNVE01SGdvdlkwWlk0TUVUYnJuaGZpeW1fQnlsRmV1S0llZVpXWjhaZ2tCWnZqbndZY3REc3BrZVhnMGFmNy00dXFtektJRnpVbFNSQUNhMW92RjVoRU5VOWhIcElDV0YyOWYxMUkyVHduTDRwR3h4MUJoenhqMXVVT0lha2p3Z2tVMF9PVnJLVEhKVnRTRFRtY3Y3dHpGQ2pNRGFHSkozR3Q0T0tn?oc=5",
+    "why": "Elegimos La Razón porque fue la versión mejor valorada según nuestros criterios.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "EL PAÍS",
+      "title": "El pleno de Barcelona pide la dimisión de Xavier Marcé por la residencia literaria ‘Narrar Barcelona’",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUUkwOGYwS3JyQ21Pekljc3NPU3VIcERYWkZ4aGVJM0piRnBSb3MwUUxGektncFFlSjVSWkdNTlc0Z2gyYVJSdTRZd0lrc2l6WXk4MGJ0VkxxU3F4RHplWkhlRlR2Mk5URDVscTJIU25RTjNhdkZpRzNFOXdNeXRVaG1zakMwdWlVZkEtcDJ3bEpBbGhHS3AtVEVUazRoUjgzNkpDcTB3bjhuVmtScEtVM2N1ZnI1WkctejdCUGRBNVRnRFdKUmtXQVVGSmlEYW9ycjIxWHU4OUZOTmtLS3Q0ZUJsa2duQdIB-gFBVV95cUxOcmhTVklqUVF3VGdCUjU1Njc5Qkd3T2F0LTFVVjR3cFYzcWFaNlAtTjNhVXlHMnhiaGFlek9kRUZkYWFpZVZhN2xBU1FHRzY0eTd0RHhiSnhlRDVQOUZBOUtnQ1VLYnU5UFZxdWR6ckhvcGVGdlMwam5nSmxxM2J1al9TaEl0ZXNTZ0JUUExNLXBsQU9GMy1JOEk1ZUo4NEV3QS1XTzFvSkd1SDliUXI4ZUxRQWJVOGc1aE8zWkNFR1VsQU5sbDNPVEpXY1Fab09jNWtQMHNyZ1lkb1BoMVh1enNOMTRjekp3cHRQQi0tTEZaV0p2NFRTNG1R?oc=5"
+     },
+     {
+      "source": "El Periódico",
+      "title": "El pleno de Barcelona reprueba a Collboni y exige la dimisión de Xavier Marcé por conceder \"a dedo\" la residencia 'Narrar Barcelona'",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUFLTUN4T2xlN0ZyYl9POHZRSkhIYklmUUlHRnZwdWp6UHBtZmJ4cC02dnQ5UWVEOHVLTVdRUmZFd2JDaDA0MHM5SUdzMzY3TkgzVHBiN0tqYXV4enlKcmJUMm1uTXdIYXNwajExM3YzSEdjREFvTVlQTjVoX25VSl9lMjQtZjlUT2FGcEhBWl9QRUpmUFZUaHZGUERPYl9zS1Q00gGjAUFVX3lxTFA4dGNaV0FwT2dEMTdPLTVPMnlRNkd1TXhQNU5fYURkMWNSV1R4Zmw0WFlaTGpqa3g4aVdMejhtWHZYVmI3ZzhHcDJxWjJ6dEZCdTgyaFRZVFY5LXZTemdiR0pEck5sUVZDWUdBSmJsdzkwNXo3Z0otaEI2RFRhYkUzcFlIQmZBQ1ItSE12ekxJUlhXaWRpZWJRcHp5eFhocVJCeHc?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "Cayetana Álvarez de Toledo, la presidenta que va ser candidata per Barcelona",
+    "summary": "Cayetana Álvarez de Toledo (PP) ha estat investida aquest dimecres presidenta del Congrés dels Diputats. Com a resultat de les eleccions generals del 29 de novembre, Álvarez de Toledo presidirà una mesa amb majoria absoluta del PP i Vox. Se la considera una representant de l’ala més dura del PP i ha tingut enfrontaments públics […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/politica/cayetana-alvarez-de-toledo-presidenta-congres-candidata-barcelona/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "Ara",
+      "title": "Cayetana Álvarez de Toledo votant.",
+      "link": "https://www.ara.cat/politica/cayetana-alvarez-toledo-ja-nova-presidenta-congres_1_5952113.html"
+     }
+    ]
+   },
+   {
+    "title": "Un agent de la Guàrdia Urbana de Barcelona, en una imatge d'arxiu",
+    "summary": "Per comprar les 22 pistoles Taser que l’equip de govern municipal volia adquirir per a la Guàrdia Urbana, l’Ajuntament de Barcelona necessitava primer un reglament que en regulés l’ús. Aquest dimecres el consistori ha aprovat definitivament aquesta normativa que fixa el marc jurídic i operatiu d’aquesta arma –que el govern municipal considera a mig camí entre la porra extensible i l’arma de foc–, ",
+    "source": "Ara",
+    "link": "https://www.ara.cat/societat/barcelona/barcelona-ja-pot-comprar-pistoles-taser-guardia-urbana_1_5952188.html",
+    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Razón aporta menos detalle.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "La Razón",
+      "title": "La Guardia Urbana de Barcelona se arma con tásers",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTdnWmwxallvb0dCMGowVWhFeGJVYnNlUHRFdnBwTWJ3UC10c2l0LTY5YlcycC1WM00tTDRGc1pkVWZ5N241TWJuRXE1R1h3NmM1OUxDT0s0a3Vldmd2dThQUU54N1Rjc3JGMkd0ZzR3N2d5VUFrb0xfb0plRDZiQVJYSTlIVDVsbW9wZG1hQW0tbjRSNVQwanBVelNWd0xjSlFkTmk3c1FSUdIBvgFBVV95cUxNWGpfemdIX0x4NnB4NWwxOEpkMWF6RjZOWDRSQW5yeDRRWVJvc1Uwc1ptdEdfTnRaUTRoRFRrSTBUa0c5Q1dmTmJsUkx3WlJqMmJOcURneGdLUUxhOWpkdURKVVJva2cweTZnckZQeW9ZT3RjSlVZTjYwZUp4S1RXLXpTczFsTkwwZ2ZPbzBRMVhFQW9TeU5XVVQ1TVdkQ0x5WnRSYlNUcWxDNENESTlRVm93S0c2czhtUlV2TjZn?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "Copa Nadal, Concierto de San Esteban o el musical del Super3: los planes del fin de semana",
+    "summary": "Copa Nadal, Concierto de San Esteban o el musical del Super3: los planes del fin de semana The New Barcelona Post",
+    "source": "The New Barcelona Post",
+    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlQ1R2ltaFNhZ1B1YmdaeTM5R2RlMmtTeUNmdWo0VU80aUhMMDM0Z2FfamNqREctSW1ULVVIQ0RHcFJpNExFc1Rhc3dZNWY2VlVBbG9QN3FTQ1NNblpleVVXbThPY3ZPOTM3b3dweGVCVmJvWUh4OFNqSkZlOXMyekNHXzEzX3BSMlJqMllBVDVfd0pRUWRSajZBNXY?oc=5",
+    "why": "Elegimos The New Barcelona Post porque incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "Los mejores planes para hacer en Barcelona este fin de semana",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGJVZkxoTG1Oak55SkVxb05ZTUZBQlhmcGJSOUlsRVBsMHZ0dFc2NmZJVXZadjdQYUtwRF9Ed040WWFZUV9FQy1VSTR5cEFTSUIxTUZqTF9TTnZJejVYZms4YWxGT09TbVQxQXVhTTNWYU9XZHZvWVFvVzNxZWQ4Z3NCZ0VKMXhTZVIzRWhqUTc2aW5zVDEyR9IBngFBVV95cUxQMHVaV0w1OTd5dHJ4Z3NTRkdGTkNTLWdpMGxlYVRlbUVlblV3N1RVT1NsVUFTVGpBV1JrcnRxem9tU0ZMZzJJLUhNUi1xcTN0dk1XUUpuelVqbEhxR3BReWVPOXJIX05LYmxROWtNbjFaWk9VRFJGZmx4MUViZllTY09MRFRNbE13TFVxT2o1b09MUXlsSjY4YWVXcDBIZw?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "Barcelona, predicción unánime para ganar LaLiga en 2027… ¿y Champions?",
+    "summary": "Barcelona, predicción unánime para ganar LaLiga en 2027… ¿y Champions? ESPN Argentina",
+    "source": "ESPN Argentina",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT3doMDdwNzJod1czb3AtVHdJcW1CckN6bi1EdEZOaUxjeENaeGphSUJKd0NLTlY4SWhIQ0xHcW93ODU5b0hTWERkLVNqSlYyc3Fodko0MXh6U2xKM2NGWlpzS2xZMXlXNHJ1TnRnYk9zWE9lTVNuNllVMnJiaDVpMG5VZDA4U3FmV2pCQ1AxSUluaDdCMHJ5OHNKWWNxUXVGU1JKS2FFVlNsX1Y4bTVPYXN1SUhEZw?oc=5",
+    "why": "Elegimos ESPN Argentina porque incluye datos concretos, tiene un titular claro y sobrio. ESPN Deportes aporta menos detalle.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "ESPN Deportes",
+      "title": "Barcelona, predicción unánime para ganar LaLiga en 2027… ¿y Champions?",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ1BrX2QtRDRheEx5cHZOcldHMVk5bC1XQS1PczlLMGlNX25sTlJWZDAtcDRFamZjRVhhSkpLN0VPVExhLUhOMWtXWjBMYkVRWk95UXltaGVGa01na096OXNhQi1rb2dEZHNPdXdXdnpmdWx6T1lKY3BmdEd1RXB0MmN1SHJCNDh3QkFSRkpjWUNOVVlSaDdsejhnUG1jaXNOQWpFbnBLVk5UaGFiQXZUMFU4R0RRR3NGOFZWemVn?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "Barcelona dispara el IBI a pisos turísticos pero la medida caerá al derogarse el decreto Maricarmen",
+    "summary": "El pleno municipal también aprueba, con más recorrido, incrementar de manera gradual la tasa a los cruceristas de escala para llegar a los 24 euros diarios en el 2030",
+    "source": "La Vanguardia Barcelona",
+    "link": "https://www.lavanguardia.com/local/barcelona/20261223/11715700/barcelona-dispara-ibi-pisos-turisticos-medida-caera-derogarse-decreto-maricarmen.html",
+    "why": "Elegimos La Vanguardia Barcelona porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "Barcelona dispara el IBI a pisos turísticos pero la medida caerá al derogarse el decreto Maricarmen",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUDZROG9xX0hzOHdJR013NWpxY21pR2t2Nl9Ic3BXYXFwUTZfMkVWOTBxaWtTRTdYMDRTY3ViZmtzakxuY3VrTmt2WTZlaVZ0LXQxbDJKQms1a01OemVaN0cxZjhYZWpydktSUzhQQlVueVRvRWcteTlSc2theXJkc1NDN0Q3RGlod3VVSnByWnJLUUlZU3o2RVNLZHpzZWtTQ1BwSHlLcnVOd1FMNjc1RElYRGxqalRjS3NVaEtPVDhxckxralJySHV1djA2ajVVVFZxWV9Qam13Z0NneTB6aGlB0gHnAUFVX3lxTE95Z3ZpMVA5TGVZZmRfQkF4YmRhYVd1SlJ5YkpjMXFhVFJPcFY4NlF5UXpkVExCRlhDRWh2LVFEcGdQZFh3eDhGdkY3b3l2WmtRWHNLQjUxRHpsM19uRHVDVDN6dGtZdGRuaWUzcHEyWjZ2Rm1vc0RBOEdhNy04RmM1dWJXdUhXdzVfY2hpOGVlcXpTUWk4dDZOWlVQckNMVzhJczlYTWIxUXB2eDVveTdmeXZLcWZhQmY3emdpT2twRWdRMEdyRmlleDVNM3QtZUFtWWo2MzFfU3Y5SktrVG5CQjBVLW1qRQ?oc=5"
+     }
+    ]
+   },
    {
     "title": "El pessebre més desenfadat de Barcelona torna per 16è any consecutiu a La Casa dels Entremesos",
     "summary": "La Casa dels Entremesos acull, un any més per aquestes dates, el pessebre més desenfadat de tota la ciutat. Combina dues tradicions, la imatgeria festiva i popular de Barcelona i el pessebre. L’Associació de Pessebristes de Ciutat Vella el va començar a fer el 2010 i, en cada edició, recrea escenes diferents amb uns personatges […]",
@@ -251,6 +366,15 @@
     "source": "Betevé",
     "link": "https://beteve.cat/agenda/mercats-del-cap-de-setmana-barcelona/",
     "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Un dels episodis d'inundacions del 2026, a la part més propera al riu, de Cornellà de Llobregat",
+    "summary": "El risc d’inundació és “generalitzat” a tot Catalunya. És la conclusió de Protecció Civil a partir de les noves dades actualitzades de l’Agència Catalana de l’Aigua (ACA), que estimen que prop d’un milió de persones viuen en zones inundables, 300.000 més respecte a les últimes xifres. Aquest increment de població, a més, “és especialment en grans nuclis urbans de l’àmbit metropolità”, com el Baix ",
+    "source": "Ara",
+    "link": "https://www.ara.cat/societat/medi-ambient/milio-catalans-viuen-zones-risc-d-inundacio_1_5952918.html",
+    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "others": []
    },
@@ -291,92 +415,15 @@
     "others": []
    },
    {
-    "title": "Una escultura de Jaume Plensa de 15 metres aterrarà a la Zona Franca de Barcelona al gener",
-    "summary": "Al bell mig de la Zona Franca, en un entorn industrial i ple d’activitat logística, baixant pel carrer A i abans d’arribar al 3 s’aixecarà una nova escultura del Jaume Plensa. Segons ha pogut saber betevé, serà una peça artística de 15 metres d’alçària que donarà la benvinguda al districte DFactory, que és el centre […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/economia/escultura-jaume-plensa-15-metres-zona-franca/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Un detingut i un ferit per arma blanca en una baralla per un robatori al port de Barcelona",
-    "summary": "(ACN) Un home ha estat detingut i un altre ha resultat ferit per arma blanca arran d’una baralla originada per un intent de robatori. La disputa s’ha iniciat després que el jove detingut, de 18 anys, intentés robar diferents objectes a la persona ferida al moll d’Espanya, al port de Barcelona, segons ha avançat El […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/societat/detingut-ferit-arma-blanca-baralla-robatori-port-barcelona/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Cayetana Álvarez de Toledo, la presidenta que va ser candidata per Barcelona",
-    "summary": "Cayetana Álvarez de Toledo (PP) ha estat investida aquest dimecres presidenta del Congrés dels Diputats. Com a resultat de les eleccions generals del 29 de novembre, Álvarez de Toledo presidirà una mesa amb majoria absoluta del PP i Vox. Se la considera una representant de l’ala més dura del PP i ha tingut enfrontaments públics […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/politica/cayetana-alvarez-de-toledo-presidenta-congres-candidata-barcelona/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "El restaurant que cuina més de 15.000 arrossos l’any a tocar de la Sagrada Família",
-    "summary": "“Ens sentim la resistència entre pokes i crestes argentines”. El 2021 “encara amb restriccions per la pandèmia” el Gonzalo Riviere va aixecar la persiana de La Bendita (Sardenya, 321), un restaurant situat a pocs metres del temple de la Sagrada Família. Una ubicació que, tot i que a priori pot semblar fantàstica per atraure públic, […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/estils-de-vida/restaurant-cuina-15000-arrossos-any-sagrada-familia/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "La línia de bus de Montjuïc estrena el primer vehicle elèctric amb una capacitat de 125 passatgers",
-    "summary": "El primer autobús elèctric de gran capacitat de TMB ja circula des d’aquest dimecres a la línia 150, la que recorre la muntanya de Montjuïc. El vehicle articulat, de 18 metres de llarg, destaca perquè té una capacitat per a 125 passatgers, la xifra més elevada de passatge que pot acollir actualment la flota elèctrica […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/mobilitat/linia-bus-montjuic-primer-vehicle-electric-capacitat-125-passatgers/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Perpetio, la IA que fa que els records familiars no morin",
-    "summary": "Només cal pitjar un botó per començar a parlar amb Perpetio, una intel·ligència artificial que guia la conversa per recórrer la infància, la joventut i l’edat adulta de la persona que hi parla. L’objectiu és preservar-ne els records i per això els enregistra, i ho resumeix tot al final del dia. Es tracta d’un projecte […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/ciencia-i-tecnologia/perpetio-ia-preservar-records-familiars-no-morin/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Què fer a Barcelona? Agenda d’activitats actualitzada per a avui, demà i més dies",
-    "summary": "Quant al WordPress Vols saber què pots fer a Barcelona avui, demà o aquest mes? L’Agenda de Barcelona et posa al dia de les propostes culturals. Et fem una llista d’activitats i plans molts diversos, amb propostes, algunes de gratuïtes, per fer en família, el cap de setmana, a l’aire lliure, concerts, espectacles, exposicions i […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/agenda/que-fer-a-barcelona/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Quins supermercats obren a Barcelona el 24 i 25 de desembre? I la resta de festius de Nadal?",
-    "summary": "Si has de fer les últimes compres per als àpats de Nadal, és important que consultis els horaris dels supermercats abans de sortir de casa. El 24 de desembre, vigília de Nadal, les principals cadenes obren, però moltes avancen l’hora de tancament. El 25 de desembre, dia de Nadal, la majoria dels establiments estan tancats. […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/economia/supermercats-oberts-barcelona-nadal-horaris-desembre-gener/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "La terminal T2 de El Prat se somete a un lavado de cara millonario: así cambiará el aeropuerto",
-    "summary": "La terminal más antigua del aeropuerto de Barcelona-El Prat afrontará una nueva remodelación con obras que se prolongarán durante 20 meses",
-    "source": "La Vanguardia Barcelona",
-    "link": "https://www.lavanguardia.com/elllobregat/sociedad/20261223/11715214/terminal-t2-prat-somete-lavado-cara-millonario-asi-cambiara-aeropuerto.html",
-    "why": "Elegimos La Vanguardia Barcelona porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Una persona camina pel carrer Khresxàtyk, a Kíiv, Ucraïna, durant l'alto el foc nadalenc acordat entre Ucraïna i Rússia,",
+    "summary": "La treva nadalenca pactada entre Rússia i Ucraïna des de dimecres a les 23h de Kíiv fins divendres a la mateixa hora s’està respectant. La calma ha arribat després que Moscou aprofités les últimes hores abans de l’entrada en vigor de l’alto el foc per bombardejar la capital, i les ciutats de Dnipró i Zaporíjia , amb un balanç de 15 morts arreu del país.",
+    "source": "Ara",
+    "link": "https://www.ara.cat/internacional/europa/entra-vigor-treva-nadalenca-48-hores-russia-ucraina_1_5952917.html",
+    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "others": []
    }
   ]
  },
- "errors": [
-  "RTVE: HTTP Error 404: Not Found",
-  "El Punt Avui: not well-formed (invalid token): line 17, column 88",
-  "Diari de Mataró: <urlopen error [Errno -2] Name or service not known>",
-  "El Maresme: <urlopen error timed out>"
- ]
+ "errors": []
 }
