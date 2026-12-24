@@ -213,7 +213,7 @@ def explain(best, why, others):
     return txt
 
 
-def build_section(items, now, limit):
+def build_section(items, now, limit=None):
     groups = cluster(items)
     stories = []
     for g in groups:
@@ -230,8 +230,6 @@ def build_section(items, now, limit):
                         "image": photo and photo["image"], "image_source": photo and photo["source"],
                         "others": [{"source": o["source"], "title": o["title"], "link": o["link"]} for o in others]})
     stories.sort(key=lambda s: -s["rank"])
-    for s in stories:
-        del s["rank"]
     return stories[:limit]
 
 
@@ -248,26 +246,51 @@ def split_foreign(national, international):
     return [i for i in national if not FOREIGN_URL.match(i["link"])], international + extra
 
 
+def story_similarity(stories):
+    """Función que compara dos noticias por su posición en la lista."""
+    vecs = [vec(s) for s in stories]
+    df = Counter(w for v in vecs for w in v)
+    idf = {w: math.log((len(stories) + 1) / (c + 0.5)) + 1 for w, c in df.items()}
+    return lambda i, j: cosine(vecs[i], vecs[j], idf)
+
+
+def absorb(story, twin):
+    """Suma a `story` los medios de `twin`, que cuenta la misma noticia en otra sección."""
+    have = {story["source"]} | {o["source"] for o in story["others"]}
+    new = [o for o in [{k: twin[k] for k in ("source", "title", "link")}] + twin["others"] if o["source"] not in have]
+    story["others"] = story["others"] + new
+    story["covered_by"] += len(new)
+    story["rank"] += 3 * len(new)
+
+
+def separate(national, international, threshold=0.38):
+    """Deja cada noticia solo en la sección donde la cubren más medios."""
+    pool, n = national + international, len(national)
+    similar, gone = story_similarity(pool), set()
+    for i in range(n):
+        for j in range(n, len(pool)):
+            if i in gone:
+                break
+            if j not in gone and similar(i, j) >= threshold:
+                win, lose = (i, j) if pool[i]["covered_by"] > pool[j]["covered_by"] else (j, i)
+                absorb(pool[win], pool[lose])
+                gone.add(lose)
+    keep = lambda idx: sorted((pool[i] for i in idx if i not in gone), key=lambda s: -s["rank"])
+    return keep(range(n)), keep(range(n, len(pool)))
+
+
 def build_front(sections, threshold=0.38):
     """Portada: lo más cubierto de cada sección, sin repetir la misma noticia."""
     pool = [{**s, "section": name} for name in FRONT_QUOTA for s in sections.get(name, [])]
-    vecs = [vec(s) for s in pool]
-    df = Counter(w for v in vecs for w in v)
-    idf = {w: math.log((len(pool) + 1) / (c + 0.5)) + 1 for w, c in df.items()}
+    similar = story_similarity(pool)
     left, chosen = dict(FRONT_QUOTA), []
     for i in sorted(range(len(pool)), key=lambda i: -pool[i]["covered_by"]):
-        s = pool[i]
-        twin = next((j for j in chosen if pool[j]["section"] != s["section"]
-                     and cosine(vecs[i], vecs[j], idf) >= threshold), None)
+        name = pool[i]["section"]
+        twin = next((j for j in chosen if pool[j]["section"] != name and similar(i, j) >= threshold), None)
         if twin is not None:
-            # misma noticia en dos secciones: se queda una, con los medios de ambas
-            t = pool[twin]
-            have = {t["source"]} | {o["source"] for o in t["others"]}
-            mine = [{k: s[k] for k in ("source", "title", "link")}] + s["others"]
-            t["others"] = t["others"] + [o for o in mine if o["source"] not in have]
-            t["covered_by"] = len(t["others"]) + 1
-        elif left[s["section"]] > 0:
-            left[s["section"]] -= 1
+            absorb(pool[twin], pool[i])
+        elif left[name] > 0:
+            left[name] -= 1
             chosen.append(i)
     return sorted((pool[i] for i in chosen), key=lambda s: -s["covered_by"])
 
@@ -301,9 +324,12 @@ def main():
         items[name], errs = collect(cfg[name], now)
         out["errors"] += errs
     items["national"], items["international"] = split_foreign(items["national"], items["international"])
-    for name in items:
-        out["sections"][name] = build_section(items[name], now, 15)
+    stories = {name: build_section(items[name], now) for name in items}
+    stories["national"], stories["international"] = separate(stories["national"], stories["international"])
+    out["sections"] = {name: s[:15] for name, s in stories.items()}
     out["sections"]["front"] = build_front(out["sections"])
+    for s in (s for section in out["sections"].values() for s in section):
+        del s["rank"]
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "data.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     for e in out["errors"]:

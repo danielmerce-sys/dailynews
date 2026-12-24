@@ -61,7 +61,7 @@ class T(unittest.TestCase):
 
     def test_front_mixes_sections_without_repeats(self):
         def s(title, n, src="A"):
-            return {"title": title, "summary": "", "source": src, "link": "http://x/" + title, "covered_by": n,
+            return {"title": title, "summary": "", "source": src, "link": "http://x/" + title, "covered_by": n, "rank": n * 3,
                     "others": [{"source": f"{src}{k}", "title": title, "link": "http://y"} for k in range(n - 1)]}
         words = "uno dos tres cuatro cinco seis siete ocho nueve diez".split()
         front = build.build_front({
@@ -72,6 +72,15 @@ class T(unittest.TestCase):
         self.assertEqual({x["section"] for x in front}, {"national", "international", "local"})
         self.assertEqual(sum("Terremoto" in x["title"] for x in front), 1)
         self.assertEqual(front[0]["covered_by"], 8)
+
+    def test_separate_keeps_story_where_more_covered(self):
+        def s(title, n, src):
+            return {"title": title, "summary": "", "source": src, "link": "", "covered_by": n, "rank": n * 3,
+                    "others": [{"source": f"{src}{k}", "title": title, "link": ""} for k in range(n - 1)]}
+        nat, inter = build.separate([s("Tregua comercial China", 2, "A"), s("Nueva presidenta Congreso", 5, "A")],
+                                    [s("Tregua comercial China", 4, "B"), s("Nueva presidenta Congreso", 1, "B")])
+        self.assertEqual([(x["title"], x["covered_by"]) for x in nat], [("Nueva presidenta Congreso", 6)])
+        self.assertEqual([(x["title"], x["covered_by"]) for x in inter], [("Tregua comercial China", 6)])
 
     def test_place_filter(self):
         f = lambda t: build.is_local({"title": t, "summary": ""})
