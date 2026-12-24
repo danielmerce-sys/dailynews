@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:10:56.997752+00:00",
+ "generated": "2026-12-24T08:17:20.816823+00:00",
  "sections": {
   "national": [
    {
@@ -8,8 +8,23 @@
     "source": "elDiario.es",
     "link": "https://www.eldiario.es/internacional/estados-unidos-china-acuerdan-extender-seis-meses-tregua-comercial_1_13757458.html",
     "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
-    "covered_by": 4,
+    "covered_by": 7,
     "others": [
+     {
+      "source": "HuffPost",
+      "title": "Trump y Xi Jinping dan otros seis meses de margen a la tregua comercial entre Estados Unidos y China",
+      "link": "https://www.huffingtonpost.es/global/trump-xi-jinping-dan-otros-seis-meses-margen-tregua-comercial-estados-unidos-china-f202612.html"
+     },
+     {
+      "source": "El Español",
+      "title": "Estados Unidos y China acuerdan una prórroga de seis meses del pacto comercial y evitar una escalada arancelaria",
+      "link": "https://www.elespanol.com/invertia/economia/macroeconomia/20261223/unidos-china-acuerdan-extender-meses-tregua-comercial/1003744506338_0.html"
+     },
+     {
+      "source": "El Independiente",
+      "title": "EEUU y China acuerdan extender hasta seis meses la tregua comercial que expiraba en enero",
+      "link": "https://www.elindependiente.com/internacional/2026/12/23/eeuu-y-china-acuerdan-extender-hasta-seis-meses-la-tregua-comercial-que-expiraba-en-enero/"
+     },
      {
       "source": "El País",
       "title": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
@@ -28,328 +43,811 @@
     ]
    },
    {
-    "title": "La economía española creció más de lo previsto en verano, un 0,7%, gracias al tirón del consumo y las exportaciones",
-    "summary": "El INE revisa una décima al alza la proyección del PIB del tercer trimestre, gracias a la solidez del gasto de los hogares y el vigor del mercado laboral El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encima del 3% en 2027 window.ChartsPIBConfig = { fechaFin: '20261201' }; Ni la subida de los precios derivada de la guerra en Irán ni el 'parón' ",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 3,
+    "title": "El Tribunal Supremo confirma el desahucio de la vivienda que un torero entregó a su mozo de espadas en 1971",
+    "summary": "Los detalles El alto tribunal ha rechazado los argumentos de los hijos del mozo y de su mujer, que afirman que el inmueble es de su propiedad al haberla adquirido sus padres por usucapión, es decir, adquirir un bien por el hecho de haberlo poseído un tiempo.",
+    "source": "laSexta",
+    "link": "https://www.lasexta.com/noticias/sociedad/tribunal-supremo-confirma-desahucio-vivienda-que-torero-entrego-mozo-espadas-1971_202612246b2cd508182d56027db7dee2.html",
+    "why": "Elegimos laSexta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 6,
     "others": [
      {
-      "source": "La Vanguardia",
-      "title": "La economía crece una décima más de lo previsto en el tercer trimestre, hasta el 0,7%",
-      "link": "https://www.lavanguardia.com/economia/20261223/11715419/economia-crece-decima-mas-previsto-tercer-trimestre-0-7.html"
+      "source": "El Confidencial",
+      "title": "El Supremo confirma el desahucio de la vivienda que un torero entregó a su mozo en 1971",
+      "link": "https://www.elconfidencial.com/espana/madrid/2026-12-24/supremo-confirma-desahucio-vivienda-torero-1tna-1tps_4493650/"
      },
      {
-      "source": "El País",
-      "title": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
-      "link": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html"
+      "source": "El Mundo",
+      "title": "El Supremo da la razón a un torero que reclamó el desahucio de una casa que cedió a su mozo de espadas en 1971 y ocupaban los hijos",
+      "link": "https://www.elmundo.es/madrid/2026/12/24/6b2cbbd921efa0756e8b45ac.html"
+     },
+     {
+      "source": "Cadena SER",
+      "title": "El Supremo avala el desahucio de 'El Jumillano' a los herederos de su mozo de espadas",
+      "link": "https://cadenaser.com/nacional/2026/12/24/el-supremo-avala-el-desahucio-de-el-jumillano-a-los-herederos-de-su-mozo-de-espadas-cadena-ser/"
+     },
+     {
+      "source": "The Objective",
+      "title": "El Supremo avala que un torero desahucie a los hijos de su antiguo mozo de espadas",
+      "link": "https://theobjective.com/espana/tribunales/2026-12-24/supremo-torero-desahucie-hijos-mozo-espadas/"
+     },
+     {
+      "source": "HuffPost",
+      "title": "El Supremo da la razón a un torero que reclamó desahuciar a una familia de la casa que cedió a su mozo de espadas y ocupaban los hijos",
+      "link": "https://www.huffingtonpost.es/sociedad/el-supremo-da-razon-torero-reclamo-desocupar-casa-cedio-mozo-espadas-ocupaban-hijos-f202612.html"
      }
     ]
    },
    {
-    "title": "La Fiscalía Europea pide que un juez del Supremo supervise la investigación contra un diputado de Vox en el caso Buxadé",
-    "summary": "Esta es la primera vez que la Fiscalía Europea se dirige al Alto Tribunal que tendrá que designar a un magistrado que supervise las decisiones del Ministerio Público relativas al volcado de información del diputado por Cádiz Alfonso Carreto La Fiscalía Europea busca documentación en la sede de Vox por el caso de los asistentes de Buxadé La Fiscalía Europea se ha dirigido al Tribunal Supremo para s",
+    "title": "Felipe VI celebrará los días 28 y 29 de diciembre la ronda de consultas para encargar a Feijóo la formación de Gobierno",
+    "summary": "Felipe VI ya ha puesto fecha al siguiente paso para la formación del nuevo Gobierno de España. El rey celebrará los próximos lunes 28 y martes 29 de diciembre la ronda de consultas con los representantes de las formaciones políticas con presencia parlamentaria, de la que previsiblemente saldrá la propuesta de Alberto Núñez Feijóo como candidato a la investidura . ]]>",
+    "source": "HuffPost",
+    "link": "https://www.huffingtonpost.es/politica/felipe-vi-celebrara-dias-28-29-diciembre-ronda-consultas-encargar-feijoo-formacion-gobierno-f202612.html",
+    "why": "Elegimos HuffPost porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 5,
+    "others": [
+     {
+      "source": "Antena 3",
+      "title": "La agenda del rey Felipe VI durante la ronda de consultas: empezará con UPN y terminará con el PP de Feijóo",
+      "link": "https://www.antena3.com/noticias/espana/agenda-rey-felipe-ronda-consultas-empezara-upn-terminara-feijoo_202612246b2cbb42187d0d4959bea2b3.html"
+     },
+     {
+      "source": "elDiario.es",
+      "title": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox",
+      "link": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"
+     },
+     {
+      "source": "El Independiente",
+      "title": "Felipe VI convoca la ronda de consultas con los partidos para los días 28 y 29 de diciembre",
+      "link": "https://www.elindependiente.com/espana/2026/12/23/felipe-vi-convoca-la-ronda-de-consultas-con-los-partidos-para-los-dias-28-y-29-de-diciembre/"
+     },
+     {
+      "source": "Cadena SER",
+      "title": "El rey cita a los partidos a la ronda de consultas con el foco en un inicio de legislatura marcado por el choque con las lenguas cooficiales",
+      "link": "https://cadenaser.com/nacional/2026/12/24/el-rey-cita-a-los-partidos-a-la-ronda-de-consultas-con-el-foco-en-un-inicio-de-legislatura-marcado-por-el-choque-con-las-lenguas-cooficiales-cadena-ser/"
+     }
+    ]
+   },
+   {
+    "title": "Entra en vigor la primera de las tres treguas navideñas entre Rusia y Ucrania",
+    "summary": "En víspera de la entrada en vigor del primer alto el fuego de 48 horas, Moscú ha intensificado sus ataques, que han dejado varios muertos en Kiev y otras ciudades Trump anuncia varios días de alto el fuego en Ucrania durante la Navidad tras hablar con Putin Una de las tres treguas navideñas entre Rusia y Ucrania acordadas con mediación de Estados Unidos –hecho sin precedentes en los casi cinco año",
     "source": "elDiario.es",
-    "link": "https://www.eldiario.es/politica/fiscalia-europea-pide-supremo-designe-juez-garantias-investigar-diputado-vox-caso-buxade_1_13755365.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "link": "https://www.eldiario.es/internacional/entra-vigor-primera-tres-treguas-navidenas-rusia-ucrania_1_13757337.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "others": [
+     {
+      "source": "laSexta",
+      "title": "Trump celebra el comienzo de la primera de las tres treguas entre Rusia y Ucrania: \"Es un importante paso hacia la paz\"",
+      "link": "https://www.lasexta.com/noticias/internacional/trump-celebra-comienzo-primera-tres-treguas-rusia-ucrania-importante-paso-paz_202612246b2ccdece379b114e4e39f60.html"
+     },
+     {
+      "source": "Cadena SER",
+      "title": "La primera tregua de Rusia en Ucrania por Navidad entra en vigor ante la celebración de Trump: \"Es un importante paso hacia la paz\"",
+      "link": "https://cadenaser.com/nacional/2026/12/24/la-primera-tregua-de-rusia-en-ucrania-por-navidad-entra-en-vigor-ante-la-celebracion-de-trump-es-un-importante-paso-hacia-la-paz-cadena-ser/"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Entra en vigor la primer de las tres treguas navideñas pactadas entre Ucrania y Rusia",
+      "link": "https://www.antena3.com/noticias/mundo/entra-vigor-primer-tres-treguas-navidenas-pactadas-ucrania-rusia_202612246b2cb399e379b114e4e39548.html"
+     }
+    ]
+   },
+   {
+    "title": "La Audiencia Nacional absuelve a Ignacio González por la construcción del campo de golf del Canal",
+    "summary": "La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González por las adjudicaciones de las obras de un campo de golf en terrenos del Canal de Isabel II en Madrid y de un contrato para la gestión y explotación de las instalaciones deportivas de este ente público en el año 2006. En la sentencia de la pieza separada 2 del caso Lezo , de 140 páginas, los magistrados de ",
+    "source": "infoLibre",
+    "link": "https://www.infolibre.es/justicia/audiencia-nacional-absuelve-ignacio-gonzalez-adjudicaciones-obras-campo-golf-canal_1_2243201.html",
+    "why": "Elegimos infoLibre porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "others": [
+     {
+      "source": "HuffPost",
+      "title": "Absueltos Ignacio González y otros cuatro acusados por las adjudicaciones del campo de golf en el Canal de Isabel II",
+      "link": "https://www.huffingtonpost.es/politica/absueltos-ignacio-gonzalez-otros-cuatro-acusados-adjudicaciones-campo-golf-canal-isabel-ii-f202612.html"
+     },
+     {
+      "source": "elDiario.es",
+      "title": "La Audiencia Nacional absuelve a Ignacio González por las mordidas en el caso del campo de golf del Canal de Isabel II",
+      "link": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html"
+     },
+     {
+      "source": "El Independiente",
+      "title": "Ignacio González, absuelto en la causa del golf del Canal de Isabel II",
+      "link": "https://www.elindependiente.com/espana/2026/12/23/ignacio-gonzalez-absuelto-en-la-causa-del-golf-del-canal-de-isabel-ii/"
+     }
+    ]
+   },
+   {
+    "title": "Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU",
+    "summary": "La diplomática guyanesa Catherine Pollard se ha convertido en la primera mujer en dirigir Naciones Unidas en toda la historia de la institución, tras su nombramiento por la Asamblea General como Secretaria General en funciones durante dos meses, a partir del 1 de enero de 2027, hasta el 28 de febrero.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/internacional/noticia-catherine-pollard-jura-cargo-primera-secretaria-general-funciones-historia-onu-20261223212547.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 3,
     "others": [
+     {
+      "source": "elDiario.es",
+      "title": "La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard",
+      "link": "https://www.eldiario.es/internacional/asamblea-onu-nombra-secretaria-general-interina-catherine-pollard_1_13757372.html"
+     },
+     {
+      "source": "laSexta",
+      "title": "La Asamblea General de la ONU nombra a Catherine Pollard secretaria general interina",
+      "link": "https://www.lasexta.com/noticias/internacional/asamblea-general-onu-nombra-catherine-pollard-secretaria-general-interina_202612236b2c3271ca3ee244ee0aaccb.html"
+     }
+    ]
+   },
+   {
+    "title": "Anticorrupción pide al juez Calama que deje el caso Zapatero y se lo devuelva a Ismael Moreno por una cuestión de competencia",
+    "summary": "La petición se produce después de que el juez Calama rechazara imputar al expresidente por malversación como pedía la fiscal, quien argumenta que una vez archivada la causa contra un imputado relacionado con el primer juez del caso, este debe asumirlo de nuevo La Fiscalía Anticorrupción ha solicitado que el juez José Luis Calama deje de instruir el caso de José Luis Rodríguez Zapatero y se lo devu",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/politica/anticorrupcion-pide-calama-deje-caso-zapatero-devuelva-ismael-moreno-cuestion-competencia_1_13754707.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo. El Mundo aporta menos detalle.",
+    "covered_by": 4,
+    "others": [
+     {
+      "source": "El País",
+      "title": "Del rechazo al registro de la casa de Zapatero a la malversación: las fricciones entre Anticorrupción y el juez por el ‘caso Plus Ultra’",
+      "link": "https://elpais.com/espana/2026-12-24/del-rechazo-al-registro-de-la-casa-de-zapatero-a-la-malversacion-las-fricciones-entre-anticorrupcion-y-el-juez-por-el-caso-plus-ultra.html"
+     },
+     {
+      "source": "El Independiente",
+      "title": "Calama envía a los juzgados de Madrid dos piezas secretas del 'caso Plus Ultra'",
+      "link": "https://www.elindependiente.com/espana/2026/12/23/calama-envia-juzgados-madrid-dos-piezas-secretas-caso-plus-ultra/"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
+      "link": "https://www.elmundo.es/espana/2026/12/23/6b2c0df2fc6c830b6e8b45d7.html"
+     }
+    ]
+   },
+   {
+    "title": "Constitución de las Cortes, en directo | ERC, Bildu, BNG y Adelante Andalucía no irán a la ronda con el rey",
+    "summary": "Tras recibir este miércoles a los presidentes del Congreso y el Senado, Felipe VI iniciará el lunes la ronda de consultas con los partidos, que ya han sido convocados a la cita. El lunes acudirán a la Zarzuela las formaciones con menos representación y el martes las más grandes.",
+    "source": "laSexta",
+    "link": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+    "why": "Elegimos laSexta porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "Libertad Digital",
+      "title": "El Rey abrirá el lunes la ronda de consultas para la investidura con el plantón de los separatistas y los etarras",
+      "link": "https://www.libertaddigital.com/espana/2026-12-23/el-rey-abrira-el-lunes-la-ronda-de-consultas-para-la-investidura-con-el-planton-de-los-separatistas-y-los-etarras-7509402/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "20minutos",
+      "title": "El Rey abrirá el lunes la ronda de consultas para la investidura con la ausencia de ERC, Bildu, Junts, BNG y Adelante Andalucía",
+      "link": "https://www.20minutos.es/nacional/rey-abrira-proximo-lunes-ronda-consultas-para-investidura-recibira-feijoo-martes-29-diciembre_7077383_0.html"
+     }
+    ]
+   },
+   {
+    "title": "Rusia bombardea Ucrania sin cesar y deja un reguero de muertos antes de la tregua de Navidad",
+    "summary": "Los detalles Zelenski ha definido los virulentos ataques de este miércoles como \"uno de los mayores\" de todo el año. Han dejado al menos 17 muertos y decenas de heridos.",
+    "source": "laSexta",
+    "link": "https://www.lasexta.com/noticias/internacional/rusia-bombardea-ucrania-cesar-deja-reguero-muertos-antes-tregua-navidad_202612236b2c461ee379b114e4e370f9.html",
+    "why": "Elegimos laSexta porque incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "Ascienden a 19 los muertos en Ucrania en ataques rusos horas antes de la tregua de Navidad",
+      "link": "https://www.lavanguardia.com/internacional/20261223/11715541/al-menos-nueve-muertos-en-ucrania-horas-antes-de-la-tregua-de-navidad.html"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Ucrania llega a Nochebuena con una tregua que expira la noche de Navidad tras otra sangrienta jornada con al menos 15 muertos en ataques rusos contra Zaporiyia y Kiev",
+      "link": "https://www.elmundo.es/internacional/2026/12/23/6b2be3eefdddff9f458b45b2.html"
+     }
+    ]
+   },
+   {
+    "title": "La Fiscalía Europea eleva al Tribunal Supremo la investigación al diputado de Vox Alfonso Carreto",
+    "summary": "La Fiscalía Europea ha solicitado al Tribunal Supremo que designe a un juez de garantías en el marco de su investigación sobre presuntas irregularidades en la contratación de asistentes de Vox en el Parlamento Europeo , al afectar las pesquisas a un diputado de la formación. Fuentes jurídicas informan a EFE de que la Fiscalía Europea ha remitido un oficio a la Sala de lo Penal del alto tribunal en",
+    "source": "infoLibre",
+    "link": "https://www.infolibre.es/justicia/fiscalia-europea-eleva-tribunal-supremo-investigacion-diputado-vox_1_2243188.html",
+    "why": "Elegimos infoLibre porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "elDiario.es",
+      "title": "La Fiscalía Europea pide que un juez del Supremo supervise la investigación contra un diputado de Vox en el caso Buxadé",
+      "link": "https://www.eldiario.es/politica/fiscalia-europea-pide-supremo-designe-juez-garantias-investigar-diputado-vox-caso-buxade_1_13755365.html"
+     },
      {
       "source": "20minutos",
       "title": "La Fiscalía Europea reclama al Supremo investigar al diputado de Vox Alfonso Carreto por el fraude de fondos de la Eurocámara",
       "link": "https://www.20minutos.es/nacional/fiscalia-europea-reclama-supremo-investigar-diputado-vox-alfonso-carreto-por-fraude-fondos-eurocamara_7077050_0.html"
-     },
-     {
-      "source": "El País",
-      "title": "La Fiscalía Europea pide al Supremo investigar al diputado de Vox salpicado por el presunto fraude en la contratación de asesores",
-      "link": "https://elpais.com/espana/2026-12-23/la-fiscalia-europea-pide-al-supremo-investigar-al-diputado-de-vox-salpicado-por-el-presunto-fraude-en-la-contratacion-de-asesores.html"
      }
     ]
    },
    {
-    "title": "Telefónica prepara una ofensiva judicial contra Competencia en Reino Unido tras vetar la compra de Netomnia",
-    "summary": "La adquisición habría permitido crear una red de fibra óptica con cobertura de aproximadamente ocho millones de hogares y habría supuesto nuevas inversiones por valor de 4.000 millones de euros El 'Financial Times' defiende la operación de Telefónica para hacerse con Netomnia y cuestiona el veto británico Nexfibre, participada por Telefónica, Liberty Global y el fondo francés InfraVia, prepara una",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/economia/telefonica-prepara-ofensiva-judicial-competencia-reino-unido-vetar-compra-netomnia_1_13756893.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "others": [
-     {
-      "source": "El País",
-      "title": "Reino Unido no deja de pasar factura a Telefónica",
-      "link": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html"
-     }
-    ]
-   },
-   {
-    "title": "Dos procesados por presuntas agresiones sexuales a menores de tres a seis años en la escuela Waldorf Munay de Zaragoza",
-    "summary": "El auto atribuye al trabajador de la escuela infantil presuntas “conductas de naturaleza sexual” con niños y niñas, y a la responsable del centro, un papel de “pasividad” frente a estas acciones. Ambos continuarán en libertad, aunque deberán asumir una fianza de 225.000 euros Un año de los presuntos abusos sexuales en una guardería de Zaragoza: “Mi hija sigue con pánico a estar sola” El titular de",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/aragon/sociedad/procesados-presuntas-agresiones-sexuales-menores-tres-seis-anos-escuela-infantil-zaragoza_1_13755126.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "others": [
-     {
-      "source": "El País",
-      "title": "Procesados un profesor y una profesora de la Escuela Waldorf Munay de Zaragoza por delitos sexuales contra menores de entre 3 y 6 años",
-      "link": "https://elpais.com/sociedad/2026-12-23/procesados-un-profesor-y-una-profesora-de-la-escuela-waldorf-munay-de-zaragoza-por-delitos-sexuales-contra-menores-de-entre-3-y-6-anos.html"
-     }
-    ]
-   },
-   {
-    "title": "La corbata de Labordeta vuelve al Congreso con Marina Rodríguez, la primera diputada de Chunta",
-    "summary": "La prenda, diseñada por Agustín Ibarrola, ya la llevaron Chesús Yuste en 2011 y Jorge Pueyo en 2023. El aragonesismo recupera la representación que perdió en enero “La política necesita más Labordetas”: 25 años del estreno del político aragonés en el Congreso La corbata de colores con la que José Antonio Labordeta se estrenó en el Congreso en 2000 ha vuelto este miércoles al hemiciclo de la mano d",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/aragon/politica/corbata-labordeta-vuelve-congreso-marina-rodriguez-primera-diputada-chunta_1_13755705.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
-    "covered_by": 2,
-    "others": [
-     {
-      "source": "La Vanguardia",
-      "title": "La corbata de Labordeta",
-      "link": "https://www.lavanguardia.com/opinion/20261224/11715762/corbata-labordeta.html"
-     }
-    ]
-   },
-   {
-    "title": "‘Puedes verlo todo’: ¿Y si Nathan Fielder nos está engañando?",
-    "summary": "Los últimos 34 días antes de entrar en prisión de Elizabeth Holmes, la fundadora de Theranos se convierten en un juego entre realidad, ficción y manipulación",
-    "source": "El País",
-    "link": "https://elpais.com/podcasts/la-culturra/2026-12-24/puedes-verlo-todo-y-si-nathan-fielder-nos-esta-enganando.html",
-    "why": "Elegimos El País porque incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia usa un tono más sensacionalista.",
-    "covered_by": 2,
-    "others": [
-     {
-      "source": "La Vanguardia",
-      "title": "Así es ‘Puedes verlo todo’, el documental más revolucionario del año",
-      "link": "https://www.lavanguardia.com/cultura/cine/20261224/11713876/nathan-fielder-cuela-cama-elizabeth-holmes-puedes-verlo.html"
-     }
-    ]
-   },
-   {
-    "title": "Clint Eastwood, mucho más que el último cowboy de Hollywood",
-    "summary": "El actor y director Clint Eastwood, cuyas siete décadas de carrera le coronaron como el último titán del Hollywood clásico, ha fallecido a los 89...",
-    "source": "20minutos",
-    "link": "https://www.20minutos.es/cinemania/noticias/clint-eastwood-mucho-mas-que-ultimo-tipo-duro-hollywood_4472994_0.html",
-    "why": "Elegimos 20minutos porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "others": [
-     {
-      "source": "La Vanguardia",
-      "title": "Clint Eastwood, el cowboy original",
-      "link": "https://www.lavanguardia.com/magazine/moda/20261223/11715843/clint-eastwood-cowboy-original.html"
-     }
-    ]
-   },
-   {
-    "title": "La Audiencia Nacional absuelve a Ignacio González por las mordidas en el caso del campo de golf del Canal de Isabel II",
-    "summary": "El tribunal afea a la Fiscalía Anticorrupción que no haya dirigido su investigación a demostrar que el ex presidente de la Comunidad de Madrid y el gerente de la empresa pública de aguas, absuelto también al igual que el hermano y el cuñado de González, cobraran mordidas por la adjudicación de las obras La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González po",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "others": [
-     {
-      "source": "El País",
-      "title": "La Audiencia Nacional absuelve a Ignacio González por los campos de golf del ‘caso Lezo’ pese a constatar irregularidades",
-      "link": "https://elpais.com/espana/2026-12-23/absueltos-ignacio-gonzalez-y-el-resto-de-acusados-por-los-campos-de-golf-del-caso-lezo.html"
-     }
-    ]
-   },
-   {
-    "title": "RTVE ratifica su retirada de Eurovisión 2027",
-    "summary": "La decisión de no compartir escenario con Israel se ha tomado por mayoría absoluta: 10 miembros del Consejo de Administración han respaldado no participar y otros 5 han optado por sí acudir",
-    "source": "El País",
-    "link": "https://elpais.com/television/2026-12-23/rtve-confirma-de-forma-oficial-su-retirada-de-eurovision-2027.html",
-    "why": "Elegimos El País porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "others": [
-     {
-      "source": "La Vanguardia",
-      "title": "RTVE mantiene la retirada de España de Eurovisión 2027 por la presencia de Israel",
-      "link": "https://www.lavanguardia.com/television/20261223/11715613/rtve-mantiene-retirada-espana-eurovision-2027-presencia-israel.html"
-     }
-    ]
-   },
-   {
-    "title": "‘You Can See Everything’: el hipnotismo de los farsantes",
-    "summary": "La película de Nathan Fielder y Lance Oppenheim sobre Elizabeth Holmes es un perturbador y brillante juego de espejos sobre la mentira y la manipulación",
-    "source": "El País",
-    "link": "https://elpais.com/cultura/cine/2026-12-24/you-can-see-everything-el-hipnotismo-de-los-farsantes.html",
-    "why": "Elegimos El País porque tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
-    "covered_by": 2,
-    "others": [
-     {
-      "source": "20minutos",
-      "title": "Crítica de 'Puedes verlo todo (You Can See Everything)': la película del año no es lo que nos han hecho creer",
-      "link": "https://www.20minutos.es/cinemania/criticas/critica-puedes-verlo-todo-you-can-see-everything-pelicula-creer-estreno-espana_7074190_3.html"
-     }
-    ]
-   },
-   {
-    "title": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de El Prat",
-    "summary": "La policía de la Terminal 1 de Barcelona retuvo al presunto autor de los hechos después de que el deportista denunciara los hechos",
-    "source": "El País",
-    "link": "https://elpais.com/espana/catalunya/2026-12-23/un-jugador-del-manresa-denuncia-haber-sufrido-acoso-sexual-en-el-aeropuerto-de-el-prat.html",
-    "why": "Elegimos El País porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "others": [
-     {
-      "source": "La Vanguardia",
-      "title": "Un jugador del Bàsquet Manresa denuncia un caso de acoso sexual en los lavabos del aeropuerto de El Prat",
-      "link": "https://www.lavanguardia.com/deportes/baloncesto/20261223/11715510/jugador-basquet-manresa-denuncia-acoso-sexual-lavabos-aeropuerto-el-prat.html"
-     }
-    ]
-   },
-   {
-    "title": "Comprueba el documento con todos los premios",
-    "summary": "Ya se conoce la lista completa con todos los números premiados del Sorteo Extraordinario de la Lotería de Navidad 2026 . Los niños de San Ildefonso cantaron durante la mañana de el martes 22 de diciembre las combinaciones ganadoras y provocaron en España una lluvia de millones .Consulta todos los premios de la Lotería de Navidad 2026 que te pueden tocar y no olvides revisar tu décimo para comproba",
+    "title": "Horario especial de Mercadona hoy, jueves 24 de diciembre, por Nochebuena",
+    "summary": "Últimas horas para comprar todo lo indispensable para las cena de Nochebuena y la comida de Navidad. Mercadona ha anunciado la implantación de un nuevo horario para este jueves 24 de diciembre en todos sus supermercados de España y Portugal , que replicará la próxima semana durante el día de Nochevieja.La cadena de distribución presidida por Juan Roig cerrará todas sus tiendas este 24 de diciembre",
     "source": "ABC",
-    "link": "https://www.abc.es/loteria-de-navidad/comprobar-loteria-navidad-2026-consulta-numeros-premiados-20261224050000-nt.html",
+    "link": "https://www.abc.es/espana/comunidad-valenciana/horario-especial-mercadona-hoy-jueves-diciembre-nochebuena-20261224050000-nt.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Cristina Pedroche, ¿embarazada de nuevo?",
-    "summary": "La semana que viene, concretamente el próximo 28 de diciembre, se cumplen dos años desde que Cristina Pedroche y Dabiz Muñoz anunciasen que esperaban su segundo hijo. Lo hicieron a través de un vídeo publicado en sus respectivas cuentas de Instagram, en el que se les podía ver esperando el resultado de un test de embarazo, que termina siendo positivo. Un anuncio que en un principio hizo dudar a mu",
-    "source": "ABC",
-    "link": "https://www.abc.es/gente/cristina-pedroche-embarazada-nuevo-20261224084946-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Nochebuena sin lluvias, pero con nieblas “densas” y fuertes rachas de viento",
-    "summary": "Durante este jueves predominará una situación anticiclónica de estabilidad en gran parte del país Se busca ave del año 2027: las tres candidatas que aspiran a este reconocimiento La Nochebuena transcurrirá sin sobresaltos , en lo que al tiempo se refiere. Predominará el anticiclón en la península y Baleares, con cielos poco nubosos y ausencia de precipitaciones, de acuerdo con la previsión de la A",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/sociedad/el-tiempo/nochebuena-lluvias-nieblas-densas-fuertes-rachas-viento-pm_1_13756118.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   }
-  ],
-  "local": [
-   {
-    "title": "El Barcelona renueva el contrato de Marc Bernal hasta 2031",
-    "summary": "El Barcelona renueva el contrato de Marc Bernal hasta 2031 سانا",
-    "source": "سانا",
-    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE53clV1VjlKcUdLY09EZHdDbFBicEJoNGVCRi1JTWZ2a3dXRVFtWkQzbjRjNU1Zdmc5ZHhTM0pVSTJmYWlZRXpEag?oc=5",
-    "why": "Elegimos سانا porque incluye datos concretos, tiene un titular claro y sobrio. FOX Deportes, El Imparcial - Diario liberal e independiente, COPE aportan menos detalle.",
-    "covered_by": 4,
-    "others": [
-     {
-      "source": "FOX Deportes",
-      "title": "Marc Bernal renueva su contrato con el Barcelona",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmd4VU5tdjl4a0VERkpzZDBVaWxiSkRCaGo3OFVvVmdlYVpFdHdBS2U4MzVURzZYT3F1YU44X0FVbmdhTzNNN1JlN2JpM0RtMFc2NUtycEw4dWFFSlRHUkx3QW1SczVGZVZyUDJDZ2FvLXJmVjlaa0RxTEI3TjVxLUxiT2tqZXdJVThuMVg3SzV3T3M?oc=5"
-     },
-     {
-      "source": "El Imparcial - Diario liberal e independiente",
-      "title": "El Barcelona renueva a Bernal",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNMUZXRVhsUHl6Nl9qSmpZUFFyeko5ZXpHNkpzMk1UeUV5VVppRHAyeEZKVjAxS2Q5ZkYyRzROR0JkY0dxaE45TUwycDF3NUVxbjE0U1ZKVF8tOUpBaXB3T3c0VnNsNVFkVnloTERiUWxxWkJNa25jRXlrV3FZLUp2UU5pOFhIY2hwUUFoOW55d1k1RTZNR0FHSWswM0s?oc=5"
-     },
-     {
-      "source": "COPE",
-      "title": "El Barcelona renueva a Marc Bernal",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQUZtWlktMDRJelRYLXkzeFhWRjRZZDRLQzVmSXdTUUFDNXFIQm1sRFBUNlVFTXJoYndSdmZTZDhfV0pzSHBFeTk0TUtLSFdlMG1melJ1cDN5SVdCdEwzblBRNnRKRGY0SERLelJRSUc0aDJSdEFDdkFjX1Q2T3hVN0xrLWF1d3FTV2ZGbHUzMHc4SHpLZ09ielI0dVZWZERLVUxNc0hVamJLd9IBrwFBVV95cUxPTGk0b013c00tdUNrWXh0QWxLRW5XaE45UFhrc2VIXy1IN094VGt2RkdwNmM2cFpEbGU3N0FMZGlJcjQtcUVzVDY0WWlFTkpoT0pBMVIwcjlVX2RtOWVYTGdhaFF5cEpFNE1jWEdPcmVvSlBiR29Qa2pPaWFERExFZ2dEazhWbmVmUW1HRjFzU2dCWXRTMWZySzhFbjhCa1F2VVBXOGw3ZmRHb1hWWGtV?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "La oposición reprueba al concejal de Cultura de Barcelona, Xavier Marcé, por la polémica de la residencia literaria en castellano",
-    "summary": "La oposición reprueba al concejal de Cultura de Barcelona, Xavier Marcé, por la polémica de la residencia literaria en castellano La Razón",
-    "source": "La Razón",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRW84MTVuM0dJN2QzVHBZNnE0allZdWpKdlMzeHJHTlljN0JDUUlBQVlmMnpqMTVqTF9GQ0RuT2o5MVZaclJWZXd2cW1ENzFBbF9CUXdyOFZmZTlvNFNJNGs4Sl9SME1MM1JCQ0h5REZoOGVDNjZrLV9xdFZmVGVwRjVTdVljV3VvdEdVNGxMdGI2Y1NFbzBIWTFQZ3pEakpBVGxrcXNOV3lyMExSRnJKN1dXTzg2U1EwU2dPTVY0dXdxcWZKX21GNTd2dG5qRHlmRTMyZ2tGckNxVGd4ZlFTMXJMWC1SUXNVc1VOanNoUDNfYl9rdVAtaDhlTy00UdIBkgJBVV95cUxOVk94VHZlUHlOSC1HUHpiM0NWQjE3MTVpUy0tZFdHdGY5V3N6ZkFuY2FYcEZFSnFEbDVmM3hrdENkN2ZoOWd4TzBwX21QeG14RGJRTUZKM1M5RXVvcUtHRXJyRGhNeGJCZDJJaDdNVE01SGdvdlkwWlk0TUVUYnJuaGZpeW1fQnlsRmV1S0llZVpXWjhaZ2tCWnZqbndZY3REc3BrZVhnMGFmNy00dXFtektJRnpVbFNSQUNhMW92RjVoRU5VOWhIcElDV0YyOWYxMUkyVHduTDRwR3h4MUJoenhqMXVVT0lha2p3Z2tVMF9PVnJLVEhKVnRTRFRtY3Y3dHpGQ2pNRGFHSkozR3Q0T0tn?oc=5",
-    "why": "Elegimos La Razón porque fue la versión mejor valorada según nuestros criterios.",
-    "covered_by": 3,
-    "others": [
-     {
-      "source": "EL PAÍS",
-      "title": "El pleno de Barcelona pide la dimisión de Xavier Marcé por la residencia literaria ‘Narrar Barcelona’",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNUUkwOGYwS3JyQ21Pekljc3NPU3VIcERYWkZ4aGVJM0piRnBSb3MwUUxGektncFFlSjVSWkdNTlc0Z2gyYVJSdTRZd0lrc2l6WXk4MGJ0VkxxU3F4RHplWkhlRlR2Mk5URDVscTJIU25RTjNhdkZpRzNFOXdNeXRVaG1zakMwdWlVZkEtcDJ3bEpBbGhHS3AtVEVUazRoUjgzNkpDcTB3bjhuVmtScEtVM2N1ZnI1WkctejdCUGRBNVRnRFdKUmtXQVVGSmlEYW9ycjIxWHU4OUZOTmtLS3Q0ZUJsa2duQdIB-gFBVV95cUxOcmhTVklqUVF3VGdCUjU1Njc5Qkd3T2F0LTFVVjR3cFYzcWFaNlAtTjNhVXlHMnhiaGFlek9kRUZkYWFpZVZhN2xBU1FHRzY0eTd0RHhiSnhlRDVQOUZBOUtnQ1VLYnU5UFZxdWR6ckhvcGVGdlMwam5nSmxxM2J1al9TaEl0ZXNTZ0JUUExNLXBsQU9GMy1JOEk1ZUo4NEV3QS1XTzFvSkd1SDliUXI4ZUxRQWJVOGc1aE8zWkNFR1VsQU5sbDNPVEpXY1Fab09jNWtQMHNyZ1lkb1BoMVh1enNOMTRjekp3cHRQQi0tTEZaV0p2NFRTNG1R?oc=5"
-     },
-     {
-      "source": "El Periódico",
-      "title": "El pleno de Barcelona reprueba a Collboni y exige la dimisión de Xavier Marcé por conceder \"a dedo\" la residencia 'Narrar Barcelona'",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVUFLTUN4T2xlN0ZyYl9POHZRSkhIYklmUUlHRnZwdWp6UHBtZmJ4cC02dnQ5UWVEOHVLTVdRUmZFd2JDaDA0MHM5SUdzMzY3TkgzVHBiN0tqYXV4enlKcmJUMm1uTXdIYXNwajExM3YzSEdjREFvTVlQTjVoX25VSl9lMjQtZjlUT2FGcEhBWl9QRUpmUFZUaHZGUERPYl9zS1Q00gGjAUFVX3lxTFA4dGNaV0FwT2dEMTdPLTVPMnlRNkd1TXhQNU5fYURkMWNSV1R4Zmw0WFlaTGpqa3g4aVdMejhtWHZYVmI3ZzhHcDJxWjJ6dEZCdTgyaFRZVFY5LXZTemdiR0pEck5sUVZDWUdBSmJsdzkwNXo3Z0otaEI2RFRhYkUzcFlIQmZBQ1ItSE12ekxJUlhXaWRpZWJRcHp5eFhocVJCeHc?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "Cayetana Álvarez de Toledo, la presidenta que va ser candidata per Barcelona",
-    "summary": "Cayetana Álvarez de Toledo (PP) ha estat investida aquest dimecres presidenta del Congrés dels Diputats. Com a resultat de les eleccions generals del 29 de novembre, Álvarez de Toledo presidirà una mesa amb majoria absoluta del PP i Vox. Se la considera una representant de l’ala més dura del PP i ha tingut enfrontaments públics […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/politica/cayetana-alvarez-de-toledo-presidenta-congres-candidata-barcelona/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "others": [
-     {
-      "source": "Ara",
-      "title": "Cayetana Álvarez de Toledo votant.",
-      "link": "https://www.ara.cat/politica/cayetana-alvarez-toledo-ja-nova-presidenta-congres_1_5952113.html"
-     }
-    ]
-   },
-   {
-    "title": "Un agent de la Guàrdia Urbana de Barcelona, en una imatge d'arxiu",
-    "summary": "Per comprar les 22 pistoles Taser que l’equip de govern municipal volia adquirir per a la Guàrdia Urbana, l’Ajuntament de Barcelona necessitava primer un reglament que en regulés l’ús. Aquest dimecres el consistori ha aprovat definitivament aquesta normativa que fixa el marc jurídic i operatiu d’aquesta arma –que el govern municipal considera a mig camí entre la porra extensible i l’arma de foc–, ",
-    "source": "Ara",
-    "link": "https://www.ara.cat/societat/barcelona/barcelona-ja-pot-comprar-pistoles-taser-guardia-urbana_1_5952188.html",
-    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Razón aporta menos detalle.",
     "covered_by": 2,
     "others": [
      {
       "source": "La Razón",
-      "title": "La Guardia Urbana de Barcelona se arma con tásers",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTdnWmwxallvb0dCMGowVWhFeGJVYnNlUHRFdnBwTWJ3UC10c2l0LTY5YlcycC1WM00tTDRGc1pkVWZ5N241TWJuRXE1R1h3NmM1OUxDT0s0a3Vldmd2dThQUU54N1Rjc3JGMkd0ZzR3N2d5VUFrb0xfb0plRDZiQVJYSTlIVDVsbW9wZG1hQW0tbjRSNVQwanBVelNWd0xjSlFkTmk3c1FSUdIBvgFBVV95cUxNWGpfemdIX0x4NnB4NWwxOEpkMWF6RjZOWDRSQW5yeDRRWVJvc1Uwc1ptdEdfTnRaUTRoRFRrSTBUa0c5Q1dmTmJsUkx3WlJqMmJOcURneGdLUUxhOWpkdURKVVJva2cweTZnckZQeW9ZT3RjSlVZTjYwZUp4S1RXLXpTczFsTkwwZ2ZPbzBRMVhFQW9TeU5XVVQ1TVdkQ0x5WnRSYlNUcWxDNENESTlRVm93S0c2czhtUlV2TjZn?oc=5"
+      "title": "Mercadona cambia su horario de Navidad: a qué hora cerrarán sus supermercados el 24 y el 31 de diciembre",
+      "link": "https://www.larazon.es/economia/mercadona-cambia-su-horario-de-navidad-a-que-hora-cerraran-sus-supermercados-el-24-y-el-31-de-diciembre_202612246b2b8711182d56027db73e17.html"
      }
     ]
    },
    {
-    "title": "Copa Nadal, Concierto de San Esteban o el musical del Super3: los planes del fin de semana",
-    "summary": "Copa Nadal, Concierto de San Esteban o el musical del Super3: los planes del fin de semana The New Barcelona Post",
-    "source": "The New Barcelona Post",
-    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNlQ1R2ltaFNhZ1B1YmdaeTM5R2RlMmtTeUNmdWo0VU80aUhMMDM0Z2FfamNqREctSW1ULVVIQ0RHcFJpNExFc1Rhc3dZNWY2VlVBbG9QN3FTQ1NNblpleVVXbThPY3ZPOTM3b3dweGVCVmJvWUh4OFNqSkZlOXMyekNHXzEzX3BSMlJqMllBVDVfd0pRUWRSajZBNXY?oc=5",
-    "why": "Elegimos The New Barcelona Post porque incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
+    "title": "Discurso de Navidad del Rey Felipe VI: horario, canal de televisión y dónde ver",
+    "summary": "Este jueves 24 de diciembre, día de Nochebuena, se celebra una de las tradiciones más seguidas de las navidades en España: el mensaje de Navidad de Su Majestad el Rey Felipe VI . El monarca aprovecha esta fecha señalada para compartir con los españoles unas palabras de afecto y una reflexión de cara al año que comienza.Los temas a tratar recorren desde la actualidad política hasta la realidad coti",
+    "source": "ABC",
+    "link": "https://www.abc.es/play/television/noticias/discurso-navidad-rey-felipe-2026-horario-canal-20261224050000-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Confidencial aporta menos detalle.",
     "covered_by": 2,
     "others": [
+     {
+      "source": "El Confidencial",
+      "title": "Discurso de Navidad del Rey: horario y dónde ver por TV en directo el mensaje de Felipe VI",
+      "link": "https://www.elconfidencial.com/espana/2026-12-24/discurso-navidad-rey-horario-donde-ver-tv-directo-mensaje-felipe-vi-1qrt_4493047/"
+     }
+    ]
+   },
+   {
+    "title": "Sara Sieira, el relevo del 'martillo' de Armengol como letrada mayor del Congreso",
+    "summary": "Hasta ahora secretaria general del Senado, regresa a la Cámara Baja para sustituir a Fernando Galindo Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/espana/2026/12/23/6b2c109ae85eceee758b45be.html",
+    "why": "Elegimos El Mundo porque tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "El Independiente",
+      "title": "Álvarez de Toledo fulmina a Galindo como letrado mayor del Congreso y nombra a Sara Sieira",
+      "link": "https://www.elindependiente.com/espana/2026/12/23/alvarez-de-toledo-fulmina-a-galindo-como-letrado-mayor-del-congreso-y-nombra-a-sara-sieira/"
+     },
+     {
+      "source": "El Debate",
+      "title": "Álvarez de Toledo fulmina al letrado mayor del Congreso que avaló la tramitación de la amnistía",
+      "link": "https://www.eldebate.com/espana/20261223/alvarez-toledo-fulmina-letrado-mayor-congreso-avalo-tramitacion-amnistia_494899.html"
+     }
+    ]
+   },
+   {
+    "title": "El juez del ‘caso Plus Ultra’ desvela maniobras de Anticorrupción para quitarle el sumario",
+    "summary": "El caso Plus Ultra, que se instruye en la Audiencia Nacional por la concesión de una ayuda pública de 53 millones de euros a la aerolínea en plena pandemia, afronta una nueva dimensión. La causa abierta por delitos de tráfico de influencias y blanqueo de capitales, entre otros – en la que también está siendo investigado el expresidente del Gobierno José Luis Rodríguez Zapatero y sus dos hijas por ",
+    "source": "infoLibre",
+    "link": "https://www.infolibre.es/justicia/juez-caso-plus-ultra-desvela-maniobras-anticorrupcion-quitarle-sumario_1_2243256.html",
+    "why": "Elegimos infoLibre porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "El Independiente",
+      "title": "Calama podría dejar el 'caso Plus Ultra' a dos meses de que Zapatero vuelva a declarar",
+      "link": "https://www.elindependiente.com/espana/2026/12/24/calama-podria-pasar-caso-plus-ultra-otro-juez-dos-meses-zapatero-vuelva-declarar/"
+     }
+    ]
+   },
+   {
+    "title": "Murcia, la región que ha conseguido dar una segunda vida al 98% del agua que depura",
+    "summary": "Cada año, la Región trata unos 120 hectómetros cúbicos de agua y consigue que el 98% vuelva a utilizarse en la agricultura. Ahora, el sistema evoluciona con Inteligencia Artificial ¿Qué ocurre con el agua que se va por el desagüe? Lo habitual es pensar que, una vez utilizada, termina su utilidad. Sin embargo, en la Región de Murcia buena parte de esa agua vuelve a tener un futuro. Tras pasar por l",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/edcreativo/murcia-region-conseguido-dar-segunda-vida-98-agua-depura_1_13753279.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "El Debate",
+      "title": "Así ha convertido la Región de Murcia la escasez de agua en un modelo europeo",
+      "link": "https://www.eldebate.com/ed-branded/20261223/asi-ha-convertido-la-region-de-murcia-la-escasez-de-agua-en-un-modelo-europeo_492600.html"
+     }
+    ]
+   }
+  ],
+  "international": [
+   {
+    "title": "Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU",
+    "summary": "La diplomática guyanesa Catherine Pollard se ha convertido en la primera mujer en dirigir Naciones Unidas en toda la historia de la institución, tras su nombramiento por la Asamblea General como Secretaria General en funciones durante dos meses, a partir del 1 de enero de 2027, hasta el 28 de febrero.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/internacional/noticia-catherine-pollard-jura-cargo-primera-secretaria-general-funciones-historia-onu-20261223212547.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. France 24 aporta menos detalle.",
+    "covered_by": 6,
+    "others": [
+     {
+      "source": "elDiario.es",
+      "title": "La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard",
+      "link": "https://www.eldiario.es/internacional/asamblea-onu-nombra-secretaria-general-interina-catherine-pollard_1_13757372.html"
+     },
+     {
+      "source": "Euronews",
+      "title": "La ONU nombra a Catherine Pollard secretaria general interina por 2 meses",
+      "link": "https://es.euronews.com/2026/12/24/la-onu-nombra-a-catherine-pollard-secretaria-general-interina-por-2-meses"
+     },
+     {
+      "source": "Noticias ONU",
+      "title": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
+      "link": "https://news.un.org/feed/view/es/story/2026/12/1542331"
+     },
+     {
+      "source": "Infobae",
+      "title": "La ONU prepara la designación de Catherine Pollard como secretaria general interina ante la falta de acuerdo sobre el sucesor de Guterres",
+      "link": "https://www.infobae.com/america/mundo/2026/12/23/la-onu-prepara-la-designacion-de-catherine-pollard-como-secretaria-general-interina-ante-la-falta-de-acuerdo-sobre-el-sucesor-de-guterres/"
+     },
+     {
+      "source": "France 24",
+      "title": "La Asamblea General de la ONU designa a la guyanesa Catherine Pollard como secretaria general interina",
+      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261223-la-asamblea-general-de-la-onu-designa-a-catherine-pollard-como-secretaria-general-interina"
+     }
+    ]
+   },
+   {
+    "title": "EE.UU. y China prorrogan seis meses la tregua arancelaria",
+    "summary": "Estados Unidos y China prolongarán hasta el 10 de julio la tregua sobre los aranceles que se aplican recíprocamente, anunció el miércoles el secretario del Tesoro estadounidense, Scott Bessent.Las relaciones comerciales entre las dos mayores economías del mundo han sido turbulentas durante el segundo mandato de Donald Trump.Las dos principales potencias económicas habían acordado suspender una ser",
+    "source": "ABC",
+    "link": "https://www.abc.es/internacional/eeuu-china-prorrogan-seis-meses-tregua-arancelaria-20261223224140-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 6,
+    "others": [
+     {
+      "source": "elDiario.es",
+      "title": "Estados Unidos y China acuerdan extender seis meses la tregua comercial",
+      "link": "https://www.eldiario.es/internacional/estados-unidos-china-acuerdan-extender-seis-meses-tregua-comercial_1_13757458.html"
+     },
+     {
+      "source": "Europa Press",
+      "title": "EEUU y China acuerdan extender por otros seis meses su tregua comercial, hasta julio de 2027",
+      "link": "https://www.europapress.es/internacional/noticia-eeuu-china-acuerdan-extender-otros-seis-meses-tregua-comercial-julio-2027-20261223233431.html"
+     },
+     {
+      "source": "Infobae",
+      "title": "Estados Unidos y China extendieron por seis meses la tregua comercial",
+      "link": "https://www.infobae.com/america/mundo/2026/12/23/estados-unidos-y-china-extendieron-por-seis-meses-la-tregua-comercial/"
+     },
+     {
+      "source": "El País",
+      "title": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+      "link": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html"
+     },
      {
       "source": "La Vanguardia",
-      "title": "Los mejores planes para hacer en Barcelona este fin de semana",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTGJVZkxoTG1Oak55SkVxb05ZTUZBQlhmcGJSOUlsRVBsMHZ0dFc2NmZJVXZadjdQYUtwRF9Ed040WWFZUV9FQy1VSTR5cEFTSUIxTUZqTF9TTnZJejVYZms4YWxGT09TbVQxQXVhTTNWYU9XZHZvWVFvVzNxZWQ4Z3NCZ0VKMXhTZVIzRWhqUTc2aW5zVDEyR9IBngFBVV95cUxQMHVaV0w1OTd5dHJ4Z3NTRkdGTkNTLWdpMGxlYVRlbUVlblV3N1RVT1NsVUFTVGpBV1JrcnRxem9tU0ZMZzJJLUhNUi1xcTN0dk1XUUpuelVqbEhxR3BReWVPOXJIX05LYmxROWtNbjFaWk9VRFJGZmx4MUViZllTY09MRFRNbE13TFVxT2o1b09MUXlsSjY4YWVXcDBIZw?oc=5"
+      "title": "Estados Unidos y China prorrogan seis meses su tregua arancelaria",
+      "link": "https://www.lavanguardia.com/internacional/20261223/11716096/estados-unidos-china-prorrogan-seis-meses-tregua-arancelaria.html"
      }
     ]
    },
    {
-    "title": "Barcelona, predicción unánime para ganar LaLiga en 2027… ¿y Champions?",
-    "summary": "Barcelona, predicción unánime para ganar LaLiga en 2027… ¿y Champions? ESPN Argentina",
-    "source": "ESPN Argentina",
-    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT3doMDdwNzJod1czb3AtVHdJcW1CckN6bi1EdEZOaUxjeENaeGphSUJKd0NLTlY4SWhIQ0xHcW93ODU5b0hTWERkLVNqSlYyc3Fodko0MXh6U2xKM2NGWlpzS2xZMXlXNHJ1TnRnYk9zWE9lTVNuNllVMnJiaDVpMG5VZDA4U3FmV2pCQ1AxSUluaDdCMHJ5OHNKWWNxUXVGU1JKS2FFVlNsX1Y4bTVPYXN1SUhEZw?oc=5",
-    "why": "Elegimos ESPN Argentina porque incluye datos concretos, tiene un titular claro y sobrio. ESPN Deportes aporta menos detalle.",
-    "covered_by": 2,
+    "title": "Francia adelanta las elecciones presidenciales para evitar que coincidan con el 1º de mayo",
+    "summary": "Francia modificará el calendario de sus próximas elecciones presidenciales y adelantará una semana las dos jornadas de votación para evitar que la segunda vuelta coincida con el contexto de movilizaciones sindicales del Día Internacional del Trabajo. Según anunció este miércoles 23 de diciembre el Elíseo, los comicios se celebrarán finalmente el 11 y el 25 de abril, en lugar del 18 de abril y el 2",
+    "source": "France 24",
+    "link": "https://www.france24.com/es/europa/20261223-francia-adelanta-las-elecciones-presidenciales-para-evitar-que-coincidan-con-el-1-de-mayo",
+    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 6,
     "others": [
      {
-      "source": "ESPN Deportes",
-      "title": "Barcelona, predicción unánime para ganar LaLiga en 2027… ¿y Champions?",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ1BrX2QtRDRheEx5cHZOcldHMVk5bC1XQS1PczlLMGlNX25sTlJWZDAtcDRFamZjRVhhSkpLN0VPVExhLUhOMWtXWjBMYkVRWk95UXltaGVGa01na096OXNhQi1rb2dEZHNPdXdXdnpmdWx6T1lKY3BmdEd1RXB0MmN1SHJCNDh3QkFSRkpjWUNOVVlSaDdsejhnUG1jaXNOQWpFbnBLVk5UaGFiQXZUMFU4R0RRR3NGOFZWemVn?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "Barcelona dispara el IBI a pisos turísticos pero la medida caerá al derogarse el decreto Maricarmen",
-    "summary": "El pleno municipal también aprueba, con más recorrido, incrementar de manera gradual la tasa a los cruceristas de escala para llegar a los 24 euros diarios en el 2030",
-    "source": "La Vanguardia Barcelona",
-    "link": "https://www.lavanguardia.com/local/barcelona/20261223/11715700/barcelona-dispara-ibi-pisos-turisticos-medida-caera-derogarse-decreto-maricarmen.html",
-    "why": "Elegimos La Vanguardia Barcelona porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "others": [
+      "source": "RFI Español",
+      "title": "Francia adelanta la celebración de sus elecciones presidenciales de 2027",
+      "link": "https://www.rfi.fr/es/europa/20261223-francia-adelanta-la-celebraci%C3%B3n-de-sus-elecciones-presidenciales-de-2027"
+     },
+     {
+      "source": "El Confidencial",
+      "title": "Macron adelanta las elecciones presidenciales al 11 de abril, con la segunda vuelta estipulada para el 25 de ese mes",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-23/macron-adelanta-las-elecciones-presidenciales-al-11-de-abril_4493440/"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Francia adelanta una semana las dos jornadas de las presidenciales para evitar que el 1 de mayo sea jornada de reflexión",
+      "link": "https://www.elmundo.es/internacional/2026/12/23/6b2bf02921efa0756e8b4588.html"
+     },
+     {
+      "source": "El País",
+      "title": "Francia adelanta una semana las presidenciales para que no coincidan con el Primero de Mayo",
+      "link": "https://elpais.com/internacional/2026-12-23/francia-adelanta-una-semana-las-presidenciales-para-que-no-coincidan-con-el-primero-de-mayo.html"
+     },
      {
       "source": "La Vanguardia",
-      "title": "Barcelona dispara el IBI a pisos turísticos pero la medida caerá al derogarse el decreto Maricarmen",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUDZROG9xX0hzOHdJR013NWpxY21pR2t2Nl9Ic3BXYXFwUTZfMkVWOTBxaWtTRTdYMDRTY3ViZmtzakxuY3VrTmt2WTZlaVZ0LXQxbDJKQms1a01OemVaN0cxZjhYZWpydktSUzhQQlVueVRvRWcteTlSc2theXJkc1NDN0Q3RGlod3VVSnByWnJLUUlZU3o2RVNLZHpzZWtTQ1BwSHlLcnVOd1FMNjc1RElYRGxqalRjS3NVaEtPVDhxckxralJySHV1djA2ajVVVFZxWV9Qam13Z0NneTB6aGlB0gHnAUFVX3lxTE95Z3ZpMVA5TGVZZmRfQkF4YmRhYVd1SlJ5YkpjMXFhVFJPcFY4NlF5UXpkVExCRlhDRWh2LVFEcGdQZFh3eDhGdkY3b3l2WmtRWHNLQjUxRHpsM19uRHVDVDN6dGtZdGRuaWUzcHEyWjZ2Rm1vc0RBOEdhNy04RmM1dWJXdUhXdzVfY2hpOGVlcXpTUWk4dDZOWlVQckNMVzhJczlYTWIxUXB2eDVveTdmeXZLcWZhQmY3emdpT2twRWdRMEdyRmlleDVNM3QtZUFtWWo2MzFfU3Y5SktrVG5CQjBVLW1qRQ?oc=5"
+      "title": "Francia adelanta una semana las presidenciales para evitar el Primero de Mayo",
+      "link": "https://www.lavanguardia.com/internacional/20261223/11715970/francia-adelanta-semana-presidenciales-evitar-primero-mayo.html"
      }
     ]
+   },
+   {
+    "title": "El movimiento estudiantil que ganó las elecciones en Serbia ya tiene primer ministro: un exjefe del Banco Nacional",
+    "summary": "Las asambleas de universitarios serbios tras la Lista de Estudiantes han elegido al economista Dejan Soskic dos meses después de derrocar al líder nacionalista Aleksandar Vucic Cómo el experimento político de un movimiento estudiantil logró derrotar en las urnas al gran líder nacionalista serbio Las asambleas de universitarios serbios tras la Lista de Estudiantes , ganadora de las elecciones del p",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/internacional/movimiento-estudiantil-gano-elecciones-serbias-primer-ministro-exjefe-banco-nacional_1_13755242.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
+    "covered_by": 4,
+    "others": [
+     {
+      "source": "Infobae",
+      "title": "Dejan Soskic fue nombrado primer ministro designado de Serbia",
+      "link": "https://www.infobae.com/america/mundo/2026/12/23/dejan-soskic-fue-nombrado-primer-ministro-designado-de-serbia/"
+     },
+     {
+      "source": "El País",
+      "title": "La Lista Estudiantil de Serbia elige a un exgobernador del banco central como candidato a primer ministro",
+      "link": "https://elpais.com/internacional/2026-12-23/la-lista-estudiantil-de-serbia-elige-a-un-exgobernador-del-banco-central-como-candidato-a-primer-ministro.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "La Lista Estudiantil de Serbia propone al economista Dejan Soskic para el cargo de primer ministro",
+      "link": "https://www.lavanguardia.com/internacional/20261223/11715786/lista-estudiantil-serbia-propone-economista-dejan-soskic-cargo-primer-ministro.html"
+     }
+    ]
+   },
+   {
+    "title": "Rescatan a unos 25 mineros atrapados en mina inundada en Bolivia",
+    "summary": "Los trabajadores quedaron atrapados tras ser sorprendidos por una riada y permanecieron bajo tierra por muchas horas, sin agua y comida.",
+    "source": "DW Español",
+    "link": "https://www.dw.com/es/rescatan-a-unos-25-mineros-atrapados-en-mina-inundada-en-bolivia/a-80290369?maca=spa-rss-sp-top-547-rdf",
+    "why": "Elegimos DW Español porque incluye datos concretos, tiene un titular claro y sobrio. El Mundo aporta menos detalle.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "El Mundo",
+      "title": "Los estragos del 'Superniño': operación rescate en Bolivia tras quedar atrapados 27 trabajadores en una mina inundada",
+      "link": "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html"
+     },
+     {
+      "source": "El País",
+      "title": "El Gobierno de Bolivia coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada",
+      "link": "https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html"
+     }
+    ]
+   },
+   {
+    "title": "Un dron impactó en la sede de la Cruz Roja Internacional en Kiev a horas del comienzo de la tregua de Navidad",
+    "summary": "El organismo asegura que el edificio estaba señalizado y que había notificado su ubicación. Una ofensiva con 76 misiles y más de 240 drones dejó al menos 17 muertos en Ucrania",
+    "source": "Infobae",
+    "link": "https://www.infobae.com/america/mundo/2026/12/23/un-dron-impacto-en-la-sede-de-la-cruz-roja-internacional-en-kiev-a-horas-de-la-tregua-de-navidad/",
+    "why": "Elegimos Infobae porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "DW Español",
+      "title": "Un bombardeo ruso incendia sede de la Cruz Roja en Kiev",
+      "link": "https://www.dw.com/es/un-bombardeo-ruso-incendia-sede-de-la-cruz-roja-en-kiev/a-80290170?maca=spa-rss-sp-top-547-rdf"
+     },
+     {
+      "source": "Euronews",
+      "title": "Canadá llama a consultas al embajador ruso tras un ataque que dañó su sede diplomática y la de la Cruz Roja",
+      "link": "https://es.euronews.com/2026/12/23/canada-convoca-embajador-ruso-tras-ataque-kiev-dano-sede-diplomatica-cruz-roja"
+     }
+    ]
+   },
+   {
+    "title": "¿Qué implica el nombramiento de Cayetana Álvarez de Toledo como presidenta del Congreso de España?",
+    "summary": "España constituyó un nuevo Congreso de los Diputados y Senado en medio de las negociaciones entre el Partido Popular y Vox para consolidar un nuevo Gobierno. Uno de los nombramientos más destacados fue el de Cayetana Álvarez de Toledo, del Partido Popular (PP), como presidenta del Congreso. En France 24 hablamos con Jordi Sarrión-Carbonell, analista y consultor político, sobre este y otros nuevos ",
+    "source": "France 24",
+    "link": "https://www.france24.com/es/video/20261223-qu%C3%A9-implica-el-nombramiento-de-cayetana-%C3%A1lvarez-de-toledo-como-presidenta-del-congreso-de-espa%C3%B1a",
+    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "Euronews",
+      "title": "Cayetana Álvarez de Toledo, elegida nueva presidenta del Congreso en España con 186 votos a favor",
+      "link": "https://es.euronews.com/2026/12/23/espana-constituye-las-cortes-las-claves-de-la-nueva-legislatura-con-el-reparto-de-poder-en"
+     }
+    ]
+   },
+   {
+    "title": "Rusia mata al menos a 14 personas en Ucrania horas antes del comienzo de la tregua navideña",
+    "summary": "A pocas horas de que entre en vigor la tregua navideña pactada entre Rusia y Ucrania con la mediación de Estados Unidos, Putin no afloja su intensidad bélica y continúa atacando al país vecino. Una ofensiva que, según informa la agencia de noticias Reuters, se ha cobrado este miércoles la vida de, al menos, 14 personas. Decenas de misiles balísticos cayeron en Kiev durante la madrugada del miércol",
+    "source": "ABC",
+    "link": "https://www.abc.es/internacional/rusia-mata-personas-ucrania-horas-comienzo-tregua-20261223101408-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "El País",
+      "title": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
+      "link": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html"
+     }
+    ]
+   },
+   {
+    "title": "Estados Unidos revoca o deniega visas a 20 políticos en Guatemala",
+    "summary": "La lista incluye a cuatro aspirantes presidenciales; EE.UU. justificó la medida en apoyar los esfuerzos de Guatemala por mantener sus elecciones libres de la influencia del narcotráfico.",
+    "source": "DW Español",
+    "link": "https://www.dw.com/es/estados-unidos-revoca-o-deniega-visas-a-20-políticos-en-guatemala/a-80290443?maca=spa-rss-sp-top-547-rdf",
+    "why": "Elegimos DW Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "New York Times (español)",
+      "title": "EE. UU. revoca las visas de algunos políticos de Guatemala",
+      "link": "https://www.nytimes.com/es/2026/12/23/espanol/america-latina/trump-revoca-visas-guatemaltecos.html"
+     }
+    ]
+   },
+   {
+    "title": "La Fuerza Aérea de Finlandia derriba un dron tras una incursión de su espacio aéreo",
+    "summary": "La Fuerza Aérea de Finlandia ha anunciado este miércoles la detección y derribo de un dron que realizó una incursión en su espacio aéreo a las 11.55 horas en la zona de Havukkamaki, en el centro del país.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/internacional/noticia-fuerza-aerea-finlandia-derriba-dron-incursion-espacio-aereo-20261223142345.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "elDiario.es",
+      "title": "La Fuerza Aérea finlandesa confirma que el dron derribado en Finlandia procedía de Rusia",
+      "link": "https://www.eldiario.es/internacional/fuerza-aerea-finlandesa-confirma-dron-derribado-finlandia-procedia-rusia_1_13757342.html"
+     }
+    ]
+   },
+   {
+    "title": "Corea del Norte reacciona con amenazas al plan de rearme japonés",
+    "summary": "Corea del Norte amenaza con atacar Japón, país que fortalece sus capacidades militares al este del continente asiático. Pyongyang asegura que las acciones de Tokio son imprudentes y por lo cual desplegarán armas de largo alcance en zonas estratégicas que apuntarán a Japón. Tokio ha destinado más recursos a sus Fuerzas de Defensa con el objetivo de estar listo en caso de una guerra en la región e i",
+    "source": "RFI Español",
+    "link": "https://www.rfi.fr/es/asia-pacifico/20261223-corea-del-norte-reacciona-con-amenazas-al-plan-de-rearme-japon%C3%A9s",
+    "why": "Elegimos RFI Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "Euronews",
+      "title": "Corea del Norte amenaza con atacar a Japón por su \"imprudente\" rearme militar",
+      "link": "https://es.euronews.com/2026/12/23/corea-del-norte-amenaza-con-atacar-a-japon-por-su-imprudente-rearme-militar"
+     }
+    ]
+   },
+   {
+    "title": "Rusia anuncia el comienzo de la primera tregua de estas Navidades en Ucrania",
+    "summary": "El Ministerio de Defensa de Rusia ha anunciado este miércoles el comienzo de la primera de los, en principio, tres ceses de hostilidades declarados por Moscú durante la guerra de Ucrania con motivo de la Navidad.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/internacional/noticia-rusia-anuncia-comienzo-primera-tregua-navidades-ucrania-20261223221858.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "Infobae",
+      "title": "Donald Trump celebró el comienzo de la tregua entre Rusia y Ucrania y dijo que podría ser el comienzo del fin de la guerra",
+      "link": "https://www.infobae.com/america/mundo/2026/12/24/donald-trump-celebro-el-comienzo-de-la-tregua-entre-rusia-y-ucrania-y-dijo-que-podria-ser-el-comienzo-del-fin-de-la-guerra/"
+     }
+    ]
+   },
+   {
+    "title": "Explosión en la fábrica de TNT en Serbia: qué se sabe hasta ahora",
+    "summary": "Los servicios de inteligencia de EE UU apuntan a una operación de Rusia, según ‘The New York Times’, pero la Fiscalía serbia todavía no descarta que se trate de una negligencia industrial",
+    "source": "El País",
+    "link": "https://elpais.com/internacional/2026-12-24/explosion-en-la-fabrica-de-tnt-en-serbia-que-se-sabe-hasta-ahora.html",
+    "why": "Elegimos El País porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "DW Español",
+      "title": "Tras la explosión en Serbia, ¿es seguro producir TNT en Polonia?",
+      "link": "https://www.dw.com/es/tras-la-explosión-en-serbia-¿es-seguro-producir-tnt-en-polonia/a-80289456?maca=spa-rss-sp-top-547-rdf"
+     }
+    ]
+   },
+   {
+    "title": "Paraguay declara la \"catástrofe climática\" por las inundaciones vinculadas a El Niño",
+    "summary": "Miles de personas han tenido que abandonar sus hogares por las inundaciones y las tormentas que afectan al país. La medida permitirá movilizar al Ejército para participar en las evacuaciones, los rescates y el reparto de ayuda.",
+    "source": "Euronews",
+    "link": "https://es.euronews.com/2026/12/23/paraguay-declara-catastrofe-climatica-inundaciones-vinculadas-el-nino",
+    "why": "Elegimos Euronews porque ofrece un resumen más completo, tiene un titular claro y sobrio. France 24 aporta menos detalle.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "France 24",
+      "title": "Paraguay declara la \"catástrofe climática\" durante 120 días por las inundaciones que dejan al menos 26 muertos",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-paraguay-declara-la-cat%C3%A1strofe-clim%C3%A1tica-durante-120-d%C3%ADas-por-las-inundaciones-que-dejan-al-menos-26-muertos"
+     }
+    ]
+   },
+   {
+    "title": "Catherine Pollard asumió como la primera mujer al frente de la ONU en medio del bloqueo para elegir al sucesor de Antonio Guterres",
+    "summary": "La diplomática guyanesa, de 66 años, asumirá el 1 de enero de 2027 la secretaría general interina durante dos meses, tras una resolución aprobada por aclamación por los 193 Estados miembros",
+    "source": "Infobae",
+    "link": "https://www.infobae.com/america/mundo/2026/12/23/catherine-pollard-asumio-como-la-primera-mujer-al-frente-de-la-onu-en-medio-del-bloqueo-para-elegir-sucesor-de-antonio-guterres/",
+    "why": "Elegimos Infobae porque ofrece un resumen más completo, incluye datos concretos.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "BBC Mundo",
+      "title": "Quién es Catherine Pollard, nombrada líder interina de la ONU ante el insólito bloqueo para elegir el cargo al que aspira América Latina",
+      "link": "https://www.bbc.com/mundo/articles/cm4ggxw0n3gko?at_medium=RSS&at_campaign=rss"
+     }
+    ]
+   }
+  ],
+  "local": [
+   {
+    "title": "L’Ajuntament descarta el soterrament i farà una cobertura acústica en un tram de la ronda de Dalt",
+    "summary": "L’Ajuntament de Barcelona continuarà en anys vinents amb el projecte de cobertura de la ronda de Dalt. Amb el tram entre l’Institut Vall d’Hebron i l’avinguda de Vallcarca executant-se, el govern de Jaume Collboni ha anunciat aquest dimecres les pròximes dues fases de cobertura de la ronda de Dalt, la 3 i la 4, entre … Continued",
+    "source": "Tot Barcelona",
+    "link": "https://www.totbarcelona.cat/urbanisme/ajuntament-descarta-soterrament-cobertura-acustica-ronda-dalt-762907/",
+    "why": "Elegimos Tot Barcelona porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "others": [
+     {
+      "source": "VilaWeb",
+      "title": "Barcelona descarta de soterrar un tram d’1,25 quilòmetres de la ronda de Dalt i opta per una cobertura acústica",
+      "link": "https://www.vilaweb.cat/noticies/barcelona-ronda-dalt-soterrament-cobertura-acustica/"
+     },
+     {
+      "source": "Catalunya Press",
+      "title": "Barcelona descarta soterrar la Ronda de Dalt",
+      "link": "https://www.catalunyapress.cat/article/successos/2026-12-23/6144249-barcelona-descarta-soterrar-ronda-dalt"
+     },
+     {
+      "source": "Nació Digital",
+      "title": "Barcelona descarta soterrar la ronda de Dalt i aposta per una «cobertura acústica»",
+      "link": "https://naciodigital.cat/societat/barcelona-descarta-soterrar-la-ronda-de-dalt-i-aposta-per-una-cobertura-acustica.html"
+     }
+    ]
+   },
+   {
+    "title": "Barcelona ja pot comprar pistoles Taser per a la Guàrdia Urbana",
+    "summary": "Per comprar les 22 pistoles Taser que l’equip de govern municipal volia adquirir per a la Guàrdia Urbana, l’Ajuntament de Barcelona necessitava primer un reglament que en regulés l’ús. Aquest dimecres el consistori ha aprovat definitivament aquesta normativa que fixa el marc jurídic i operatiu d’aquesta arma –que el govern municipal considera a mig camí entre la porra extensible i l’arma de foc–, ",
+    "source": "Ara",
+    "link": "https://www.ara.cat/societat/barcelona/barcelona-ja-pot-comprar-pistoles-taser-guardia-urbana_1_5952188.html",
+    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "others": [
+     {
+      "source": "Nació Digital",
+      "title": "El PSC i la dreta porten les pistoles Taser a la Guàrdia Urbana de Barcelona",
+      "link": "https://naciodigital.cat/societat/el-psc-i-la-dreta-porten-les-pistoles-taser-a-la-guardia-urbana-de-barcelona.html"
+     },
+     {
+      "source": "3CatInfo",
+      "title": "La Guàrdia Urbana de Barcelona disposarà de pistoles Taser després d'aprovar el reglament d'ús",
+      "link": "https://www.3cat.cat/3catinfo/la-guardia-urbana-de-barcelona-disposara-de-pistoles-taser-despres-daprovar-el-reglament-dus/noticia/3446904/"
+     },
+     {
+      "source": "El Nacional",
+      "title": "Aprovació definitiva: la Guàrdia Urbana de Barcelona disposarà de pistoles Taser",
+      "link": "https://www.elnacional.cat/ca/barcelona/aprovacio-definitiva-guardia-urbana-barcelona-disposara-pistoles-taser_1744362_102.html"
+     }
+    ]
+   },
+   {
+    "title": "Un detingut i un ferit per arma blanca en una baralla per un robatori al port de Barcelona",
+    "summary": "(ACN) Un home ha estat detingut i un altre ha resultat ferit per arma blanca arran d’una baralla originada per un intent de robatori. La disputa s’ha iniciat després que el jove detingut, de 18 anys, intentés robar diferents objectes a la persona ferida al moll d’Espanya, al port de Barcelona, segons ha avançat El […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/societat/detingut-ferit-arma-blanca-baralla-robatori-port-barcelona/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "Catalunya Press",
+      "title": "Detingut a Barcelona després de ferir un altre jove amb arma blanca",
+      "link": "https://www.catalunyapress.cat/article/successos/2026-12-23/6144381-detingut-barcelona-despres-ferir-altre-jove-amb-arma-blanca"
+     },
+     {
+      "source": "Nació Digital",
+      "title": "Un ferit per arma blanca en una una baralla per un robatori al Port de Barcelona",
+      "link": "https://naciodigital.cat/societat/un-ferit-per-arma-blanca-en-una-una-baralla-per-un-robatori-al-port-de-barcelona.html"
+     }
+    ]
+   },
+   {
+    "title": "Barcelona dispara la tasa turística a los cruceristas de escala",
+    "summary": "El Ayuntamiento aprueba definitivamente el recargo municipal de este impuesto, que obligará a los visitantes a pagar 30 euros en 2030 por desembarcar en la ciudad Otras informaciones: El Port de Barcelona cierra la Terminal C de cruceros",
+    "source": "Metrópoli Abierta",
+    "link": "https://metropoliabierta.elespanol.com/informacion-municipal/20261223/barcelona-dispara-tasa-turistica-cruceristas-escala/1003742822980_0.html",
+    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. 20minutos Barcelona aporta menos detalle.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "elDiario.es Catalunya",
+      "title": "Barcelona incrementa hasta un 150% el IBI en los pisos turísticos y aumenta a 24 euros la tasa a los cruceristas de escala",
+      "link": "https://www.eldiario.es/catalunya/barcelona-incrementa-150-ibi-pisos-turisticos-aumenta-24-euros-tasa-cruceristas-escala_1_13755510.html"
+     },
+     {
+      "source": "20minutos Barcelona",
+      "title": "Barcelona elevará hasta el 150% el recargo del IBI a los pisos turísticos y la tasa turística a los cruceristas de escala en 2027",
+      "link": "https://www.20minutos.es/cataluna/barcelona/barcelona-elevara-hasta-150-recargo-ibi-los-pisos-turisticos-tasa-turistica-los-cruceristas-escala-2027_7077168_0.html"
+     }
+    ]
+   },
+   {
+    "title": "Ramon Cunillera rep a títol pòstum la Medalla Josep Trueta al mèrit sanitari",
+    "summary": "Ramon Cunillera, exgerent de la Corporació de Salut del Maresme i la Selva, ha estat guardonat a títol pòstum amb la Medalla Josep Trueta al mèrit sanitari 2026, una distinció que atorga el Govern de la Generalitat a professionals que han contribuït de manera destacada a la millora del sistema sanitari català. La família de […] L'entrada Ramon Cunillera rep a títol pòstum la Medalla Josep Trueta a",
+    "source": "marina360",
+    "link": "https://marina360.cat/ramon-cunillera-rep-a-titol-postum-la-medalla-josep-trueta-al-merit-sanitari/",
+    "why": "Elegimos marina360 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "Lloret Gaceta",
+      "title": "Ramon Cunillera, exgerente de la Corporació de Salut del Maresme i la Selva, recibe a título póstumo la Medalla Josep Trueta 2026",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTjJJTGI3MkJCUl9wcjFwWUswNGdTUmh1QkNydGs0ZkJBcmoyTDFaLU9QRUtTWFJKZG1pbmdlSkw3bFI1TVROcDM4d3RRTmtCbThqTGpWaUZBT1ZEMlNJSnloMGI5cnZDT19fWHlqazl4eWVfc0JiLW5xdng2UjBsMjRteHhvOFlwU1ZIZGtuZHJWbmRYWXptUk14N0ZHOUQtN0VELUt6MFQ1cHJXeHdSdk8yQmk3V1VvYldPblIyaXhQU2hpZEE5bVhHZm1TdmJrUi1ubWIwV25MZFF5TnNFTGRJUHE5Z19n?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "Barcelona aprueba el reglamento de las Taser y desencalla la entrega de 22 pistolas eléctricas a la Guàrdia Urbana",
+    "summary": "El pleno municipal ha tramitado definitivamente el protocolo de uso de estas armas, que está previsto que se puedan empezar a usar durante el segundo semestre de 2027 PSC, Junts, PP y Vox dan el primer paso para comprar pistolas eléctricas a la Guàrdia Urbana de Barcelona El Ayuntamiento de Barcelona ha aprobado definitivamente este miércoles el reglamento que regula la dotación y el uso de las pi",
+    "source": "elDiario.es Catalunya",
+    "link": "https://www.eldiario.es/catalunya/barcelona-aprueba-reglamento-taser-desencalla-entrega-22-pistolas-electricas-guardia-urbana_1_13755700.html",
+    "why": "Elegimos elDiario.es Catalunya porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "El País Cataluña",
+      "title": "Barcelona aprueba el de uso de pistolas táser con los votos de PSC, Junts, PP y Vox",
+      "link": "https://elpais.com/espana/catalunya/2026-12-23/barcelona-aprueba-el-de-uso-de-pistolas-taser-con-los-votos-de-psc-junts-pp-y-vox.html"
+     }
+    ]
+   },
+   {
+    "title": "Más de 109 millones para ampliar el hospital de Calella y construir un sociosanitario en Mataró",
+    "summary": "Infraestructures.cat incluye ambos proyectos entre las principales licitaciones previstas para 2027, un año en el que la empresa pública calcula movilizar más de 1.025 millones de euros en obras y servicios",
+    "source": "La Vanguardia Maresme",
+    "link": "https://www.lavanguardia.com/local/maresme/20261223/11715826/mas-109-millones-ampliar-hospital-calella-construir-sociosanitario-mataro.html",
+    "why": "Elegimos La Vanguardia Maresme porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "Capgròs",
+      "title": "110 millones de euros para el nuevo sociosanitario de Mataró y la ampliación del Hospital de Calella",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2Jka01OZ2o3VENLZG15OEEyZWkwZ0h5dFRfRVU4eW03aHlXaHRpaUNQN0dPWVlSOVZNZGVHSThKN05VSnJYbEZaZGdYUWNXVlJIZzFWU1dWTFk2RDFFeDRhc050QnF2RXFTNERjb3dwRlZrWFUyekFHVTM2RTRZcjVzTzZVdUFVUXlMTWFPMDU1NmE1MHJiS3pkMy1yNTJLQzgtS2J0TEt6TFhfZUZvdWphV1Q2Y0dnaXAtd2NZbWpLMDhvNlZpcjNLbzl5TjJEUVkzVNIB2gFBVV95cUxNTkIyZGVyZFVwbkVramt5ZTNCNEdQZzkxSkpfTmpWaXNmVnlpMk5WbkRkdjB1QlBYbThTS3dYUkpBUFdSMmNDR2Nlc0hiRU1UbmR5RDlLd2R6YmgycFdMeUhkbTBHbmU2eVUtS3BwbXdTYjFRN3R1MzJhVmhWVDV2empZRENLVVFvajc0QXJLOEppX0llZHVHSVpVMVZXM3BsTlNIWTJpZHY4Q0kzczNpQTA3eTJ3UjNyZFZKaXVLZDBjUTN6UV9xVkVaXzE5TzZBMFI1NWhLNnJKZw?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "Badalona acumula basura en sus calles mientras la huelga de limpieza sigue sin desbloquearse",
+    "summary": "Los contenedores llenos y las quejas de vecinos y comerciantes marcan una nueva jornada de conflicto entre FCC y CCOO, que vuelven a reunirse este miércoles para intentar alcanzar un acuerdo Otras noticias: Albiol, sobre la huelga de limpieza en Badalona en plena Navidad: “Las alternativas planteadas por el Ayuntamiento y la empresa no han podido evitarla”",
+    "source": "Metrópoli Abierta",
+    "link": "https://metropoliabierta.elespanol.com/gran-barcelona/20261223/badalona-acumula-basura-calles-huelga-limpieza-sigue-sin-desbloquearse/1003742823076_0.html",
+    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "El País Cataluña",
+      "title": "La basura se acumula en las calles de Badalona por la huelga del servicio de limpieza",
+      "link": "https://elpais.com/espana/catalunya/2026-12-23/la-basura-se-acumula-en-las-calles-de-badalona-por-la-huelga-del-servicio-de-limpieza.html"
+     }
+    ]
+   },
+   {
+    "title": "Bonet defiende la gestión de Marcé con 'Narrar Barcelona': \"Es una residencia literaria, un encargo a una persona determinada\"",
+    "summary": "El pleno municipal ha aprobado, con el posicionamiento favorable de todos los grupos a excepción de la abstención de Vox, una reprobación al gobierno municipal de Jaume Collboni y ha exigido la dimisión del concejal de Cultura por este caso Otras informaciones: Marcé defiende la polémica residencia literaria de Barcelona y rebaja su coste a 50.000 euros: Junts y PP piden su dimisión",
+    "source": "Metrópoli Abierta",
+    "link": "https://metropoliabierta.elespanol.com/informacion-municipal/20261223/bonet-defiende-gestion-marce-narrar-barcelona-residencia-literaria-encargo-persona-determinada/1003742823075_0.html",
+    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "El País Cataluña",
+      "title": "El pleno de Barcelona pide la dimisión de Xavier Marcé por la residencia literaria ‘Narrar Barcelona’",
+      "link": "https://elpais.com/espana/catalunya/2026-12-23/el-pleno-de-barcelona-pide-la-dimision-de-xavier-marce-por-la-residencia-literaria-narrar-barcelona.html"
+     }
+    ]
+   },
+   {
+    "title": "Les obres de renovació de les xarxes d’aigua i clavegueram i de reurbanització d’un tram del carrer de Sant Cugat començaran després de Nadal",
+    "summary": "Es preveu que les obres comencin l’11 de gener. Consisteixen en la renovació a càrrec d’Aigües de Mataró de les xarxes d’abastament d’aigua potable i clavegueram del carrer de Sant Cugat, entre els carrers de Cuba i d’Iluro, i en la reurbanització del tram afectat que hi durà a terme l’Ajuntament en el marc del Pla de millora de paviments.",
+    "source": "Ajuntament de Mataró",
+    "link": "https://www.mataro.cat/ca/actualitat/noticies/2026/les-obres-de-renovacio-de-les-xarxes-d2019aigua-i-clavegueram-i-de-reurbanitzacio-d2019un-tram-del-carrer-de-sant-cugat-comencaran-despres-de-nadal",
+    "why": "Elegimos Ajuntament de Mataró porque ofrece un resumen más completo, incluye datos concretos.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "Capgròs",
+      "title": "Mataró ampliarà les voreres del tram més cèntric del carrer Sant Cugat",
+      "link": "https://capgros.elnacional.cat/ca/mataro/mataro-ampliara-voreres-tram-mes-centric-carrer-sant-cugat_820246_102.html"
+     }
+    ]
+   },
+   {
+    "title": "Mercats de Nadal a Catalunya 2026: les 10 fires nadalenques que no et pots perdre",
+    "summary": "Busques mercats de Nadal a Catalunya amb encant i prop de Barcelona per visitar el 2026? Les fires de Nadal que hi ha arreu del territori són l’excusa perfecta per fer una escapada en família per buscar tions, pessebres, avets i també menjar per preparar-se per a les festes. Alguns d’aquests espais obriran portes des […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/agenda/mercats-nadal-catalunya-fires/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "“Deixar la història en mans dels polítics és molt perillós”",
+    "summary": "L’alemanya Aleida Assmann (Bethel, 1947) és una de les pensadores que més han reflexionat a Europa sobre com les societats conviuen amb les ferides del passat. Professora emèrita de la Universitat de Constança, va bastir les bases de la memòria cultural, una tasca que el 2018 li va valer el Premi de la Pau del Comerç Llibreter Alemany. Assmann, que va ser a Barcelona per parlar de memòria i migrac",
+    "source": "Ara",
+    "link": "https://www.ara.cat/cultura/memoria-historica/deixar-historia-mans-dels-politics-perillos_128_5947910.html",
+    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
    },
    {
     "title": "El pessebre més desenfadat de Barcelona torna per 16è any consecutiu a La Casa dels Entremesos",
@@ -370,15 +868,6 @@
     "others": []
    },
    {
-    "title": "Un dels episodis d'inundacions del 2026, a la part més propera al riu, de Cornellà de Llobregat",
-    "summary": "El risc d’inundació és “generalitzat” a tot Catalunya. És la conclusió de Protecció Civil a partir de les noves dades actualitzades de l’Agència Catalana de l’Aigua (ACA), que estimen que prop d’un milió de persones viuen en zones inundables, 300.000 més respecte a les últimes xifres. Aquest increment de població, a més, “és especialment en grans nuclis urbans de l’àmbit metropolità”, com el Baix ",
-    "source": "Ara",
-    "link": "https://www.ara.cat/societat/medi-ambient/milio-catalans-viuen-zones-risc-d-inundacio_1_5952918.html",
-    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
     "title": "Exposicions a Barcelona: la teva agenda de museus",
     "summary": "Quina exposició de Barcelona vols visitar? Aquesta és l’agenda d’exposicions a Barcelona per al 2026. Entra-hi i tria! Hi trobaràs exposicions de fotografia, pintura, art i molt més! Algunes de les propostes culturals són gratuïtes. Si no tens clar quin museu de Barcelona vols visitar, potser aquí et podem ajudar! A més, recorda que hi ha […]",
     "source": "Betevé",
@@ -386,45 +875,8 @@
     "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "others": []
-   },
-   {
-    "title": "Concerts de Barcelona 2026: Agenda completa d’actuacions musicals",
-    "summary": "Aquesta és l’agenda de concerts a Barcelona. Tots els estils i totes les sales: els concerts setmana a setmana a la nostra ciutat. I recupera alguns dels concerts que ha enregistrat betevé. Els plans que et proposem estan subjectes a les previsions meteorològiques. Contrasta la informació amb el web de cada activitat abans d’anar-hi. Concerts […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/agenda/concerts-barcelona-setmana/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Concerts de Nadal, Sant Esteve i Cap d’Any 2026-2027: L’Auditori, el Palau de Música, el Liceu i més",
-    "summary": "Quan arriben les dates nadalenques tornen també els grans concerts de Nadal, de Sant Esteve i Cap d’Any 2026-2027 a Barcelona. Aquí trobaràs actualitzada l’agenda de concerts per a les festes de Nadal 2026 i per acomiadar l’any. Trobaràs tots els concerts per espai i dates. L’Auditori Palau de la Música Gran Teatre del Liceu […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/agenda/concerts-nadal-cap-any-barcelona/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Espectacle de focs i drons per la nit de Cap d’Any 2026-27 a Barcelona",
-    "summary": "Barcelona tornarà a celebrar la nit de Cap d’Any amb una gran festa. Es farà un altre cop a Montjuïc, a Reina Maria Cristina malgrat que inicialment s’havia parlat d’un canvi d’ubicació per obres. Els ciutadans podran veure un espectacle de música, pirotècnia i coreografies de drons. Serà el 31 de desembre del 2026, de […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/agenda/espectacle-cap-any-maria-cristina-barcelona/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
-   },
-   {
-    "title": "Una persona camina pel carrer Khresxàtyk, a Kíiv, Ucraïna, durant l'alto el foc nadalenc acordat entre Ucraïna i Rússia,",
-    "summary": "La treva nadalenca pactada entre Rússia i Ucraïna des de dimecres a les 23h de Kíiv fins divendres a la mateixa hora s’està respectant. La calma ha arribat després que Moscou aprofités les últimes hores abans de l’entrada en vigor de l’alto el foc per bombardejar la capital, i les ciutats de Dnipró i Zaporíjia , amb un balanç de 15 morts arreu del país.",
-    "source": "Ara",
-    "link": "https://www.ara.cat/internacional/europa/entra-vigor-treva-nadalenca-48-hores-russia-ucraina_1_5952917.html",
-    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "others": []
    }
-  ],
-  "international": []
+  ]
  },
  "errors": []
 }
