@@ -1,24 +1,382 @@
 {
- "generated": "2026-12-24T08:00:14.195824+00:00",
- "errors": [],
+ "generated": "2026-12-24T08:00:40.181636+00:00",
  "sections": {
   "national": [
    {
-    "title": "Ejemplo: noticia de muestra",
-    "summary": "Datos reales llegarán con la primera ejecución diaria.",
-    "source": "Muestra",
-    "link": "https://example.com",
-    "why": "Elegimos Muestra porque es un ejemplo.",
+    "title": "Estados Unidos y China acuerdan extender seis meses la tregua comercial",
+    "summary": "El plazo expiraba el próximo enero y se ha alargado hasta julio Trump plantea nuevos aranceles contra 14 socios comerciales, incluida la Unión Europea y China Estados Unidos y China acordaron extender este miércoles hasta el 10 de julio la tregua comercial que expiraba este mes de enero, anunció el secretario del Tesoro, Scott Bessent, en un comunicado conjunto con el representante de Comercio de ",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/internacional/estados-unidos-china-acuerdan-extender-seis-meses-tregua-comercial_1_13757458.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
+    "covered_by": 4,
+    "others": [
+     {
+      "source": "El País",
+      "title": "Estados Unidos y China acuerdan extender la tregua comercial durante otros seis meses",
+      "link": "https://elpais.com/us/2026-12-23/estados-unidos-y-china-acuerdan-extender-la-tregua-comercial-durante-otros-seis-meses.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Estados Unidos y China prorrogan seis meses su tregua arancelaria",
+      "link": "https://www.lavanguardia.com/internacional/20261223/11716096/estados-unidos-china-prorrogan-seis-meses-tregua-arancelaria.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "EEUU y China acuerdan extender seis meses su tregua comercial",
+      "link": "https://www.20minutos.es/lainformacion/economia-y-finanzas/estados-unidos-china-acuerdan-extender-seis-meses-su-tregua-comercial_7077412_0.html"
+     }
+    ]
+   },
+   {
+    "title": "La economía española creció más de lo previsto en verano, un 0,7%, gracias al tirón del consumo y las exportaciones",
+    "summary": "El INE revisa una décima al alza la proyección del PIB del tercer trimestre, gracias a la solidez del gasto de los hogares y el vigor del mercado laboral El Banco de España prevé un freno en la inflación tras la caída del petróleo pero el IPC seguirá por encima del 3% en 2027 window.ChartsPIBConfig = { fechaFin: '20261201' }; Ni la subida de los precios derivada de la guerra en Irán ni el 'parón' ",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/economia/economia-espanola-crecio-previsto-verano-0-7-gracias-tiron-consumo-exportaciones_1_13755085.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "La economía crece una décima más de lo previsto en el tercer trimestre, hasta el 0,7%",
+      "link": "https://www.lavanguardia.com/economia/20261223/11715419/economia-crece-decima-mas-previsto-tercer-trimestre-0-7.html"
+     },
+     {
+      "source": "El País",
+      "title": "La economía española creció en el trimestre de verano un 0,7%, una décima más de lo previsto",
+      "link": "https://elpais.com/economia/2026-12-23/la-economia-espanola-crecio-en-el-trimestre-de-verano-un-07-una-decima-mas-de-lo-previsto.html"
+     }
+    ]
+   },
+   {
+    "title": "‘Puedes verlo todo’: ¿Y si Nathan Fielder nos está engañando?",
+    "summary": "Los últimos 34 días antes de entrar en prisión de Elizabeth Holmes, la fundadora de Theranos se convierten en un juego entre realidad, ficción y manipulación",
+    "source": "El País",
+    "link": "https://elpais.com/podcasts/la-culturra/2026-12-24/puedes-verlo-todo-y-si-nathan-fielder-nos-esta-enganando.html",
+    "why": "Elegimos El País porque incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia usa un tono más sensacionalista. ABC aporta menos detalle.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "ABC",
+      "title": "Todo lo que tienes que saber antes de ver 'Puedes verlo todo'",
+      "link": "https://www.abc.es/cultura/libros/saber-ver-puedes-verlo-20261224010658-nt.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Así es ‘Puedes verlo todo’, el documental más revolucionario del año",
+      "link": "https://www.lavanguardia.com/cultura/cine/20261224/11713876/nathan-fielder-cuela-cama-elizabeth-holmes-puedes-verlo.html"
+     }
+    ]
+   },
+   {
+    "title": "La Fiscalía Europea pide que un juez del Supremo supervise la investigación contra un diputado de Vox en el caso Buxadé",
+    "summary": "Esta es la primera vez que la Fiscalía Europea se dirige al Alto Tribunal que tendrá que designar a un magistrado que supervise las decisiones del Ministerio Público relativas al volcado de información del diputado por Cádiz Alfonso Carreto La Fiscalía Europea busca documentación en la sede de Vox por el caso de los asistentes de Buxadé La Fiscalía Europea se ha dirigido al Tribunal Supremo para s",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/politica/fiscalia-europea-pide-supremo-designe-juez-garantias-investigar-diputado-vox-caso-buxade_1_13755365.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "La Fiscalía Europea reclama al Supremo investigar al diputado de Vox Alfonso Carreto por el fraude de fondos de la Eurocámara",
+      "link": "https://www.20minutos.es/nacional/fiscalia-europea-reclama-supremo-investigar-diputado-vox-alfonso-carreto-por-fraude-fondos-eurocamara_7077050_0.html"
+     },
+     {
+      "source": "El País",
+      "title": "La Fiscalía Europea pide al Supremo investigar al diputado de Vox salpicado por el presunto fraude en la contratación de asesores",
+      "link": "https://elpais.com/espana/2026-12-23/la-fiscalia-europea-pide-al-supremo-investigar-al-diputado-de-vox-salpicado-por-el-presunto-fraude-en-la-contratacion-de-asesores.html"
+     }
+    ]
+   },
+   {
+    "title": "Telefónica prepara una ofensiva judicial contra Competencia en Reino Unido tras vetar la compra de Netomnia",
+    "summary": "La adquisición habría permitido crear una red de fibra óptica con cobertura de aproximadamente ocho millones de hogares y habría supuesto nuevas inversiones por valor de 4.000 millones de euros El 'Financial Times' defiende la operación de Telefónica para hacerse con Netomnia y cuestiona el veto británico Nexfibre, participada por Telefónica, Liberty Global y el fondo francés InfraVia, prepara una",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/economia/telefonica-prepara-ofensiva-judicial-competencia-reino-unido-vetar-compra-netomnia_1_13756893.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
     "others": [
      {
-      "source": "Otro",
-      "title": "Misma noticia en otro medio",
-      "link": "https://example.com"
+      "source": "El País",
+      "title": "Reino Unido no deja de pasar factura a Telefónica",
+      "link": "https://cincodias.elpais.com/companias/2026-12-24/reino-unido-no-deja-de-pasar-factura-a-telefonica.html"
      }
     ]
+   },
+   {
+    "title": "Dos procesados por presuntas agresiones sexuales a menores de tres a seis años en la escuela Waldorf Munay de Zaragoza",
+    "summary": "El auto atribuye al trabajador de la escuela infantil presuntas “conductas de naturaleza sexual” con niños y niñas, y a la responsable del centro, un papel de “pasividad” frente a estas acciones. Ambos continuarán en libertad, aunque deberán asumir una fianza de 225.000 euros Un año de los presuntos abusos sexuales en una guardería de Zaragoza: “Mi hija sigue con pánico a estar sola” El titular de",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/aragon/sociedad/procesados-presuntas-agresiones-sexuales-menores-tres-seis-anos-escuela-infantil-zaragoza_1_13755126.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "El País",
+      "title": "Procesados un profesor y una profesora de la Escuela Waldorf Munay de Zaragoza por delitos sexuales contra menores de entre 3 y 6 años",
+      "link": "https://elpais.com/sociedad/2026-12-23/procesados-un-profesor-y-una-profesora-de-la-escuela-waldorf-munay-de-zaragoza-por-delitos-sexuales-contra-menores-de-entre-3-y-6-anos.html"
+     }
+    ]
+   },
+   {
+    "title": "La corbata de Labordeta vuelve al Congreso con Marina Rodríguez, la primera diputada de Chunta",
+    "summary": "La prenda, diseñada por Agustín Ibarrola, ya la llevaron Chesús Yuste en 2011 y Jorge Pueyo en 2023. El aragonesismo recupera la representación que perdió en enero “La política necesita más Labordetas”: 25 años del estreno del político aragonés en el Congreso La corbata de colores con la que José Antonio Labordeta se estrenó en el Congreso en 2000 ha vuelto este miércoles al hemiciclo de la mano d",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/aragon/politica/corbata-labordeta-vuelve-congreso-marina-rodriguez-primera-diputada-chunta_1_13755705.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "La corbata de Labordeta",
+      "link": "https://www.lavanguardia.com/opinion/20261224/11715762/corbata-labordeta.html"
+     }
+    ]
+   },
+   {
+    "title": "Clint Eastwood, mucho más que el último cowboy de Hollywood",
+    "summary": "El actor y director Clint Eastwood, cuyas siete décadas de carrera le coronaron como el último titán del Hollywood clásico, ha fallecido a los 89...",
+    "source": "20minutos",
+    "link": "https://www.20minutos.es/cinemania/noticias/clint-eastwood-mucho-mas-que-ultimo-tipo-duro-hollywood_4472994_0.html",
+    "why": "Elegimos 20minutos porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "Clint Eastwood, el cowboy original",
+      "link": "https://www.lavanguardia.com/magazine/moda/20261223/11715843/clint-eastwood-cowboy-original.html"
+     }
+    ]
+   },
+   {
+    "title": "La Audiencia Nacional absuelve a Ignacio González por las mordidas en el caso del campo de golf del Canal de Isabel II",
+    "summary": "El tribunal afea a la Fiscalía Anticorrupción que no haya dirigido su investigación a demostrar que el ex presidente de la Comunidad de Madrid y el gerente de la empresa pública de aguas, absuelto también al igual que el hermano y el cuñado de González, cobraran mordidas por la adjudicación de las obras La Audiencia Nacional ha absuelto al expresidente de la Comunidad de Madrid Ignacio González po",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/politica/audiencia-nacional-absuelve-ignacio-gonzalez-mordidas-caso-canal-isabel-ii_1_13755561.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "El País",
+      "title": "La Audiencia Nacional absuelve a Ignacio González por los campos de golf del ‘caso Lezo’ pese a constatar irregularidades",
+      "link": "https://elpais.com/espana/2026-12-23/absueltos-ignacio-gonzalez-y-el-resto-de-acusados-por-los-campos-de-golf-del-caso-lezo.html"
+     }
+    ]
+   },
+   {
+    "title": "RTVE ratifica su retirada de Eurovisión 2027",
+    "summary": "La decisión de no compartir escenario con Israel se ha tomado por mayoría absoluta: 10 miembros del Consejo de Administración han respaldado no participar y otros 5 han optado por sí acudir",
+    "source": "El País",
+    "link": "https://elpais.com/television/2026-12-23/rtve-confirma-de-forma-oficial-su-retirada-de-eurovision-2027.html",
+    "why": "Elegimos El País porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "RTVE mantiene la retirada de España de Eurovisión 2027 por la presencia de Israel",
+      "link": "https://www.lavanguardia.com/television/20261223/11715613/rtve-mantiene-retirada-espana-eurovision-2027-presencia-israel.html"
+     }
+    ]
+   },
+   {
+    "title": "‘You Can See Everything’: el hipnotismo de los farsantes",
+    "summary": "La película de Nathan Fielder y Lance Oppenheim sobre Elizabeth Holmes es un perturbador y brillante juego de espejos sobre la mentira y la manipulación",
+    "source": "El País",
+    "link": "https://elpais.com/cultura/cine/2026-12-24/you-can-see-everything-el-hipnotismo-de-los-farsantes.html",
+    "why": "Elegimos El País porque tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "Crítica de 'Puedes verlo todo (You Can See Everything)': la película del año no es lo que nos han hecho creer",
+      "link": "https://www.20minutos.es/cinemania/criticas/critica-puedes-verlo-todo-you-can-see-everything-pelicula-creer-estreno-espana_7074190_3.html"
+     }
+    ]
+   },
+   {
+    "title": "Un jugador del Manresa denuncia haber sufrido acoso sexual en el aeropuerto de El Prat",
+    "summary": "La policía de la Terminal 1 de Barcelona retuvo al presunto autor de los hechos después de que el deportista denunciara los hechos",
+    "source": "El País",
+    "link": "https://elpais.com/espana/catalunya/2026-12-23/un-jugador-del-manresa-denuncia-haber-sufrido-acoso-sexual-en-el-aeropuerto-de-el-prat.html",
+    "why": "Elegimos El País porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "Un jugador del Bàsquet Manresa denuncia un caso de acoso sexual en los lavabos del aeropuerto de El Prat",
+      "link": "https://www.lavanguardia.com/deportes/baloncesto/20261223/11715510/jugador-basquet-manresa-denuncia-acoso-sexual-lavabos-aeropuerto-el-prat.html"
+     }
+    ]
+   },
+   {
+    "title": "Nochebuena sin lluvias, pero con nieblas “densas” y fuertes rachas de viento",
+    "summary": "Durante este jueves predominará una situación anticiclónica de estabilidad en gran parte del país Se busca ave del año 2027: las tres candidatas que aspiran a este reconocimiento La Nochebuena transcurrirá sin sobresaltos , en lo que al tiempo se refiere. Predominará el anticiclón en la península y Baleares, con cielos poco nubosos y ausencia de precipitaciones, de acuerdo con la previsión de la A",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/sociedad/el-tiempo/nochebuena-lluvias-nieblas-densas-fuertes-rachas-viento-pm_1_13756118.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Vicente Vallés, 63 años: «Tenemos la costumbre de hacer dos viajes fuera de España. Uno en verano y otro en Navidad»",
+    "summary": "La Navidad se puede celebrar de muchas maneras, ya que cada persona tiene sus propias costumbres y preferencias. Mientras algunos optan por quedarse en casa y disfrutar de estas fechas en compañía de sus familiares, otros aprovechan las vacaciones para hacer una escapada .Esta segunda opción es la favorita de Vicente Vallés . Y es que visitar otras ciudades del mundo es una oportunidad para conoce",
+    "source": "ABC",
+    "link": "https://www.abc.es/gente/vicente-valles-anos-costumbre-dos-viajes-espana-20261224081211-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Raphael: «Desayuno un yogur o una porción de leche desnatada con cereales y una tostada»",
+    "summary": "Raphael vuelve a colarse este jueves de Nochebuena en los hogares españoles de la mano de TVE. A sus 83 años, el cantante de Linares protagoniza 'Yo sigo siendo aquel', un especial musical en el que repasa sus más de seis décadas de trayectoria acompañado de artistas de la talla de David Bisbal, Ana Belén o Melendi.Pero llegar a esa edad con una carrera todavía activa no es algo habitual. Menos aú",
+    "source": "ABC",
+    "link": "https://www.abc.es/gente/rapahel-anos-desayuno-yogur-porcion-leche-desnatada-20261224160000-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
    }
   ],
-  "local": []
- }
+  "local": [
+   {
+    "title": "El pessebre més desenfadat de Barcelona torna per 16è any consecutiu a La Casa dels Entremesos",
+    "summary": "La Casa dels Entremesos acull, un any més per aquestes dates, el pessebre més desenfadat de tota la ciutat. Combina dues tradicions, la imatgeria festiva i popular de Barcelona i el pessebre. L’Associació de Pessebristes de Ciutat Vella el va començar a fer el 2010 i, en cada edició, recrea escenes diferents amb uns personatges […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/cultura/pessebre-desenfadat-barcelona-casa-entremesos-2026/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Mercats de cap de setmana a Barcelona, fires i festes del 2026-2027: agenda amb horaris",
+    "summary": "Afegeix betevé com a font preferida Els mercats de cap de setmana a Barcelona proliferen. I ens encanten. Busques fires de productes vintage o mercats de pagès, comerç al carrer, àpats populars i festetes per gaudir-ne divendres, dissabte i diumenge? Aquí t’oferim una agenda actualitzada cada setmana perquè no te’n perdis cap detall! Pots trobar-hi […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/agenda/mercats-del-cap-de-setmana-barcelona/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Exposicions a Barcelona: la teva agenda de museus",
+    "summary": "Quina exposició de Barcelona vols visitar? Aquesta és l’agenda d’exposicions a Barcelona per al 2026. Entra-hi i tria! Hi trobaràs exposicions de fotografia, pintura, art i molt més! Algunes de les propostes culturals són gratuïtes. Si no tens clar quin museu de Barcelona vols visitar, potser aquí et podem ajudar! A més, recorda que hi ha […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/agenda/exposicions-museus-art-barcelona/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Concerts de Barcelona 2026: Agenda completa d’actuacions musicals",
+    "summary": "Aquesta és l’agenda de concerts a Barcelona. Tots els estils i totes les sales: els concerts setmana a setmana a la nostra ciutat. I recupera alguns dels concerts que ha enregistrat betevé. Els plans que et proposem estan subjectes a les previsions meteorològiques. Contrasta la informació amb el web de cada activitat abans d’anar-hi. Concerts […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/agenda/concerts-barcelona-setmana/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Concerts de Nadal, Sant Esteve i Cap d’Any 2026-2027: L’Auditori, el Palau de Música, el Liceu i més",
+    "summary": "Quan arriben les dates nadalenques tornen també els grans concerts de Nadal, de Sant Esteve i Cap d’Any 2026-2027 a Barcelona. Aquí trobaràs actualitzada l’agenda de concerts per a les festes de Nadal 2026 i per acomiadar l’any. Trobaràs tots els concerts per espai i dates. L’Auditori Palau de la Música Gran Teatre del Liceu […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/agenda/concerts-nadal-cap-any-barcelona/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Espectacle de focs i drons per la nit de Cap d’Any 2026-27 a Barcelona",
+    "summary": "Barcelona tornarà a celebrar la nit de Cap d’Any amb una gran festa. Es farà un altre cop a Montjuïc, a Reina Maria Cristina malgrat que inicialment s’havia parlat d’un canvi d’ubicació per obres. Els ciutadans podran veure un espectacle de música, pirotècnia i coreografies de drons. Serà el 31 de desembre del 2026, de […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/agenda/espectacle-cap-any-maria-cristina-barcelona/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Una escultura de Jaume Plensa de 15 metres aterrarà a la Zona Franca de Barcelona al gener",
+    "summary": "Al bell mig de la Zona Franca, en un entorn industrial i ple d’activitat logística, baixant pel carrer A i abans d’arribar al 3 s’aixecarà una nova escultura del Jaume Plensa. Segons ha pogut saber betevé, serà una peça artística de 15 metres d’alçària que donarà la benvinguda al districte DFactory, que és el centre […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/economia/escultura-jaume-plensa-15-metres-zona-franca/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Un detingut i un ferit per arma blanca en una baralla per un robatori al port de Barcelona",
+    "summary": "(ACN) Un home ha estat detingut i un altre ha resultat ferit per arma blanca arran d’una baralla originada per un intent de robatori. La disputa s’ha iniciat després que el jove detingut, de 18 anys, intentés robar diferents objectes a la persona ferida al moll d’Espanya, al port de Barcelona, segons ha avançat El […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/societat/detingut-ferit-arma-blanca-baralla-robatori-port-barcelona/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Cayetana Álvarez de Toledo, la presidenta que va ser candidata per Barcelona",
+    "summary": "Cayetana Álvarez de Toledo (PP) ha estat investida aquest dimecres presidenta del Congrés dels Diputats. Com a resultat de les eleccions generals del 29 de novembre, Álvarez de Toledo presidirà una mesa amb majoria absoluta del PP i Vox. Se la considera una representant de l’ala més dura del PP i ha tingut enfrontaments públics […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/politica/cayetana-alvarez-de-toledo-presidenta-congres-candidata-barcelona/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "El restaurant que cuina més de 15.000 arrossos l’any a tocar de la Sagrada Família",
+    "summary": "“Ens sentim la resistència entre pokes i crestes argentines”. El 2021 “encara amb restriccions per la pandèmia” el Gonzalo Riviere va aixecar la persiana de La Bendita (Sardenya, 321), un restaurant situat a pocs metres del temple de la Sagrada Família. Una ubicació que, tot i que a priori pot semblar fantàstica per atraure públic, […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/estils-de-vida/restaurant-cuina-15000-arrossos-any-sagrada-familia/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "La línia de bus de Montjuïc estrena el primer vehicle elèctric amb una capacitat de 125 passatgers",
+    "summary": "El primer autobús elèctric de gran capacitat de TMB ja circula des d’aquest dimecres a la línia 150, la que recorre la muntanya de Montjuïc. El vehicle articulat, de 18 metres de llarg, destaca perquè té una capacitat per a 125 passatgers, la xifra més elevada de passatge que pot acollir actualment la flota elèctrica […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/mobilitat/linia-bus-montjuic-primer-vehicle-electric-capacitat-125-passatgers/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Perpetio, la IA que fa que els records familiars no morin",
+    "summary": "Només cal pitjar un botó per començar a parlar amb Perpetio, una intel·ligència artificial que guia la conversa per recórrer la infància, la joventut i l’edat adulta de la persona que hi parla. L’objectiu és preservar-ne els records i per això els enregistra, i ho resumeix tot al final del dia. Es tracta d’un projecte […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/ciencia-i-tecnologia/perpetio-ia-preservar-records-familiars-no-morin/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Què fer a Barcelona? Agenda d’activitats actualitzada per a avui, demà i més dies",
+    "summary": "Quant al WordPress Vols saber què pots fer a Barcelona avui, demà o aquest mes? L’Agenda de Barcelona et posa al dia de les propostes culturals. Et fem una llista d’activitats i plans molts diversos, amb propostes, algunes de gratuïtes, per fer en família, el cap de setmana, a l’aire lliure, concerts, espectacles, exposicions i […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/agenda/que-fer-a-barcelona/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "Quins supermercats obren a Barcelona el 24 i 25 de desembre? I la resta de festius de Nadal?",
+    "summary": "Si has de fer les últimes compres per als àpats de Nadal, és important que consultis els horaris dels supermercats abans de sortir de casa. El 24 de desembre, vigília de Nadal, les principals cadenes obren, però moltes avancen l’hora de tancament. El 25 de desembre, dia de Nadal, la majoria dels establiments estan tancats. […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/economia/supermercats-oberts-barcelona-nadal-horaris-desembre-gener/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos.",
+    "covered_by": 1,
+    "others": []
+   },
+   {
+    "title": "La terminal T2 de El Prat se somete a un lavado de cara millonario: así cambiará el aeropuerto",
+    "summary": "La terminal más antigua del aeropuerto de Barcelona-El Prat afrontará una nueva remodelación con obras que se prolongarán durante 20 meses",
+    "source": "La Vanguardia Barcelona",
+    "link": "https://www.lavanguardia.com/elllobregat/sociedad/20261223/11715214/terminal-t2-prat-somete-lavado-cara-millonario-asi-cambiara-aeropuerto.html",
+    "why": "Elegimos La Vanguardia Barcelona porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "others": []
+   }
+  ]
+ },
+ "errors": [
+  "RTVE: HTTP Error 404: Not Found",
+  "El Punt Avui: not well-formed (invalid token): line 24, column 114",
+  "Diari de Mataró: <urlopen error [Errno -2] Name or service not known>",
+  "El Maresme: <urlopen error timed out>"
+ ]
 }
