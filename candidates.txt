@@ -1,92 +1,14 @@
-# seccion|medio|portada|rss candidatos separados por espacio
-I|BBC Mundo||https://feeds.bbci.co.uk/mundo/rss.xml
-I|DW Español||https://rss.dw.com/xml/rss-es-all https://rss.dw.com/rdf/rss-sp-all https://rss.dw.com/rdf/rss-sp-top
-I|France 24|https://www.france24.com/es/|https://www.france24.com/es/rss
-I|Euronews|https://es.euronews.com/|https://es.euronews.com/rss
-I|El País Internacional||https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada
-I|El Mundo Internacional||https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml
-I|La Vanguardia Internacional||https://www.lavanguardia.com/rss/internacional.xml
-I|ABC Internacional||https://www.abc.es/rss/2.0/internacional/ https://www.abc.es/rss/feeds/abc_Internacional.xml
-I|El Confidencial Mundo||https://rss.elconfidencial.com/mundo/
-I|Europa Press Internacional||https://www.europapress.es/rss/rss.aspx?ch=00069
-I|elDiario.es Internacional||https://www.eldiario.es/rss/internacional/ https://www.eldiario.es/rss/internacional
-I|Noticias ONU|https://news.un.org/es/|https://news.un.org/feed/subscribe/es/news/all/rss.xml
-I|CNN en Español|https://cnnespanol.cnn.com/|https://cnnespanol.cnn.com/feed/
-I|Infobae|https://www.infobae.com/|https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml https://www.infobae.com/feeds/rss
-I|RFI Español|https://www.rfi.fr/es/|https://www.rfi.fr/es/rss
-I|Swissinfo|https://www.swissinfo.ch/spa/|https://www.swissinfo.ch/spa/feed/
-I|Voz de América|https://www.vozdeamerica.com/|https://www.vozdeamerica.com/api/
-I|El Orden Mundial|https://elordenmundial.com/|https://elordenmundial.com/feed/
-I|New York Times ES||https://www.nytimes.com/es/rss https://rss.nytimes.com/services/xml/rss/nyt/es.xml
-I|Global Voices|https://es.globalvoices.org/|https://es.globalvoices.org/feed/
-I|The Guardian||https://www.theguardian.com/world/rss
-I|BBC World||https://feeds.bbci.co.uk/news/world/rss.xml
-I|Al Jazeera||https://www.aljazeera.com/xml/rss/all.xml
-N|El País||https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada
-N|El Mundo||https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml https://e00-elmundo.uecdn.es/rss/portada.xml
-N|El Mundo España||https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml
-N|ABC||https://www.abc.es/rss/2.0/portada/
-N|ABC España||https://www.abc.es/rss/2.0/espana/
-N|La Vanguardia||https://www.lavanguardia.com/rss/home.xml
-N|elDiario.es||https://www.eldiario.es/rss/
-N|20minutos||https://www.20minutos.es/rss/
-N|RTVE|https://www.rtve.es/noticias/|https://api2.rtve.es/rss/temas_noticias.xml https://www.rtve.es/rss/temas_noticias.xml
-N|Europa Press|https://www.europapress.es/|https://www.europapress.es/rss/rss.aspx https://www.europapress.es/rss/rss.aspx?ch=00066
-N|El Confidencial||https://rss.elconfidencial.com/espana/
-N|El Español|https://www.elespanol.com/|https://www.elespanol.com/rss https://www.elespanol.com/rss/
-N|La Razón|https://www.larazon.es/|https://www.larazon.es/rss/portada.xml
-N|Público|https://www.publico.es/|https://www.publico.es/rss/ https://www.publico.es/rss
-N|infoLibre|https://www.infolibre.es/|https://www.infolibre.es/rss/ https://www.infolibre.es/rss
-N|HuffPost|https://www.huffingtonpost.es/|https://www.huffingtonpost.es/feeds/index.xml
-N|El Independiente|https://www.elindependiente.com/|https://www.elindependiente.com/feed/
-N|The Objective|https://theobjective.com/|https://theobjective.com/feed/
-N|El Debate|https://www.eldebate.com/|https://www.eldebate.com/rss/home.xml
-N|Libertad Digital|https://www.libertaddigital.com/|https://feeds2.feedburner.com/libertaddigital/portada http://rss.libertaddigital.com/libertaddigital/portada
-N|Vozpópuli|https://www.vozpopuli.com/|https://www.vozpopuli.com/rss/ https://www.vozpopuli.com/feed/
-N|Newtral|https://www.newtral.es/|https://www.newtral.es/feed/
-N|Maldita.es|https://maldita.es/|https://maldita.es/feed/
-N|Cadena SER|https://cadenaser.com/|https://cadenaser.com/rss/ https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml
-N|COPE|https://www.cope.es/|https://www.cope.es/rss
-N|Onda Cero|https://www.ondacero.es/|https://www.ondacero.es/rss/
-N|Antena 3|https://www.antena3.com/noticias/|https://www.antena3.com/noticias/rss/
-N|laSexta|https://www.lasexta.com/noticias/|https://www.lasexta.com/rss/
-N|El Salto|https://www.elsaltodiario.com/|https://www.elsaltodiario.com/general/feed
-N|EFE|https://efe.com/|https://efe.com/feed/
-N|El Periódico|https://www.elperiodico.com/es/|https://www.elperiodico.com/es/rss/rss_portada.xml
-N|Agencia SINC|https://www.agenciasinc.es/|https://www.agenciasinc.es/rss/feed/noticias
-L|La Vanguardia Barcelona||https://www.lavanguardia.com/rss/local/barcelona.xml
-L|La Vanguardia Maresme||https://www.lavanguardia.com/rss/local/maresme.xml
-L|Betevé|https://beteve.cat/|https://beteve.cat/feed/
-L|Ara|https://www.ara.cat/|https://www.ara.cat/rss/
-L|Capgròs|https://capgros.elnacional.cat/|https://capgros.elnacional.cat/rss https://capgros.elnacional.cat/ca/rss https://capgros.elnacional.cat/uploads/feeds/feed_capgros_ca.xml https://www.capgros.com/rss
-L|maresme360|https://maresme360.cat/|https://maresme360.cat/feed/
-L|marina360|https://marina360.cat/|https://marina360.cat/feed/
-L|Mataró Audiovisual|https://www.mataroaudiovisual.cat/|https://www.mataroaudiovisual.cat/feed/
-L|tvmataró|https://www.tvmataro.cat/|https://www.tvmataro.cat/feed/
-L|El Tot Mataró|https://www.totmataro.cat/|https://www.totmataro.cat/feed/ https://www.totmataro.cat/?format=feed&type=rss
-L|Les Vegueries|https://lesvegueries.cat/ambit-metropolita-de-barcelona/maresme|https://lesvegueries.cat/feed/
-L|Ràdio Arenys|https://www.radioarenys.cat/|https://www.radioarenys.cat/feed/
-L|Ràdio Calella|https://www.radiocalella.cat/|https://www.radiocalella.cat/feed/
-L|Ràdio Premià|https://www.radiopremiademar.cat/|https://www.radiopremiademar.cat/feed/
-L|El Masnou Viu|https://www.elmasnouviu.cat/|https://www.elmasnouviu.cat/feed/
-L|Caldes d'Estrac (Ajuntament)|https://www.caldesdestrac.cat/|https://www.caldesdestrac.cat/rss/18/0/ https://www.caldesdestrac.cat/feed/
-L|Arenys de Mar (Ajuntament)|https://www.arenysdemar.cat/|https://www.arenysdemar.cat/feed/
-L|Mataró (Ajuntament)|https://www.mataro.cat/ca/actualitat/noticies|https://www.mataro.cat/ca/actualitat/noticies/RSS
-L|El Nacional|https://www.elnacional.cat/|https://www.elnacional.cat/uploads/feeds/feed_ca.xml https://www.elnacional.cat/rss
-L|Nació Digital|https://naciodigital.cat/|https://naciodigital.cat/rss https://www.naciodigital.cat/rss
-L|VilaWeb|https://www.vilaweb.cat/|https://www.vilaweb.cat/feed/
-L|3CatInfo|https://www.3cat.cat/3catinfo/|https://www.ccma.cat/rss/324/ https://www.324.cat/rss/ https://www.ccma.cat/feeds/rss/324/portada.xml
-L|El Punt Avui|https://www.elpuntavui.cat/|https://www.elpuntavui.cat/barcelona.feed?type=rss https://www.elpuntavui.cat/?format=feed&type=rss https://www.elpuntavui.cat/rss
-L|El Periódico Barcelona|https://www.elperiodico.com/es/barcelona/|https://www.elperiodico.com/es/rss/barcelona/rss.xml
-L|El País Cataluña||https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/subsection/catalunya https://feeds.elpais.com/mrss-s/list/ep/site/elpais.com/section/espana/subsection/catalunya
-L|elDiario.es Catalunya||https://www.eldiario.es/rss/catalunya/ https://www.eldiario.es/rss/catalunya
-L|El Mundo Cataluña||https://e00-elmundo.uecdn.es/elmundo/rss/cataluna.xml
-L|20minutos Barcelona||https://www.20minutos.es/rss/barcelona/
-L|Europa Press Catalunya||https://www.europapress.es/rss/rss.aspx?ch=00056
-L|Tot Barcelona|https://www.totbarcelona.cat/|https://www.totbarcelona.cat/feed/
-L|El Món|https://elmon.cat/|https://elmon.cat/feed/
-L|Metrópoli Abierta|https://metropoliabierta.elespanol.com/|https://metropoliabierta.elespanol.com/rss
-L|Línia Barcelona|https://liniaxarxa.cat/|https://liniaxarxa.cat/feed/
-L|Ajuntament de Barcelona|https://ajuntament.barcelona.cat/premsa/|https://ajuntament.barcelona.cat/premsa/feed/
-L|Catalunya Press|https://www.catalunyapress.cat/|https://www.catalunyapress.cat/rss
-L|SER Catalunya|https://cadenaser.com/cataluna/|
+N|RTVE|https://www.rtve.es/noticias/|https://www.rtve.es/api/noticias.rss https://api.rtve.es/api/noticias.rss https://www.rtve.es/rss/ https://api2.rtve.es/rss/temas_espana.xml https://www.rtve.es/rss/portada.xml
+N|RTVE portada|https://www.rtve.es/|
+N|RTVE rss|https://www.rtve.es/rss/|
+N|Público|https://www.publico.es/|https://www.publico.es/feed/ https://www.publico.es/rss.xml
+N|EFE|https://efe.com/|https://efe.com/espana/feed/ https://efe.com/portada-espana/feed/
+I|EFE mundo|https://efe.com/mundo/|https://efe.com/mundo/feed/
+I|CNN en Español|https://cnnespanol.cnn.com/|https://cnnespanol.cnn.com/rss
+I|Infobae mundo||https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/?outputType=xml
+I|Swissinfo|https://www.swissinfo.ch/spa/|
+L|Capgròs||https://capgros.elnacional.cat/uploads/feeds/feed_es.xml
+L|El Tot Mataró|https://www.eltotmataro.cat/|
+L|Caldes d'Estrac|https://www.caldetes.cat/|https://www.caldetes.cat/feed/
+L|El Punt Avui Maresme||https://www.elpuntavui.cat/maresme.feed?type=rss
+L|Ràdio Arenys|https://radioarenys.cat/|
