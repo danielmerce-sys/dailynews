@@ -1,6 +1,0 @@
-lectura 1280 1280,15,15
-mosaico 390 390,15,15
-portada 1280 1280,15,15
-lectura 390 390,15,15
-portada 390 390,15,15
-mosaico 1280 1280,15,15

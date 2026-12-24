@@ -121,7 +121,7 @@ def parse_feed(xml_bytes, source):
             title = re.sub(r"\s+-\s+" + re.escape(name) + r"$", "", title)
         if title and link:
             items.append({"source": name, "weight": source.get("weight", 1.0), "title": title,
-                          "link": link.strip(), "summary": desc[:400], "date": date, "image": find_image(it)})
+                          "link": link.strip(), "summary": desc if len(desc) <= 400 else desc[:400].rsplit(" ", 1)[0] + "…", "date": date, "image": find_image(it)})
     return items
 
 
@@ -235,6 +235,43 @@ def build_section(items, now, limit):
     return stories[:limit]
 
 
+# Sección "internacional" en la dirección del artículo: .../internacional/..., .../mundo/...
+FOREIGN_URL = re.compile(r"^https?://[^/]+/(?:[^?#]*/)?(internacional|mundo|international)/", re.I)
+FRONT_QUOTA = {"national": 5, "international": 4, "local": 3}  # 12 noticias: llena la cuadrícula
+
+
+def split_foreign(national, international):
+    """Pasa a internacional las noticias que las portadas nacionales publican en esa sección."""
+    moved = [i for i in national if FOREIGN_URL.match(i["link"])]
+    seen = {i["link"] for i in international} | {(i["source"], norm(i["title"])) for i in international}
+    extra = [i for i in moved if i["link"] not in seen and (i["source"], norm(i["title"])) not in seen]
+    return [i for i in national if not FOREIGN_URL.match(i["link"])], international + extra
+
+
+def build_front(sections, threshold=0.38):
+    """Portada: lo más cubierto de cada sección, sin repetir la misma noticia."""
+    pool = [{**s, "section": name} for name in FRONT_QUOTA for s in sections.get(name, [])]
+    vecs = [vec(s) for s in pool]
+    df = Counter(w for v in vecs for w in v)
+    idf = {w: math.log((len(pool) + 1) / (c + 0.5)) + 1 for w, c in df.items()}
+    left, chosen = dict(FRONT_QUOTA), []
+    for i in sorted(range(len(pool)), key=lambda i: -pool[i]["covered_by"]):
+        s = pool[i]
+        twin = next((j for j in chosen if pool[j]["section"] != s["section"]
+                     and cosine(vecs[i], vecs[j], idf) >= threshold), None)
+        if twin is not None:
+            # misma noticia en dos secciones: se queda una, con los medios de ambas
+            t = pool[twin]
+            have = {t["source"]} | {o["source"] for o in t["others"]}
+            mine = [{k: s[k] for k in ("source", "title", "link")}] + s["others"]
+            t["others"] = t["others"] + [o for o in mine if o["source"] not in have]
+            t["covered_by"] = len(t["others"]) + 1
+        elif left[s["section"]] > 0:
+            left[s["section"]] -= 1
+            chosen.append(i)
+    return sorted((pool[i] for i in chosen), key=lambda s: -s["covered_by"])
+
+
 def collect(sources, now, hours=30):
     items, errors = [], []
     for s in sources:
@@ -259,10 +296,14 @@ def main():
     cfg = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
     out = {"generated": now.isoformat(), "sections": {}, "errors": []}
-    for name, limit in (("national", 15), ("international", 15), ("local", 15)):
-        items, errs = collect(cfg[name], now)
+    items = {}
+    for name in ("national", "international", "local"):
+        items[name], errs = collect(cfg[name], now)
         out["errors"] += errs
-        out["sections"][name] = build_section(items, now, limit)
+    items["national"], items["international"] = split_foreign(items["national"], items["international"])
+    for name in items:
+        out["sections"][name] = build_section(items[name], now, 15)
+    out["sections"]["front"] = build_front(out["sections"])
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs" / "data.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
     for e in out["errors"]:

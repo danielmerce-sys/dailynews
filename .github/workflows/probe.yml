@@ -2,7 +2,7 @@ name: Probar fuentes
 on:
   push:
     branches: [probar-fuentes]
-    paths: [candidates.txt, scripts/shots.sh, docs/disenos.html]
+    paths: [candidates.txt, scripts/shots.sh, docs/index.html]
 permissions:
   contents: write
 jobs:
