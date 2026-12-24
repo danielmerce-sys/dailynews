@@ -1,6 +1,6 @@
 # Panel de noticias diario
 
-Cada mañana (GitHub Actions, gratis) se leen los RSS públicos de varios medios, se agrupan las noticias
+Cada hora (GitHub Actions, gratis) se leen los RSS públicos de varios medios, se agrupan las noticias
 que tratan lo mismo y se elige la mejor versión con criterios explícitos (detalle, datos concretos, tono sobrio,
 frescura). El panel (`docs/`, GitHub Pages) permite ver por qué se eligió cada una y las versiones de otros medios.
 

@@ -191,6 +191,11 @@ cfg.addEventListener('click',()=>openForm(form.hidden));
 form.addEventListener('submit',e=>{e.preventDefault();const v=keyInput.value.trim(); if(!v) return;
   store.set(v);keyInput.value='';openForm(false);update(v);});
 document.getElementById('del').addEventListener('click',()=>{store.del();openForm(false);say('Clave borrada de este navegador.');});
+// Al volver a la página, muestra las noticias nuevas si las hay.
+document.addEventListener('visibilitychange',async()=>{
+  if(document.hidden||dlg.open||upd.disabled) return;
+  try{const d=await fetch('data.json?'+Date.now()).then(r=>r.json()); if(!data||d.generated!==data.generated) await loadData();}catch{}
+});
 loadData().catch(()=>document.getElementById('fecha').textContent='No se pudieron cargar las noticias.');
 </script>
 </body>
