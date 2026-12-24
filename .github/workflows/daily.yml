@@ -1,7 +1,8 @@
 name: Actualizar panel de noticias
 on:
   schedule:
-    - cron: "37 * * * *"   # cada hora; lejos de la hora en punto, cuando GitHub va más cargado
+    # Dos intentos por hora: GitHub retrasa o se salta ejecuciones programadas a menudo.
+    - cron: "13,43 * * * *"
   workflow_dispatch:
 permissions:
   contents: write
