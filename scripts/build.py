@@ -4,7 +4,7 @@
 Solo usa la librería estándar (coste cero). Los criterios de elección son
 explícitos para poder explicar al lector por qué se eligió cada noticia.
 """
-import json, math, re, sys, unicodedata, urllib.request
+import gzip, json, math, re, sys, unicodedata, urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -19,6 +19,22 @@ el els les un una uns unes i o amb per que es son del dels al als ha han com mes
 sobre entre sense ja no hi molt""".split())
 CLICKBAIT = re.compile(r"\b(increible|brutal|alucinante|no te vas a creer|asi es|te contamos|lo que no sabias|"
                        r"viral|impactante|escandalo|bomba|sorpresa)\b")
+
+
+# Municipios del Maresme y Barcelona, para filtrar los medios de ámbito catalán en la sección local.
+PLACES = re.compile(r"\b(barcelona|barcelones[ae]?s?|bcn|maresme|mataro|mataroni\w*|alella|arenys|argentona|cabrera de mar|"
+                    r"cabrils|caldes d.estrac|caldetes|caldetas|calella|canet de mar|dosrius|malgrat|masnou|montgat|orrius|"
+                    r"palafolls|pineda de mar|premia|sant andreu de llavaneres|llavaneres|sant cebria|sant iscle|"
+                    r"sant pol de mar|sant vicenc de montalt|santa susanna|teia|tiana|tordera|vilassar|"
+                    r"eixample|raval|poblenou|sagrada familia|montjuic|sants|nou barris|badalona|rodalies|r1)\b")
+FOOTBALL = re.compile(r"\b(barca|fc barcelona|futbol|fichajes?|fitxatges?|laliga|champions|flick|camp nou|copa del rey|"
+                      r"copa del rei|gol(es|s)?|lamine|pedri|raphinha|laporta|espanyol|delantero|davanter|partido|partit)\b")
+MAX_PER_SOURCE = 60
+
+
+def is_local(item):
+    t = norm(item["title"] + " " + item["summary"])
+    return bool(PLACES.search(t)) and not FOOTBALL.search(t)
 
 
 def norm(s):
@@ -54,7 +70,15 @@ def parse_feed(xml_bytes, source):
         tag = it.tag.split("}")[-1]
         if tag not in ("item", "entry"):
             continue
-        g = {c.tag.split("}")[-1]: c for c in it}
+        # Las etiquetas propias del RSS mandan sobre las de extensiones con el mismo nombre:
+        # <media:title>, por ejemplo, es el pie de la foto y no el titular.
+        g = {}
+        for c in it:
+            ns, _, tag = c.tag.rpartition("}")
+            native = ns in ("", "{http://www.w3.org/2005/Atom", "{http://purl.org/rss/1.0/")
+            if tag not in g or (native and not g[tag][0]):
+                g[tag] = (native, c)
+        g = {k: c for k, (_, c) in g.items()}
         title = clean(g["title"].text) if "title" in g else ""
         link = (g["link"].text or g["link"].get("href")) if "link" in g else ""
         desc = ""
@@ -80,7 +104,8 @@ def parse_feed(xml_bytes, source):
 def fetch(source, timeout=20):
     req = urllib.request.Request(source["url"], headers={"User-Agent": "DailyNewsPanel/1.0"})
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+        raw = r.read()
+    return gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw
 
 
 def vec(item):
@@ -157,10 +182,10 @@ def explain(best, why, others):
     if others:
         sens = [o["source"] for o in others if o["_why"]["sensacionalismo"]]
         if sens:
-            txt += " " + ", ".join(sens) + (" usa" if len(sens) == 1 else " usan") + " un tono más sensacionalista."
+            txt += " " + ", ".join(sens[:3]) + (" usa" if len(sens) == 1 else " usan") + " un tono más sensacionalista."
         weak = [o["source"] for o in others if o["_why"]["detalle"] < 0.3]
         if weak:
-            txt += " " + ", ".join(weak) + " aporta" + ("" if len(weak) == 1 else "n") + " menos detalle."
+            txt += " " + ", ".join(weak[:3]) + " aporta" + ("" if len(weak) == 1 else "n") + " menos detalle."
     return txt
 
 
@@ -192,7 +217,15 @@ def collect(sources, now, hours=30):
         except Exception as e:
             errors.append(f"{s['name']}: {e}")
             continue
-        items += [i for i in got if i["date"] is None or now - i["date"] <= timedelta(hours=hours)]
+        dates = [i["date"] for i in got if i["date"]]
+        if not got or (dates and now - max(dates) > timedelta(days=7)):
+            errors.append(f"{s['name']}: la fuente responde pero no publica noticias recientes")
+            continue
+        got = [i for i in got if i["date"] is None or timedelta(hours=-1) <= now - i["date"] <= timedelta(hours=hours)]
+        if s.get("only_places"):
+            got = [i for i in got if is_local(i)]
+        seen = {i["link"] for i in items} | {norm(i["title"]) for i in items}
+        items += [i for i in got if i["link"] not in seen and norm(i["title"]) not in seen][:MAX_PER_SOURCE]
     return items, errors
 
 

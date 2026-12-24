@@ -31,38 +31,84 @@
       "weight": 0.9
     },
     {
-      "name": "RTVE",
-      "url": "https://api2.rtve.es/rss/temas_noticias.xml",
+      "name": "Europa Press",
+      "url": "https://www.europapress.es/rss/rss.aspx",
       "weight": 1.1
-    }
-  ],
-  "local": [
+    },
     {
-      "name": "La Vanguardia Barcelona",
-      "url": "https://www.lavanguardia.com/rss/local/barcelona.xml",
+      "name": "El Confidencial",
+      "url": "https://rss.elconfidencial.com/espana/",
       "weight": 1.0
     },
     {
-      "name": "Betevé",
-      "url": "https://beteve.cat/feed/",
+      "name": "El Español",
+      "url": "https://www.elespanol.com/rss",
       "weight": 1.0
     },
     {
-      "name": "Ara",
-      "url": "https://www.ara.cat/rss/",
+      "name": "La Razón",
+      "url": "https://www.larazon.es/?outputType=xml",
       "weight": 1.0
     },
     {
-      "name": "Maresme (Google Noticias)",
-      "url": "https://news.google.com/rss/search?q=Maresme+when:1d&hl=es&gl=ES&ceid=ES:es",
-      "weight": 1.0,
-      "per_item_source": true
+      "name": "infoLibre",
+      "url": "https://www.infolibre.es/rss",
+      "weight": 1.0
     },
     {
-      "name": "Barcelona (Google Noticias)",
-      "url": "https://news.google.com/rss/search?q=Barcelona+when:1d&hl=es&gl=ES&ceid=ES:es",
-      "weight": 1.0,
-      "per_item_source": true
+      "name": "HuffPost",
+      "url": "https://www.huffingtonpost.es/feeds/index.xml",
+      "weight": 0.9
+    },
+    {
+      "name": "El Independiente",
+      "url": "https://www.elindependiente.com/feed/",
+      "weight": 1.0
+    },
+    {
+      "name": "The Objective",
+      "url": "https://theobjective.com/feed/",
+      "weight": 1.0
+    },
+    {
+      "name": "El Debate",
+      "url": "https://www.eldebate.com/rss/home.xml",
+      "weight": 1.0
+    },
+    {
+      "name": "Libertad Digital",
+      "url": "https://feeds2.feedburner.com/libertaddigital/portada",
+      "weight": 1.0
+    },
+    {
+      "name": "Cadena SER",
+      "url": "https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml",
+      "weight": 1.0
+    },
+    {
+      "name": "Antena 3",
+      "url": "https://www.antena3.com/noticias/rss/4013050.xml",
+      "weight": 1.0
+    },
+    {
+      "name": "laSexta",
+      "url": "https://www.lasexta.com/rss/351410.xml",
+      "weight": 1.0
+    },
+    {
+      "name": "El Salto",
+      "url": "https://www.elsaltodiario.com/general/feed",
+      "weight": 1.0
+    },
+    {
+      "name": "Newtral",
+      "url": "https://www.newtral.es/feed/",
+      "weight": 1.0
+    },
+    {
+      "name": "Maldita.es",
+      "url": "https://maldita.es/feed/",
+      "weight": 1.0
     }
   ],
   "international": [
@@ -73,7 +119,7 @@
     },
     {
       "name": "DW Español",
-      "url": "https://rss.dw.com/xml/rss-es-all",
+      "url": "https://rss.dw.com/rdf/rss-sp-top",
       "weight": 1.0
     },
     {
@@ -87,14 +133,190 @@
       "weight": 1.0
     },
     {
-      "name": "El País Internacional",
+      "name": "RFI Español",
+      "url": "https://www.rfi.fr/es/rss",
+      "weight": 1.0
+    },
+    {
+      "name": "New York Times (español)",
+      "url": "https://rss.nytimes.com/services/xml/rss/nyt/es.xml",
+      "weight": 1.0
+    },
+    {
+      "name": "Noticias ONU",
+      "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
+      "weight": 1.0
+    },
+    {
+      "name": "El País",
       "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
       "weight": 1.0
     },
     {
-      "name": "El Mundo Internacional",
+      "name": "El Mundo",
       "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
       "weight": 1.0
+    },
+    {
+      "name": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/rss/internacional.xml",
+      "weight": 1.0
+    },
+    {
+      "name": "ABC",
+      "url": "https://www.abc.es/rss/2.0/internacional/",
+      "weight": 1.0
+    },
+    {
+      "name": "elDiario.es",
+      "url": "https://www.eldiario.es/rss/internacional/",
+      "weight": 1.0
+    },
+    {
+      "name": "El Confidencial",
+      "url": "https://rss.elconfidencial.com/mundo/",
+      "weight": 1.0
+    },
+    {
+      "name": "Europa Press",
+      "url": "https://www.europapress.es/rss/rss.aspx?ch=00069",
+      "weight": 1.1
+    },
+    {
+      "name": "Infobae",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/?outputType=xml",
+      "weight": 1.0
+    }
+  ],
+  "local": [
+    {
+      "name": "Ajuntament de Caldes d'Estrac",
+      "url": "http://caldetes.cat/a.php?fer=SINDICACIO",
+      "weight": 1.1
+    },
+    {
+      "name": "Capgròs",
+      "url": "https://capgros.elnacional.cat/uploads/feeds/feed_ca.xml",
+      "weight": 1.1
+    },
+    {
+      "name": "La Vanguardia Maresme",
+      "url": "https://www.lavanguardia.com/rss/local/maresme.xml",
+      "weight": 1.1
+    },
+    {
+      "name": "Ajuntament de Mataró",
+      "url": "https://www.mataro.cat/ca/actualitat/noticies/noticies/RSS",
+      "weight": 1.0
+    },
+    {
+      "name": "marina360",
+      "url": "https://marina360.cat/feed/",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "Maresme (Google Noticias)",
+      "url": "https://news.google.com/rss/search?q=Maresme+when:1d&hl=es&gl=ES&ceid=ES:es",
+      "weight": 0.6,
+      "per_item_source": true,
+      "only_places": true
+    },
+    {
+      "name": "Betevé",
+      "url": "https://beteve.cat/feed/",
+      "weight": 1.0
+    },
+    {
+      "name": "La Vanguardia Barcelona",
+      "url": "https://www.lavanguardia.com/rss/local/barcelona.xml",
+      "weight": 1.0
+    },
+    {
+      "name": "Tot Barcelona",
+      "url": "https://www.totbarcelona.cat/feed/",
+      "weight": 1.0
+    },
+    {
+      "name": "Metrópoli Abierta",
+      "url": "https://metropoliabierta.elespanol.com/rss",
+      "weight": 1.0
+    },
+    {
+      "name": "Ajuntament de Barcelona",
+      "url": "https://ajuntament.barcelona.cat/premsa/feed/",
+      "weight": 1.0
+    },
+    {
+      "name": "20minutos Barcelona",
+      "url": "https://www.20minutos.es/rss/barcelona/",
+      "weight": 1.0
+    },
+    {
+      "name": "El Punt Avui",
+      "url": "https://www.elpuntavui.cat/barcelona.feed?type=rss",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "Ara",
+      "url": "https://www.ara.cat/rss/",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "El Nacional",
+      "url": "https://www.elnacional.cat/uploads/feeds/feed_ca.xml",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "Nació Digital",
+      "url": "https://naciodigital.cat/rss",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "VilaWeb",
+      "url": "https://www.vilaweb.cat/feed/",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "3CatInfo",
+      "url": "https://api.3cat.cat/noticies?_format=rss&origen=frontal&frontal=n324-portada-noticia&version=2.0",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "El Món",
+      "url": "https://elmon.cat/feed/",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "Catalunya Press",
+      "url": "https://www.catalunyapress.cat/feed/all",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "El País Cataluña",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/subsection/catalunya",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "elDiario.es Catalunya",
+      "url": "https://www.eldiario.es/rss/catalunya/",
+      "weight": 1.0,
+      "only_places": true
+    },
+    {
+      "name": "Europa Press Catalunya",
+      "url": "https://www.europapress.es/rss/rss.aspx?ch=00056",
+      "weight": 1.0,
+      "only_places": true
     }
   ]
 }
