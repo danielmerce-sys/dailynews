@@ -64,5 +64,37 @@
       "weight": 1.0,
       "per_item_source": true
     }
+  ],
+  "international": [
+    {
+      "name": "BBC Mundo",
+      "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+      "weight": 1.1
+    },
+    {
+      "name": "DW Español",
+      "url": "https://rss.dw.com/xml/rss-es-all",
+      "weight": 1.0
+    },
+    {
+      "name": "France 24",
+      "url": "https://www.france24.com/es/rss",
+      "weight": 1.0
+    },
+    {
+      "name": "Euronews",
+      "url": "https://es.euronews.com/rss",
+      "weight": 1.0
+    },
+    {
+      "name": "El País Internacional",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+      "weight": 1.0
+    },
+    {
+      "name": "El Mundo Internacional",
+      "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+      "weight": 1.0
+    }
   ]
 }

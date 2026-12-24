@@ -200,7 +200,7 @@ def main():
     cfg = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
     out = {"generated": now.isoformat(), "sections": {}, "errors": []}
-    for name, limit in (("national", 15), ("local", 15)):
+    for name, limit in (("national", 15), ("international", 15), ("local", 15)):
         items, errs = collect(cfg[name], now)
         out["errors"] += errs
         out["sections"][name] = build_section(items, now, limit)
