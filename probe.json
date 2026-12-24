@@ -1,0 +1,208 @@
+[
+ {
+  "section": "N",
+  "name": "RTVE",
+  "tests": [
+   {
+    "url": "https://www.rtve.es/api/noticias.rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://api.rtve.es/api/noticias.rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.rtve.es/rss/",
+    "final": "https://www.rtve.es/noticias/",
+    "error": "XML: not well-formed (invalid token): line 4, column 40",
+    "head": "\n<!DOCTYPE html><html lang=\"es\">\n\t<head>\n                    <title>Noticias, la �ltima hora de Espa�a y el mundo - RTVE"
+   },
+   {
+    "url": "https://api2.rtve.es/rss/temas_espana.xml",
+    "items": 180,
+    "dated": 180,
+    "recent": 0,
+    "newest": "2022-08-06T06:11:00+02:00",
+    "summary": 219,
+    "sample": [
+     "Terraza de verano - 20/7/1983",
+     "Revista de viajes - Jaén",
+     "Carreteras Secundarias - Tabanera de Cerrato: Universidad Rural",
+     "Carreteras Secundarias - Tabanera de Cerrato: Universidad Rural"
+    ]
+   },
+   {
+    "url": "https://www.rtve.es/rss/portada.xml",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "RTVE portada",
+  "tests": [],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "RTVE rss",
+  "tests": [],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "Público",
+  "tests": [
+   {
+    "url": "https://www.publico.es/feed/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.publico.es/rss.xml",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "EFE",
+  "tests": [
+   {
+    "url": "https://efe.com/espana/feed/",
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   },
+   {
+    "url": "https://efe.com/portada-espana/feed/",
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "home_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "section": "I",
+  "name": "EFE mundo",
+  "tests": [
+   {
+    "url": "https://efe.com/mundo/feed/",
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   }
+  ],
+  "home_error": "HTTPError: HTTP Error 429: Too Many Requests"
+ },
+ {
+  "section": "I",
+  "name": "CNN en Español",
+  "tests": [
+   {
+    "url": "https://cnnespanol.cnn.com/rss",
+    "error": "HTTPError: HTTP Error 404: OK"
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "I",
+  "name": "Infobae mundo",
+  "tests": [
+   {
+    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/?outputType=xml",
+    "items": 100,
+    "dated": 100,
+    "recent": 46,
+    "newest": "2026-12-24T07:15:00+00:00",
+    "summary": 207,
+    "sample": [
+     "El régimen chino evalúa prohibir las exportaciones de tierras raras si Estados Unidos avanza con las restricciones tecnológicas",
+     "A casi un año de las masivas protestas contra el régimen, la Policía iraní amenazó con reprimir nuevas concentraciones",
+     "Los rebeldes hutíes reivindicaron ataques contra instalaciones energéticas de Arabia Saudita en Riad y Yanbu",
+     "Taiwán advirtió sobre el “hostigamiento” del Ejército chino por los reiterados ejercicios militares en torno a la isla"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "Swissinfo",
+  "tests": [],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "Capgròs",
+  "tests": [
+   {
+    "url": "https://capgros.elnacional.cat/uploads/feeds/feed_es.xml",
+    "items": 15,
+    "dated": 15,
+    "recent": 12,
+    "newest": "2026-12-24T08:00:00+01:00",
+    "summary": 208,
+    "sample": [
+     "El cielo del Maresme, más oscuro: se amplía la zona de máxima protección nocturna",
+     "Mataró amplía a seis escuelas la oferta de grupos singulares para combatir la segregación escolar",
+     "Preinscripción escolar en Mataró: mismos grupos y un criterio claro para cerrar líneas públicas",
+     "La saga de Jumanji vuelve a Kinépolis con 'Jumanji: Mundo abierto'"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "El Tot Mataró",
+  "tests": [],
+  "home_error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "section": "L",
+  "name": "Caldes d'Estrac",
+  "tests": [
+   {
+    "url": "https://www.caldetes.cat/feed/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "http://caldetes.cat/a.php?fer=SINDICACIO",
+    "final": "https://caldetes.cat/a.php?fer=SINDICACIO",
+    "items": 11,
+    "dated": 11,
+    "recent": 2,
+    "newest": "2027-01-02T20:00:00+01:00",
+    "summary": 21,
+    "sample": [
+     "Caldes d'Estrac presenta el programa de Santa Llúcia i Nadal amb la inauguració del primer centre cívic del poble",
+     "Reunió de l'Ajuntament amb l'ACA per demanar accions a les rieres",
+     "Caldes d'Estrac homenatjarà el caldenc Antonio Miró Teixidó amb la col·locació d'una llamborda \"Stolpersteine\"",
+     "Caldes d'Estrac inaugura Can Manau, el primer centre cívic del poble, aquest diumenge"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "El Punt Avui Maresme",
+  "tests": [
+   {
+    "url": "https://www.elpuntavui.cat/maresme.feed?type=rss",
+    "items": 10,
+    "dated": 10,
+    "recent": 8,
+    "newest": "2026-12-24T02:00:00+01:00",
+    "summary": 204,
+    "sample": [
+     "L’art té vida quan el porta algú",
+     "Llàgrimes i paper: Francesca Llopis a Ca l’Ardiaca",
+     "Els germans Torres obren parada a la Boqueria l’1 de febrer",
+     "“Reivindico que l’NBA em reconegui com el primer enviat especial espanyol”"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Ràdio Arenys",
+  "tests": [],
+  "home_error": null
+ }
+]
