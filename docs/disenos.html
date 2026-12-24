@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Panel de noticias: diseños</title>
+<style>
+:root{--bg:#f3f5f7;--card:#fff;--fg:#14202b;--mut:#566573;--line:#d8dfe5;--acc:#0a5a8a;--ph:#dfe6ec;--head:Georgia,"Times New Roman",serif;color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--bg:#10171d;--card:#18222a;--fg:#e8edf1;--mut:#9dabb7;--line:#2b3842;--acc:#7cc0ea;--ph:#24313b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,"Segoe UI",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+a{color:var(--acc)}button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header h1{font:700 clamp(1.7rem,4vw,2.5rem)/1.1 var(--head);margin:28px 0 6px}
+.sub{color:var(--mut);font-size:.9rem}
+nav{display:flex;gap:24px;margin:18px 0 22px;border-bottom:1px solid var(--line);overflow-x:auto}
+nav button{border:0;background:none;padding:10px 0;white-space:nowrap;color:var(--mut);border-bottom:3px solid transparent}
+nav button[aria-selected=true]{color:var(--fg);font-weight:650;border-color:var(--acc)}
+#keyform{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}#keyform[hidden]{display:none}
+#keyform input{flex:1;min-width:12rem;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
+#keyform button{padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
+.picker{position:sticky;top:0;z-index:5;background:var(--fg);color:var(--bg)}
+.picker .wrap{display:flex;gap:8px;align-items:center;padding-block:9px;flex-wrap:wrap}
+.picker button{border:1px solid currentColor;background:none;border-radius:6px;padding:4px 12px}
+.picker button[aria-pressed=true]{background:var(--bg);color:var(--fg)}
+
+article{display:flex;flex-direction:column;min-width:0;background:var(--card);border-radius:8px;overflow:hidden}
+.pic{aspect-ratio:16/9;background:var(--ph);overflow:hidden;position:relative;flex:none}
+.pic img{width:100%;height:100%;object-fit:cover;display:block}
+.pic small{position:absolute;right:0;bottom:0;background:#000a;color:#fff;font-size:.7rem;padding:1px 7px}
+.txt{padding:14px 16px 12px;display:flex;flex-direction:column;flex:1;min-width:0}
+.meta{font-size:.82rem;color:var(--mut)}.meta b{color:var(--acc)}
+h2{font:700 1.16rem/1.27 var(--head);margin:4px 0 6px;text-wrap:pretty;overflow-wrap:break-word}
+h2 a{color:inherit;text-decoration:none}h2 a:hover{text-decoration:underline;text-underline-offset:3px}
+.sum{margin:0 0 8px;font-size:.95rem;color:var(--mut);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.actions{display:flex;gap:4px 16px;flex-wrap:wrap;margin-top:auto}
+.actions button{border:0;background:none;color:var(--acc);padding:6px 0;font-size:.86rem;text-align:left}
+.actions button:hover{text-decoration:underline}
+#main{display:grid;gap:20px;padding-bottom:28px}
+.err{color:var(--mut);font-size:.85rem;padding-bottom:40px}
+
+/* A. Portada: una noticia principal, dos secundarias y el resto en columnas */
+.portada #main{grid-template-columns:repeat(6,minmax(0,1fr))}
+.portada article{grid-column:span 2}
+.portada .n0{grid-column:span 4;grid-row:span 2}
+.portada .n0 .pic{aspect-ratio:auto;flex:1 1 320px;min-height:260px}
+.portada .n0 .txt{flex:none;padding:20px 24px 16px}
+.portada .n0 h2{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.13}
+.portada .n0 .sum{font-size:1.06rem}
+.portada .n1 .sum,.portada .n2 .sum{display:none}
+
+/* B. Mosaico: el tamaño depende de la importancia y el titular va sobre la foto */
+.mosaico #main{grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:250px;gap:12px}
+.mosaico article{position:relative;justify-content:flex-end}
+.mosaico .n0{grid-column:span 2;grid-row:span 2}.mosaico .n1,.mosaico .n2,.mosaico .n7,.mosaico .n12{grid-column:span 2}
+.mosaico .pic{position:absolute;inset:0;aspect-ratio:auto}
+.mosaico .photo .txt{position:relative;flex:none;color:#fff;background:linear-gradient(#0000,#000b 38%,#000e);padding-top:64px}
+.mosaico .photo .meta,.mosaico .photo .meta b,.mosaico .photo .actions button{color:#fff}
+.mosaico .photo .pic small{bottom:auto;top:0}
+.mosaico h2{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.mosaico .n0 h2{font-size:clamp(1.5rem,2.6vw,2.1rem);line-height:1.14}
+.mosaico .sum{display:none}.mosaico .n0 .sum,.mosaico article:not(.photo) .sum{display:-webkit-box}
+.mosaico .photo .sum{color:#fff}
+
+/* C. Lectura: una sola columna, sin distracciones */
+.lectura .wrap{max-width:760px}
+.lectura #main{gap:0}
+.lectura article{background:none;border-radius:0;border-bottom:1px solid var(--line);flex-direction:row-reverse;gap:20px;padding:20px 0}
+.lectura .txt{padding:0}
+.lectura .pic{width:190px;aspect-ratio:4/3;border-radius:6px;align-self:flex-start}
+.lectura h2{font-size:1.28rem}.lectura .sum{font-size:1rem}
+.lectura .n0{flex-direction:column;padding-top:0}
+.lectura .n0 .pic{width:100%;aspect-ratio:16/9}
+.lectura .n0 h2{font-size:clamp(1.65rem,5vw,2.25rem);line-height:1.15}
+.lectura .n0 .sum{font-size:1.12rem;-webkit-line-clamp:6}
+
+@media(max-width:900px){
+ .portada .n0{grid-column:1/-1;grid-row:auto}.portada article{grid-column:span 3}.portada .n0 .pic{flex:none;aspect-ratio:16/9;min-height:0}
+ .mosaico #main{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ .wrap{padding:0 16px}
+ nav{gap:16px}nav button{font-size:.92rem}.picker span{display:none}.picker button{padding:4px 9px}
+ .sheet{padding:18px}
+ .portada #main{gap:14px}.portada article{grid-column:1/-1}.portada .n0 .txt{padding:16px}
+ .mosaico #main{grid-template-columns:minmax(0,1fr);grid-auto-rows:minmax(230px,auto)}
+ .mosaico article{grid-column:auto!important}.mosaico .n0{grid-row:auto;min-height:400px}
+ .lectura article{gap:14px}.lectura .pic{width:104px;aspect-ratio:1}.lectura h2{font-size:1.12rem}
+ .lectura article:not(.n0) .sum{display:none}
+}
+dialog{border:0;border-radius:10px;padding:0;width:min(560px,calc(100vw - 32px));max-height:80vh;background:var(--card);color:var(--fg)}
+dialog::backdrop{background:#0008}
+.sheet{padding:20px 24px 24px}.sheet h3{font:700 1.3rem/1.25 var(--head);margin:0 0 12px}
+.sheet ul{list-style:none;margin:0;padding:0}.sheet li{padding:10px 0;border-top:1px solid var(--line)}.sheet li b{display:block;font-size:.85rem;color:var(--mut)}
+.sheet .close{margin-top:16px;border:1px solid var(--line);background:none;border-radius:6px;padding:8px 16px}
+</style>
+</head>
+<body class="portada">
+<!--PICKER--><div class="picker"><div class="wrap"><span>Diseño:</span>
+  <button data-v="portada" aria-pressed="true">A. Portada</button><button data-v="mosaico" aria-pressed="false">B. Mosaico</button><button data-v="lectura" aria-pressed="false">C. Lectura</button></div></div><!--/PICKER-->
+<header class="wrap">
+  <h1>Panel de noticias</h1>
+  <div class="sub"><span id="fecha">Cargando…</span> ·
+    <a id="upd" href="https://github.com/danielmerce-sys/dailynews/actions/workflows/daily.yml" target="_blank" rel="noopener">Actualizar ahora</a> ·
+    <a id="cfg" href="#">Clave</a>
+    <span id="msg" role="status"></span></div>
+  <form id="keyform" hidden>
+    <input id="key" type="password" autocomplete="off" placeholder="Pega aquí tu clave de GitHub" aria-label="Clave de GitHub">
+    <button type="submit">Guardar</button>
+    <button type="button" id="del">Borrar clave</button>
+    <div class="sub">La clave se guarda solo en este navegador y solo se envía a api.github.com.</div>
+  </form>
+  <nav role="tablist">
+    <button role="tab" data-sec="national" aria-selected="true">España</button>
+    <button role="tab" data-sec="international" aria-selected="false">Internacional</button>
+    <button role="tab" data-sec="local" aria-selected="false">Maresme y Barcelona</button>
+  </nav>
+</header>
+<div class="wrap"><main id="main"></main><div class="err" id="err"></div></div>
+<dialog id="dlg" aria-labelledby="dt"><div class="sheet"><h3 id="dt"></h3><div id="db"></div><button class="close">Cerrar</button></div></dialog>
+<script>
+const $ = id => document.getElementById(id), main = $('main'), dlg = $('dlg');
+let data, sec = 'national';
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) k === 'class' ? e.className = v : e[k] = v;
+  e.append(...kids.flat().filter(k => k != null));
+  return e;
+}
+function safe(u) { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : '#'; } catch { return '#'; } }
+const link = (u, t) => el('a', {href: safe(u), target: '_blank', rel: 'noopener', textContent: t});
+function ago(d) {
+  if (!d) return '';
+  const m = Math.max(1, Math.round((Date.now() - new Date(d)) / 6e4));
+  return m < 60 ? `hace ${m} min` : m < 1440 ? `hace ${Math.round(m / 60)} h` : m < 2880 ? 'ayer' : `hace ${Math.floor(m / 1440)} días`;
+}
+function show(title, body) { $('dt').textContent = title; $('db').replaceChildren(body); dlg.showModal(); }
+dlg.addEventListener('click', e => { if (e.target === dlg || e.target.className === 'close') dlg.close(); });
+function card(s, i) {
+  const art = el('article', {class: 'n' + i});
+  if (s.image && safe(s.image) !== '#') {
+    const img = el('img', {alt: '', loading: i > 3 ? 'lazy' : 'eager', src: safe(s.image)});
+    const pic = el('div', {class: 'pic'}, img, s.image_source !== s.source ? el('small', {textContent: 'Foto: ' + s.image_source}) : null);
+    img.addEventListener('error', () => { pic.remove(); art.classList.remove('photo'); });
+    art.classList.add('photo'); art.append(pic);
+  }
+  const why = el('button', {textContent: '¿Por qué esta?'});
+  why.addEventListener('click', () => show('¿Por qué esta noticia?', el('p', {textContent: s.why})));
+  const n = s.others.length;
+  const oth = n ? el('button', {textContent: n === 1 ? 'Ver en otro medio' : `Ver en otros ${n} medios`}) : null;
+  oth?.addEventListener('click', () => show('La misma noticia en otros medios',
+    el('ul', {}, s.others.map(o => el('li', {}, el('b', {textContent: o.source}), link(o.link, o.title))))));
+  const when = ago(s.date);
+  art.append(el('div', {class: 'txt'},
+    el('div', {class: 'meta'}, el('b', {textContent: s.source}), when ? ' · ' + when : null),
+    el('h2', {}, link(s.link, s.title)),
+    s.summary ? el('p', {class: 'sum', textContent: s.summary}) : null,
+    el('div', {class: 'actions'}, why, oth)));
+  return art;
+}
+function render() {
+  const list = data.sections[sec] || [];
+  main.replaceChildren(...(list.length ? list.map(card) : [el('p', {textContent: 'No hay noticias disponibles para esta sección.'})]));
+  $('err').textContent = data.errors.length ? 'Fuentes no disponibles hoy: ' + data.errors.map(e => e.split(':')[0]).join(', ') : '';
+}
+document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => {
+  sec = b.dataset.sec;
+  document.querySelectorAll('nav button').forEach(x => x.setAttribute('aria-selected', x === b));
+  render();
+}));
+/*PICKER*/
+function view(v) {
+  document.body.className = v; history.replaceState(null, '', '#' + v);
+  document.querySelectorAll('.picker button').forEach(x => x.setAttribute('aria-pressed', x.dataset.v === v));
+}
+document.querySelectorAll('.picker button').forEach(b => b.addEventListener('click', () => view(b.dataset.v)));
+if (['mosaico', 'lectura'].includes(location.hash.slice(1))) view(location.hash.slice(1));
+/*/PICKER*/
+const KEY='gh_token', msg=document.getElementById('msg'), upd=document.getElementById('upd'), form=document.getElementById('keyform');
+const say=t=>msg.textContent=t;
+function loadData(){
+  return fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
+    data=d;
+    document.getElementById('fecha').textContent='Actualizado: '+new Date(d.generated).toLocaleString('es-ES',{dateStyle:'full',timeStyle:'short'});
+    render();return d;
+  });
+}
+function syncUpd(){upd.dataset.direct=localStorage.getItem(KEY)?'1':'';}
+document.getElementById('cfg').addEventListener('click',e=>{e.preventDefault();form.hidden=!form.hidden;});
+form.addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('key').value.trim();
+  if(v){localStorage.setItem(KEY,v);document.getElementById('key').value='';form.hidden=true;syncUpd();say('Clave guardada.');}});
+document.getElementById('del').addEventListener('click',()=>{localStorage.removeItem(KEY);syncUpd();say('Clave borrada.');});
+upd.addEventListener('click',async e=>{
+  const tok=localStorage.getItem(KEY); if(!tok) return; // sin clave: abre GitHub
+  e.preventDefault(); say('Lanzando actualización…');
+  try{
+    const r=await fetch('https://api.github.com/repos/danielmerce-sys/dailynews/actions/workflows/daily.yml/dispatches',
+      {method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:JSON.stringify({ref:'main'})});
+    if(r.status===204){say('Actualizando… se recargará en 90 s.');const before=data.generated;
+      setTimeout(()=>loadData().then(d=>say(d.generated!==before?'Actualizado.':'Aún no está listo; recarga en un minuto.')),90000);}
+    else if(r.status===401||r.status===403||r.status===404){say('La clave no es válida, ha caducado o le falta el permiso Actions (lectura y escritura). Bórrala y crea otra.');}
+    else say('GitHub respondió '+r.status+'.');
+  }catch{say('No se pudo contactar con GitHub.');}
+});
+syncUpd();
+loadData().catch(()=>document.getElementById('fecha').textContent='No se pudieron cargar las noticias.');
+</script>
+</body>
+</html>

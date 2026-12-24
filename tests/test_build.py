@@ -32,6 +32,14 @@ class T(unittest.TestCase):
             <link>http://a/1</link><media:title>Pie de foto</media:title></item></channel></rss>'''
         self.assertEqual(build.parse_feed(xml, {"name": "A"})[0]["title"], "Titular")
 
+    def test_image_is_widest_photo(self):
+        xml = b'''<rss xmlns:media="http://search.yahoo.com/mrss/"><channel><item><title>T</title><link>http://a/1</link>
+            <enclosure url="http://a/audio.mp3" type="audio/mpeg"/>
+            <media:content url="http://a/s.jpg" width="100"/><media:content url="http://a/l.jpg" width="900"/>
+            </item><item><title>U</title><link>http://a/2</link>
+            <description>&lt;img alt="x" src="https://a/d.jpg"&gt; Texto</description></item></channel></rss>'''
+        self.assertEqual([i["image"] for i in build.parse_feed(xml, {"name": "A"})], ["https://a/l.jpg", "https://a/d.jpg"])
+
     def test_fetch_gzip(self):
         with mock.patch("urllib.request.urlopen") as m:
             m.return_value.__enter__.return_value.read.return_value = gzip.compress(b"<rss/>")

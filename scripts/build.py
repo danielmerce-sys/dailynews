@@ -63,6 +63,30 @@ def parse_date(s):
     return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
 
 
+def find_image(item):
+    """Foto que el medio incluye en su RSS (la más ancha), o None."""
+    found = []
+    for e in item.iter():
+        ns, _, tag = e.tag.rpartition("}")
+        url = e.get("url") or ""
+        kind = (e.get("type") or "") + (e.get("medium") or "")
+        path = url.split("?")[0].lower()
+        photo = "image" in kind or (not kind and path.endswith((".jpg", ".jpeg", ".png", ".webp")))
+        if tag == "thumbnail" or (tag in ("content", "enclosure") and photo):
+            width = e.get("width") or ""
+            found.append((int(width) if width.isdigit() else 0, url))
+    if not found:
+        for e in item.iter():
+            m = re.search(r"<img\b[^>]*?\ssrc=[\"']([^\"']+)", e.text or "", re.I)
+            if m and not re.search(r"\b(width|height)=[\"']?1\b", m[0]):
+                found.append((0, unescape(m[1])))
+                break
+    for _, url in sorted(found, key=lambda f: -f[0]):
+        if re.match(r"https?://", url):
+            return re.sub(r"^http:", "https:", url)
+    return None
+
+
 def parse_feed(xml_bytes, source):
     root = ET.fromstring(xml_bytes)
     items = []
@@ -97,7 +121,7 @@ def parse_feed(xml_bytes, source):
             title = re.sub(r"\s+-\s+" + re.escape(name) + r"$", "", title)
         if title and link:
             items.append({"source": name, "weight": source.get("weight", 1.0), "title": title,
-                          "link": link.strip(), "summary": desc[:400], "date": date})
+                          "link": link.strip(), "summary": desc if len(desc) <= 400 else desc[:400].rsplit(" ", 1)[0] + "…", "date": date, "image": find_image(it)})
     return items
 
 
@@ -199,9 +223,11 @@ def build_section(items, now, limit):
         best, others = g[0], g[1:]
         # relevancia: cuántos medios la cubren pesa más que la calidad individual
         rank = len(g) * 3 + best["_score"]
+        photo = next((i for i in g if i.get("image")), None)  # la del medio elegido o, si no tiene, la de otro
         stories.append({"rank": rank, "title": best["title"], "summary": best["summary"], "source": best["source"],
                         "link": best["link"], "why": explain(best, best["_why"], others),
-                        "covered_by": len(g),
+                        "covered_by": len(g), "date": best["date"].isoformat() if best["date"] else None,
+                        "image": photo and photo["image"], "image_source": photo and photo["source"],
                         "others": [{"source": o["source"], "title": o["title"], "link": o["link"]} for o in others]})
     stories.sort(key=lambda s: -s["rank"])
     for s in stories:
