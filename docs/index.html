@@ -18,7 +18,8 @@ header h1{font:700 clamp(1.7rem,4vw,2.5rem)/1.1 var(--head);margin:28px 0 6px}
 nav{display:flex;gap:24px;margin:18px 0 22px;border-bottom:1px solid var(--line);overflow-x:auto}
 nav button{border:0;background:none;padding:10px 0;white-space:nowrap;color:var(--mut);border-bottom:3px solid transparent}
 nav button[aria-selected=true]{color:var(--fg);font-weight:650;border-color:var(--acc)}
-#keyform{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}#keyform[hidden]{display:none}
+#keyform{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}#keyform[hidden]{display:none}#keyform p{margin:0;flex-basis:100%;font-size:.9rem;color:var(--mut)}
+.lnk{border:0;background:none;padding:6px 0;color:var(--acc);text-decoration:underline}.lnk:disabled{opacity:.55;cursor:default}#msg{font-size:.92rem}#msg:not(:empty){margin-top:4px}
 #keyform input{flex:1;min-width:12rem;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
 #keyform button{padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
 
@@ -68,14 +69,17 @@ dialog::backdrop{background:#0008}
 <header class="wrap">
   <h1>Panel de noticias</h1>
   <div class="sub"><span id="fecha">Cargando…</span> ·
-    <a id="upd" href="https://github.com/danielmerce-sys/dailynews/actions/workflows/daily.yml" target="_blank" rel="noopener">Actualizar ahora</a> ·
-    <a id="cfg" href="#">Clave</a>
-    <span id="msg" role="status"></span></div>
+    <button id="upd" class="lnk">Actualizar ahora</button> ·
+    <button id="cfg" class="lnk" aria-expanded="false" aria-controls="keyform">Clave</button></div>
+  <div id="msg" role="status"></div>
   <form id="keyform" hidden>
-    <input id="key" type="password" autocomplete="off" placeholder="Pega aquí tu clave de GitHub" aria-label="Clave de GitHub">
-    <button type="submit">Guardar</button>
+    <p>Para actualizar desde aquí hace falta tu clave de GitHub. Solo hay que pegarla una vez en cada dispositivo o navegador.
+      <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Crear una clave</a>
+      (repositorio <b>dailynews</b>, permiso <b>Actions</b>: lectura y escritura).</p>
+    <input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Pega aquí tu clave" aria-label="Clave de GitHub">
+    <button type="submit">Guardar y actualizar</button>
     <button type="button" id="del">Borrar clave</button>
-    <div class="sub">La clave se guarda solo en este navegador y solo se envía a api.github.com.</div>
+    <p>Se guarda solo en este navegador y solo se envía a GitHub.</p>
   </form>
   <nav role="tablist">
     <button role="tab" data-sec="front" aria-selected="true">Portada</button>
@@ -146,24 +150,47 @@ function loadData(){
     render();return d;
   });
 }
-function syncUpd(){upd.dataset.direct=localStorage.getItem(KEY)?'1':'';}
-document.getElementById('cfg').addEventListener('click',e=>{e.preventDefault();form.hidden=!form.hidden;});
-form.addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('key').value.trim();
-  if(v){localStorage.setItem(KEY,v);document.getElementById('key').value='';form.hidden=true;syncUpd();say('Clave guardada.');}});
-document.getElementById('del').addEventListener('click',()=>{localStorage.removeItem(KEY);syncUpd();say('Clave borrada.');});
-upd.addEventListener('click',async e=>{
-  const tok=localStorage.getItem(KEY); if(!tok) return; // sin clave: abre GitHub
-  e.preventDefault(); say('Lanzando actualización…');
+const keyInput=document.getElementById('key'), cfg=document.getElementById('cfg');
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+const store={get(){try{return localStorage.getItem(KEY)}catch{return null}},
+  set(v){try{localStorage.setItem(KEY,v)}catch{}}, del(){try{localStorage.removeItem(KEY)}catch{}}};
+function openForm(open){
+  form.hidden=!open; cfg.setAttribute('aria-expanded',open);
+  document.getElementById('del').hidden=!store.get();
+  if(open) keyInput.focus();
+}
+// GitHub tarda uno o dos minutos en recoger las noticias y publicar la página.
+async function waitForNews(before){
+  for(let i=0;i<30;i++){
+    await wait(10000);
+    try{
+      const d=await fetch('data.json?'+Date.now()).then(r=>r.json());
+      if(d.generated!==before){await loadData();say('Noticias actualizadas.');return;}
+    }catch{}
+  }
+  say('Está tardando más de lo normal. Recarga la página dentro de unos minutos.');
+}
+async function update(tok){
+  upd.disabled=true; say('Pidiendo las noticias…');
   try{
     const r=await fetch('https://api.github.com/repos/danielmerce-sys/dailynews/actions/workflows/daily.yml/dispatches',
       {method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:JSON.stringify({ref:'main'})});
-    if(r.status===204){say('Actualizando… se recargará en 90 s.');const before=data.generated;
-      setTimeout(()=>loadData().then(d=>say(d.generated!==before?'Actualizado.':'Aún no está listo; recarga en un minuto.')),90000);}
-    else if(r.status===401||r.status===403||r.status===404){say('La clave no es válida, ha caducado o le falta el permiso Actions (lectura y escritura). Bórrala y crea otra.');}
-    else say('GitHub respondió '+r.status+'.');
-  }catch{say('No se pudo contactar con GitHub.');}
-});
-syncUpd();
+    if(r.ok){say('Actualizando las noticias. Tarda uno o dos minutos y aparecerán solas.');await waitForNews(data&&data.generated);}
+    else if([401,403,404].includes(r.status)){
+      if(r.status===401) store.del();
+      say(r.status===401?'GitHub no reconoce la clave o ha caducado. Pega una nueva.'
+        :'La clave no tiene permiso. Debe incluir el repositorio dailynews y el permiso Actions (lectura y escritura).');
+      openForm(true);
+    }
+    else say('GitHub ha respondido con un error ('+r.status+'). Inténtalo más tarde.');
+  }catch{say('No se pudo conectar con GitHub. Revisa tu conexión.');}
+  finally{upd.disabled=false;}
+}
+upd.addEventListener('click',()=>{const tok=store.get(); if(tok) update(tok); else openForm(true);});
+cfg.addEventListener('click',()=>openForm(form.hidden));
+form.addEventListener('submit',e=>{e.preventDefault();const v=keyInput.value.trim(); if(!v) return;
+  store.set(v);keyInput.value='';openForm(false);update(v);});
+document.getElementById('del').addEventListener('click',()=>{store.del();openForm(false);say('Clave borrada de este navegador.');});
 loadData().catch(()=>document.getElementById('fecha').textContent='No se pudieron cargar las noticias.');
 </script>
 </body>
