@@ -181,9 +181,19 @@
       "name": "Europa Press",
       "url": "https://www.europapress.es/rss/rss.aspx?ch=00069",
       "weight": 1.1
+    },
+    {
+      "name": "Infobae",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/?outputType=xml",
+      "weight": 1.0
     }
   ],
   "local": [
+    {
+      "name": "Ajuntament de Caldes d'Estrac",
+      "url": "http://caldetes.cat/a.php?fer=SINDICACIO",
+      "weight": 1.1
+    },
     {
       "name": "Capgròs",
       "url": "https://capgros.elnacional.cat/uploads/feeds/feed_ca.xml",
@@ -245,7 +255,8 @@
     {
       "name": "El Punt Avui",
       "url": "https://www.elpuntavui.cat/barcelona.feed?type=rss",
-      "weight": 1.0
+      "weight": 1.0,
+      "only_places": true
     },
     {
       "name": "Ara",

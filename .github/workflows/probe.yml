@@ -2,7 +2,7 @@ name: Probar fuentes
 on:
   push:
     branches: [probar-fuentes]
-    paths: [candidates.txt, scripts/probe.py]
+    paths: [candidates.txt, scripts/shots.sh, docs/disenos.html]
 permissions:
   contents: write
 jobs:
@@ -11,10 +11,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/probe.py && python3 scripts/dump.py
+      - run: bash scripts/shots.sh
       - run: |
           git config user.name "daily-news-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add probe.json items.json
+          git add shots docs/data.json
           git diff --cached --quiet || git commit -m "Resultado de la prueba de fuentes"
           git push

@@ -1,5 +1,6 @@
-import sys, unittest
+import gzip, sys, unittest
 from datetime import datetime, timezone
+from unittest import mock
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import build
@@ -25,6 +26,38 @@ class T(unittest.TestCase):
         self.assertEqual(top["others"][0]["source"], "B")
         self.assertIn("sensacionalista", top["why"])
         self.assertEqual(len(stories), 2)
+
+    def test_media_title_does_not_replace_headline(self):
+        xml = b'''<rss xmlns:media="http://search.yahoo.com/mrss/"><channel><item><title>Titular</title>
+            <link>http://a/1</link><media:title>Pie de foto</media:title></item></channel></rss>'''
+        self.assertEqual(build.parse_feed(xml, {"name": "A"})[0]["title"], "Titular")
+
+    def test_image_is_widest_photo(self):
+        xml = b'''<rss xmlns:media="http://search.yahoo.com/mrss/"><channel><item><title>T</title><link>http://a/1</link>
+            <enclosure url="http://a/audio.mp3" type="audio/mpeg"/>
+            <media:content url="http://a/s.jpg" width="100"/><media:content url="http://a/l.jpg" width="900"/>
+            </item><item><title>U</title><link>http://a/2</link>
+            <description>&lt;img alt="x" src="https://a/d.jpg"&gt; Texto</description></item></channel></rss>'''
+        self.assertEqual([i["image"] for i in build.parse_feed(xml, {"name": "A"})], ["https://a/l.jpg", "https://a/d.jpg"])
+
+    def test_fetch_gzip(self):
+        with mock.patch("urllib.request.urlopen") as m:
+            m.return_value.__enter__.return_value.read.return_value = gzip.compress(b"<rss/>")
+            self.assertEqual(build.fetch({"url": "http://a"}), b"<rss/>")
+
+    def test_stale_feed_is_reported(self):
+        with mock.patch.object(build, "fetch", return_value=rss([("Noticia", "http://a/1", "x")])):
+            items, errors = build.collect([{"name": "A", "url": ""}], datetime(2027, 3, 1, tzinfo=timezone.utc))
+        self.assertEqual(items, [])
+        self.assertTrue(errors[0].startswith("A:"))
+
+    def test_place_filter(self):
+        f = lambda t: build.is_local({"title": t, "summary": ""})
+        self.assertTrue(f("Obres a Mataró"))
+        self.assertTrue(f("Caldes d'Estrac estrena passeig"))
+        self.assertFalse(f("Rússia comença la treva"))
+        self.assertFalse(f("El FC Barcelona gana la Champions"))
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -5,5 +5,6 @@ que tratan lo mismo y se elige la mejor versión con criterios explícitos (deta
 frescura). El panel (`docs/`, GitHub Pages) permite ver por qué se eligió cada una y las versiones de otros medios.
 
 - `sources.json`: medios y pesos (nacionales y locales: Maresme y Barcelona).
+  `only_places` deja pasar solo noticias que mencionan Barcelona o municipios del Maresme.
 - `scripts/build.py`: genera `docs/data.json` (solo librería estándar de Python).
 - `python -m unittest discover -s tests`: pruebas.
