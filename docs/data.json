@@ -1,23 +1,76 @@
 {
- "generated": "2026-12-24T17:14:42.630203+00:00",
+ "generated": "2026-12-24T19:50:56.519321+00:00",
  "sections": {
   "national": [
    {
-    "title": "Endesa reporta un ciberataque que compromete datos personales de clientes",
-    "summary": "Endesa ha informado a sus clientes de que uno de los proveedores tecnológicos que presta servicios a la compañía ha sufrido «un incidente de seguridad» que ha comprometido determinados datos personales de los usuarios, pero no la información bancaria.En concreto, el pasado 9 de diciembre la compañía tuvo conocimiento de que se había producido un incidente como consecuencia de un ataque externo a…",
-    "source": "ABC",
-    "link": "https://www.abc.es/economia/endesa-reporta-ciberataque-compromete-datos-personales-clientes-20261224125037-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 11,
-    "date": "2026-12-24T12:50:37+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/24/EuropaPress_3971057_sede_endesa-kph-U401048591598abF-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
+    "title": "El PSOE amenaza con recurrir al Tribunal Constitucional si PP y Vox eliminan las lenguas cooficiales en el Congreso",
+    "summary": "El exvicepresidente primero de la Mesa se sorprende de que Feijóo \"sea gallego y agreda a su propia lengua\". Más información: El discurso de Álvarez de Toledo y el paso al frente de Abascal cohesionan a la nueva mayoría ante el reto de formar Gobierno",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/espana/politica/20261224/psoe-amenaza-recurrir-tribunal-constitucional-pp-vox-eliminan-lenguas-cooficiales-congreso/1003744506665_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 10,
+    "date": "2026-12-24T11:46:36+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432044.jpg?p=c:1920:1080:nowe:0:12/w:1706/h:960&h=fAt4PmkX",
+    "image_source": "El Español",
     "others": [
      {
-      "source": "elDiario.es",
-      "title": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
-      "link": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html"
+      "source": "HuffPost",
+      "title": "El PSOE está dispuesto a llevar al Constitucional la reforma del Reglamento del Congreso",
+      "link": "https://www.huffingtonpost.es/politica/el-psoe-esta-dispuesto-llevar-constitucional-reforma-reglamento-congreso-f202612.html"
      },
+     {
+      "source": "Libertad Digital",
+      "title": "El PSOE amenaza con ir al Constitucional si PP y Vox prohíben los pinganillos",
+      "link": "https://www.libertaddigital.com/espana/2026-12-24/el-psoe-amenaza-con-ir-al-constitucional-si-pp-y-vox-prohiben-los-pinganillos-7509570/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "El País",
+      "title": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+      "link": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
+     },
+     {
+      "source": "El Independiente",
+      "title": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso",
+      "link": "https://www.elindependiente.com/espana/2026/12/24/el-psoe-estudiara-acudir-al-constitucional-si-se-prohiben-las-lenguas-en-el-congreso/"
+     },
+     {
+      "source": "El Mundo",
+      "title": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+      "link": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "El PSOE estudia recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
+      "link": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Las nacionalidades se tienen que ver reflejadas\"",
+      "link": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html"
+     },
+     {
+      "source": "El Debate",
+      "title": "El PSOE amenaza con acudir al Constitucional si Álvarez de Toledo elimina los pinganillos del Congreso",
+      "link": "https://www.eldebate.com/espana/20261224/psoe-amenaza-acudir-constitucional-alvarez-toledo-elimina-pinganillos-congreso_495050.html"
+     },
+     {
+      "source": "Euronews",
+      "title": "El PSOE estudia recurrir al Constitucional si PP y Vox eliminan las lenguas cooficiales del Congreso",
+      "link": "https://es.euronews.com/2026/12/24/el-psoe-estudia-recurrir-al-constitucional-si-pp-y-vox-eliminan-las-lenguas-cooficiales-de"
+     }
+    ]
+   },
+   {
+    "title": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
+    "summary": "La empresa tuvo conocimiento el 9 de diciembre del incidente de seguridad en la compañía que le presta el servicio de firma digital de contratos y ya lo ha notificado a Protección de Datos Opacidad y eufemismos para maquillar la ola de ciberataques: “La IA está exponiendo las vergüenzas de todos” Endesa ha informado a sus clientes de que uno de los proveedores tecnológicos que presta servicios a…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 9,
+    "date": "2026-12-24T09:12:54+00:00",
+    "image": "https://static.eldiario.es/clip/0259ceca-dd3d-47cf-a498-b58d55234771_16-9-discover-aspect-ratio_default_0.jpg",
+    "image_source": "elDiario.es",
+    "others": [
      {
       "source": "Maldita.es",
       "title": "Qué sabemos del ciberataque a Endesa que ha comprometido algunos datos de sus clientes: la empresa ha avisado a sus clientes en un mail",
@@ -32,11 +85,6 @@
       "source": "Europa Press",
       "title": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
       "link": "https://www.europapress.es/economia/energia-00341/noticia-endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes-20261224123342.html"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Endesa denuncia un ciberataque a un proveedor que compromete datos personales y números de teléfonos de sus clientes",
-      "link": "https://www.elmundo.es/economia/empresas/2026/12/24/6b2cfd2f21efa038468b45a8.html"
      },
      {
       "source": "The Objective",
@@ -66,54 +114,6 @@
     ]
    },
    {
-    "title": "El PSOE amenaza con recurrir al Tribunal Constitucional si PP y Vox eliminan las lenguas cooficiales en el Congreso",
-    "summary": "El exvicepresidente primero de la Mesa se sorprende de que Feijóo \"sea gallego y agreda a su propia lengua\". Más información: El discurso de Álvarez de Toledo y el paso al frente de Abascal cohesionan a la nueva mayoría ante el reto de formar Gobierno",
-    "source": "El Español",
-    "link": "https://www.elespanol.com/espana/politica/20261224/psoe-amenaza-recurrir-tribunal-constitucional-pp-vox-eliminan-lenguas-cooficiales-congreso/1003744506665_0.html",
-    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 8,
-    "date": "2026-12-24T11:46:36+01:00",
-    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432044.jpg?p=c:1920:1080:nowe:0:12/w:1706/h:960&h=fAt4PmkX",
-    "image_source": "El Español",
-    "others": [
-     {
-      "source": "HuffPost",
-      "title": "El PSOE está dispuesto a llevar al Constitucional la reforma del Reglamento del Congreso",
-      "link": "https://www.huffingtonpost.es/politica/el-psoe-esta-dispuesto-llevar-constitucional-reforma-reglamento-congreso-f202612.html"
-     },
-     {
-      "source": "El País",
-      "title": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
-      "link": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
-     },
-     {
-      "source": "El Independiente",
-      "title": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso",
-      "link": "https://www.elindependiente.com/espana/2026/12/24/el-psoe-estudiara-acudir-al-constitucional-si-se-prohiben-las-lenguas-en-el-congreso/"
-     },
-     {
-      "source": "El Mundo",
-      "title": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-      "link": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "El PSOE estudiará recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
-      "link": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html"
-     },
-     {
-      "source": "20minutos",
-      "title": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Las nacionalidades se tienen que ver reflejadas\"",
-      "link": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html"
-     },
-     {
-      "source": "Euronews",
-      "title": "El PSOE estudia recurrir al Constitucional si PP y Vox eliminan las lenguas cooficiales del Congreso",
-      "link": "https://es.euronews.com/2026/12/24/el-psoe-estudia-recurrir-al-constitucional-si-pp-y-vox-eliminan-las-lenguas-cooficiales-de"
-     }
-    ]
-   },
-   {
     "title": "Sánchez se despide por videoconferencia de los militares desplegados en el exterior: \"Ha sido un inmenso honor\"",
     "summary": "Ensalza el trabajo realizado por los militares españoles fuera de nuestras fronteras y recuerda a los 175 fallecidos en 37 años.",
     "source": "Libertad Digital",
@@ -131,7 +131,7 @@
      },
      {
       "source": "La Vanguardia",
-      "title": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un inmenso honor”",
+      "title": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un honor”",
       "link": "https://www.lavanguardia.com/politica/20261224/11716363/sanchez-despide-tropas-espanolas-exterior-sido-inmenso-honor.html"
      },
      {
@@ -195,101 +195,63 @@
     ]
    },
    {
-    "title": "El Gobierno de Ayuso aprueba otros 426 millones de euros para Quirón y Ribera Salud",
-    "summary": "El Ejecutivo de Ayuso da luz verde a nuevos pagos millonarios para los gigantes sanitarios y aumenta en casi 46 millones la financiación para la Jiménez Díaz en el último Consejo de Gobierno del año, sin informar sobre ello en la rueda de prensa posterior El Gobierno de Ayuso desiste en 27 litigios con Quirón y acepta pagarle otros 175 millones El Gobierno de Isabel Díaz Ayuso vuelve a aprobar un…",
+    "title": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta y Ray-Ban por vulnerar la privacidad",
+    "summary": "Un tribunal de Ámsterdam considera que el diseño discreto y la escasa eficacia de su luz LED de aviso facilitan las grabaciones ocultas y señala que su uso obliga a las personas a desconfiar de cualquier gafa aparentemente normal La letra pequeña de Muse, el nuevo agente de IA de Zuckerberg que ya lidera las descargas en España Un tribunal de Ámsterdam ha prohibido este jueves a Meta , con efecto…",
     "source": "elDiario.es",
-    "link": "https://www.eldiario.es/madrid/gobierno-ayuso-aprueba-426-millones-euros-quiron-ribera-salud_1_13757614.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "link": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 5,
-    "date": "2026-12-24T09:00:11+00:00",
-    "image": "https://static.eldiario.es/clip/5b0532c7-05e1-4283-9c4e-bac1c1c8fd38_16-9-discover-aspect-ratio_default_1158622.jpg",
+    "date": "2026-12-24T12:16:35+00:00",
+    "image": "https://static.eldiario.es/clip/57e0184c-e49e-470f-bd49-f30a8169cc74_16-9-discover-aspect-ratio_default_0_x706y170.jpg",
     "image_source": "elDiario.es",
     "others": [
      {
-      "source": "El Salto",
-      "title": "Ayuso le da 390 millones de euros a Quirón antes de que acabe el año",
-      "link": "https://www.elsaltodiario.com/comunidad-madrid/ayuso-le-da-390-millones-euros-quiron-antes-acabe-ano?utm_source=feed"
-     },
-     {
-      "source": "HuffPost",
-      "title": "Ayuso despide el año con nuevos pagos a Quirón y Ribera Salud sin anunciarlo a la prensa: 422'7 millones",
-      "link": "https://www.huffingtonpost.es/politica/ayuso-nuevos-pagos-millonarios-quiron-ribera-salud-sin-informar-rueda-prensa-f202612.html"
-     },
-     {
       "source": "El País",
-      "title": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
-      "link": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html"
-     },
-     {
-      "source": "laSexta",
-      "title": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud",
-      "link": "https://www.lasexta.com/noticias/nacional/gobierno-ayuso-aprueba-426-millones-mas-quiron-ribera-salud_202612246b2d1222187d0d4959bed12d.html"
-     }
-    ]
-   },
-   {
-    "title": "El juez del ‘caso Plus Ultra’ desvela maniobras de Anticorrupción para quitarle el sumario",
-    "summary": "El caso Plus Ultra, que se instruye en la Audiencia Nacional por la concesión de una ayuda pública de 53 millones de euros a la aerolínea en plena pandemia, afronta una nueva dimensión. La causa abierta por delitos de tráfico de influencias y blanqueo de capitales, entre otros – en la que también está siendo investigado el expresidente del Gobierno José Luis Rodríguez Zapatero y sus dos hijas por…",
-    "source": "infoLibre",
-    "link": "https://www.infolibre.es/justicia/juez-caso-plus-ultra-desvela-maniobras-anticorrupcion-quitarle-sumario_1_2243256.html",
-    "why": "Elegimos infoLibre porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Mundo aporta menos detalle.",
-    "covered_by": 5,
-    "date": "2026-12-23T19:10:57+00:00",
-    "image": "https://static.infolibre.es/clip/a978eb24-90cd-4be1-9ee4-c11e93efca16_16-9-aspect-ratio_default_0.jpg",
-    "image_source": "infoLibre",
-    "others": [
-     {
-      "source": "elDiario.es",
-      "title": "Anticorrupción pide al juez Calama que deje el caso Zapatero y se lo devuelva a Ismael Moreno por una cuestión de competencia",
-      "link": "https://www.eldiario.es/politica/anticorrupcion-pide-calama-deje-caso-zapatero-devuelva-ismael-moreno-cuestion-competencia_1_13754707.html"
-     },
-     {
-      "source": "El Independiente",
-      "title": "Calama podría dejar el 'caso Plus Ultra' a dos meses de que Zapatero vuelva a declarar",
-      "link": "https://www.elindependiente.com/espana/2026/12/24/calama-podria-pasar-caso-plus-ultra-otro-juez-dos-meses-zapatero-vuelva-declarar/"
-     },
-     {
-      "source": "El País",
-      "title": "Del rechazo al registro de la casa de Zapatero a la malversación: las fricciones entre Anticorrupción y el juez por el ‘caso Plus Ultra’",
-      "link": "https://elpais.com/espana/2026-12-24/del-rechazo-al-registro-de-la-casa-de-zapatero-a-la-malversacion-las-fricciones-entre-anticorrupcion-y-el-juez-por-el-caso-plus-ultra.html"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Anticorrupción estalla contra el juez Calama tras deshacerse de dos piezas secretas de Plus Ultra: \"Ya no es competente para investigar a Zapatero\"",
-      "link": "https://www.elmundo.es/espana/2026/12/23/6b2c0df2fc6c830b6e8b45d7.html"
-     }
-    ]
-   },
-   {
-    "title": "CGT denuncia que Renfe despidió a un maquinista por sus declaraciones tras el accidente de Adamuz",
-    "summary": "La Confederación General del Trabajo (CGT) ha denunciado que Renfe despidió a un maquinista de alta velocidad en Málaga por unas declaraciones realizadas d espués del accidente ferroviario de Adamuz (Córdoba) , en las que manifestó su preocupación por su propia seguridad y la de los pasajeros. ]]>",
-    "source": "HuffPost",
-    "link": "https://www.huffingtonpost.es/sociedad/cgt-denuncia-renfe-despidio-maquinista-declaraciones-accidente-adamuz-f202612.html",
-    "why": "Elegimos HuffPost porque ofrece un resumen más completo, tiene un titular claro y sobrio. La Razón, El Debate aportan menos detalle.",
-    "covered_by": 5,
-    "date": "2026-12-24T13:43:59+01:00",
-    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2025/06/colas-aeropuerto-prat-469x317.jpg",
-    "image_source": "The Objective",
-    "others": [
-     {
-      "source": "The Objective",
-      "title": "CGT denuncia el despido de un maquinista de Renfe por sus declaraciones tras Adamuz",
-      "link": "https://theobjective.com/espana/tribunales/2026-12-24/cgt-despido-maquinista-renfe-adamuz/"
-     },
-     {
-      "source": "20minutos",
-      "title": "CGT denuncia el despido de un maquinista tras el accidente de Adamuz y acusa a Renfe de \"silenciar\" las voces críticas",
-      "link": "https://www.20minutos.es/andalucia/malaga/cgt-denuncia-despido-un-maquinista-tras-accidente-adamuz-acusa-renfe-silenciar-las-voces-criticas_7077587_0.html"
+      "title": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+      "link": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
      },
      {
       "source": "La Razón",
-      "title": "CGT denuncia el despido de un maquinista en Málaga por expresar su miedo tras el accidente de Adamuz",
-      "link": "https://www.larazon.es/andalucia/malaga/cgt-denuncia-despido-maquinista-malaga-expresar-miedo-accidente-adamuz_202612246b2d1a4bca3ee244ee0b0d7c.html"
+      "title": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
+      "link": "https://www.larazon.es/sociedad/paises-bajos-prohibe-meta-vender-sus-gafas-inteligentes-pais_202612246b2d4319182d56027db81469.html"
      },
      {
-      "source": "El Debate",
-      "title": "Renfe despidió a un maquinista por expresar su miedo tras el accidente de Adamuz",
-      "link": "https://www.eldebate.com/economia/20261224/renfe-despidio-maquinista-expresar-miedo-accidente-adamuz_495145.html"
+      "source": "DW Español",
+      "title": "Países Bajos prohíbe la venta de los lentes inteligentes de Meta",
+      "link": "https://www.dw.com/es/países-bajos-prohíbe-la-venta-de-los-lentes-inteligentes-de-meta/a-80293184?maca=spa-rss-sp-top-547-rdf"
+     },
+     {
+      "source": "The Objective",
+      "title": "Países Bajos prohíbe las gafas inteligentes de Meta por vulnerar la privacidad de terceros",
+      "link": "https://theobjective.com/internacional/2026-12-24/paises-bajos-prohibe-gafas-inteligentes-meta/"
+     }
+    ]
+   },
+   {
+    "title": "Discurso de Navidad del Rey Felipe VI: horario, canal de televisión y dónde ver",
+    "summary": "Este jueves 24 de diciembre, día de Nochebuena, se celebra una de las tradiciones más seguidas de las navidades en España: el mensaje de Navidad de Su Majestad el Rey Felipe VI . El monarca aprovecha esta fecha señalada para compartir con los españoles unas palabras de afecto y una reflexión de cara al año que comienza.Los temas a tratar recorren desde la actualidad política hasta la realidad…",
+    "source": "ABC",
+    "link": "https://www.abc.es/play/television/noticias/hora-discurso-navidad-rey-felipe-2026-ver-20261224183259-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Confidencial aporta menos detalle.",
+    "covered_by": 4,
+    "date": "2026-12-24T19:03:46+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/24/discurso-rey-kZkB-U40985368057xUD-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": [
+     {
+      "source": "La Razón",
+      "title": "Siga en directo el mensaje de Navidad de Su Majestad el Rey",
+      "link": "https://www.larazon.es/espana/siga-directo-mensaje-navidad-majestad-rey_202612246b2d5fae187d0d4959bef3be.html"
+     },
+     {
+      "source": "laSexta",
+      "title": "Ver en directo y online el discurso de Navidad del rey Felipe VI",
+      "link": "https://www.lasexta.com/noticias/nacional/ver-directo-online-discurso-navidad-rey-felipe_202612246b2d6a91182d56027db82241.html"
+     },
+     {
+      "source": "El Confidencial",
+      "title": "Discurso de Navidad del Rey: horario y dónde ver por TV en directo el mensaje de Felipe VI",
+      "link": "https://www.elconfidencial.com/espana/2026-12-24/discurso-navidad-rey-horario-donde-ver-tv-directo-mensaje-felipe-vi-1qrt_4493047/"
      }
     ]
    },
@@ -322,6 +284,34 @@
     ]
    },
    {
+    "title": "El Gobierno de Ayuso aprueba otros 426 millones de euros para Quirón y Ribera Salud",
+    "summary": "El Ejecutivo de Ayuso da luz verde a nuevos pagos millonarios para los gigantes sanitarios y aumenta en casi 46 millones la financiación para la Jiménez Díaz en el último Consejo de Gobierno del año, sin informar sobre ello en la rueda de prensa posterior El Gobierno de Ayuso desiste en 27 litigios con Quirón y acepta pagarle otros 175 millones El Gobierno de Isabel Díaz Ayuso vuelve a aprobar un…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/madrid/gobierno-ayuso-aprueba-426-millones-euros-quiron-ribera-salud_1_13757614.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-24T09:00:11+00:00",
+    "image": "https://static.eldiario.es/clip/5b0532c7-05e1-4283-9c4e-bac1c1c8fd38_16-9-discover-aspect-ratio_default_1158622.jpg",
+    "image_source": "elDiario.es",
+    "others": [
+     {
+      "source": "El Salto",
+      "title": "Ayuso le da 390 millones de euros a Quirón antes de que acabe el año",
+      "link": "https://www.elsaltodiario.com/comunidad-madrid/ayuso-le-da-390-millones-euros-quiron-antes-acabe-ano?utm_source=feed"
+     },
+     {
+      "source": "HuffPost",
+      "title": "Ayuso despide el año con nuevos pagos a Quirón y Ribera Salud sin anunciarlo a la prensa: 422'7 millones",
+      "link": "https://www.huffingtonpost.es/politica/ayuso-nuevos-pagos-millonarios-quiron-ribera-salud-sin-informar-rueda-prensa-f202612.html"
+     },
+     {
+      "source": "El País",
+      "title": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
+      "link": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html"
+     }
+    ]
+   },
+   {
     "title": "Álvarez de Toledo traslada su apoyo al presidente del Parlamento de Ucrania y asegura que viajará al país cuanto antes",
     "summary": "La nueva presidenta del Congreso, Cayetana Álvarez de Toledo, ha mantenido este jueves una conversación telefónica con el presidente del Parlamento de Ucrania, Ruslán Stefanchuk, a quien ha expresado su apoyo al pueblo ucraniano ante la invasión rusa, y se ha comprometido a visitar cuanto antes el país.",
     "source": "Europa Press",
@@ -350,114 +340,30 @@
     ]
    },
    {
-    "title": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta y Ray-Ban por vulnerar la privacidad",
-    "summary": "Un tribunal de Ámsterdam considera que el diseño discreto y la escasa eficacia de su luz LED de aviso facilitan las grabaciones ocultas y señala que su uso obliga a las personas a desconfiar de cualquier gafa aparentemente normal La letra pequeña de Muse, el nuevo agente de IA de Zuckerberg que ya lidera las descargas en España Un tribunal de Ámsterdam ha prohibido este jueves a Meta , con efecto…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "title": "CGT denuncia que Renfe despidió a un maquinista por sus declaraciones tras el accidente de Adamuz",
+    "summary": "La Confederación General del Trabajo (CGT) ha denunciado que Renfe despidió a un maquinista de alta velocidad en Málaga por unas declaraciones realizadas d espués del accidente ferroviario de Adamuz (Córdoba) , en las que manifestó su preocupación por su propia seguridad y la de los pasajeros. ]]>",
+    "source": "HuffPost",
+    "link": "https://www.huffingtonpost.es/sociedad/cgt-denuncia-renfe-despidio-maquinista-declaraciones-accidente-adamuz-f202612.html",
+    "why": "Elegimos HuffPost porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
     "covered_by": 4,
-    "date": "2026-12-24T12:16:35+00:00",
-    "image": "https://static.eldiario.es/clip/57e0184c-e49e-470f-bd49-f30a8169cc74_16-9-discover-aspect-ratio_default_0_x706y170.jpg",
-    "image_source": "elDiario.es",
-    "others": [
-     {
-      "source": "El País",
-      "title": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
-      "link": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
-     },
-     {
-      "source": "La Razón",
-      "title": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
-      "link": "https://www.larazon.es/sociedad/paises-bajos-prohibe-meta-vender-sus-gafas-inteligentes-pais_202612246b2d4319182d56027db81469.html"
-     },
-     {
-      "source": "The Objective",
-      "title": "Países Bajos prohíbe las gafas inteligentes de Meta por vulnerar la privacidad de terceros",
-      "link": "https://theobjective.com/internacional/2026-12-24/paises-bajos-prohibe-gafas-inteligentes-meta/"
-     }
-    ]
-   },
-   {
-    "title": "La Guardia Civil desarticula en Valencia una red vinculada con la financiación de Hamás",
-    "summary": "La Guardia Civil ha detenido a cuatro personas, tres en Valencia y una en Paterna (Valencia), relacionadas con la organización Hermanos Musulmanes por presunta financiación del grupo terrorista palestino Hamás y de su brazo armado, las brigadas de Ezzeldine al-Qassam.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/nacional/noticia-guardia-civil-desarticula-valencia-red-vinculada-financiacion-hamas-20261224103620.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-24T09:36:20+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261224103620_120.jpg",
-    "image_source": "Europa Press",
-    "others": [
-     {
-      "source": "ABC",
-      "title": "Investigan una red cercana a Hermanos Musulmanes por financiar a Hamás desde Valencia",
-      "link": "https://www.abc.es/espana/comunidad-valenciana/investigan-valencia-red-vinculada-hermanos-musulmanes-financiar-20261224115657-nt.html"
-     },
-     {
-      "source": "The Objective",
-      "title": "Cuatro detenidos en Valencia por presunta financiación de Hamás",
-      "link": "https://theobjective.com/sociedad/suceso/2026-12-24/detenidos-valencia-presunta-financiacion-hamas/"
-     },
-     {
-      "source": "Euronews",
-      "title": "La Guardia Civil desarticula una presunta red de financiación de Hamás en España",
-      "link": "https://es.euronews.com/2026/12/24/la-guardia-civil-desarticula-una-presunta-red-de-financiacion-de-hamas-en-espana"
-     }
-    ]
-   },
-   {
-    "title": "El PSOE ya estudia recurrir al Constitucional si Álvarez de Toledo elimina los 'pinganillos' del Congreso",
-    "summary": "El secretario adjunto y diputado del PSOE por Sevilla, Alfonso Rodríguez Gómez de Celis, ha acusado a la presidenta del Congreso, Cayetana Álvarez de Toledo, de actuar como «buena marquesa» al plantear reducir a la mitad la asignación económica que reciben mensualmente los grupos parlamentarios para su funcionamiento ordinario. También ha adelantado que su partido ya está estudiando qué acciones…",
-    "source": "ABC",
-    "link": "https://www.abc.es/espana/psoe-estudia-recurrir-constitucional-alvarez-toledo-elimina-20261224104347-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 4,
-    "date": "2026-12-24T10:44:21+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/24/CELIS-k2IE-U401047175206jOB-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": [
-     {
-      "source": "Libertad Digital",
-      "title": "El PSOE amenaza con ir al Constitucional si PP y Vox prohíben los pinganillos",
-      "link": "https://www.libertaddigital.com/espana/2026-12-24/el-psoe-amenaza-con-ir-al-constitucional-si-pp-y-vox-prohiben-los-pinganillos-7509570/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     },
-     {
-      "source": "El Independiente",
-      "title": "El Gobierno ahorra cuatro millones de euros si Cayetana Álvarez de Toledo elimina los pinganillos del Congreso",
-      "link": "https://www.elindependiente.com/economia/2026/12/23/gobierno-ahorrara-cuatro-millones-euros-cayetana-alvarez-toledo-elimina-pinganillos-congreso/"
-     },
-     {
-      "source": "El Debate",
-      "title": "El PSOE amenaza con acudir al Constitucional si Álvarez de Toledo elimina los pinganillos del Congreso",
-      "link": "https://www.eldebate.com/espana/20261224/psoe-amenaza-acudir-constitucional-alvarez-toledo-elimina-pinganillos-congreso_495050.html"
-     }
-    ]
-   },
-   {
-    "title": "La agenda del rey Felipe VI durante la ronda de consultas: empezará con UPN y terminará con el PP de Feijóo",
-    "summary": "ERC, Bildu, BNG y Adelante Andalucía no acudirán a la ronda de consultas. Dichas reuniones durarán entre el 28 y 29 de diciembre y Felipe VI propondrá a un candidato al Gobierno.",
-    "source": "Antena 3",
-    "link": "https://www.antena3.com/noticias/espana/agenda-rey-felipe-ronda-consultas-empezara-upn-terminara-feijoo_202612246b2cbb42187d0d4959bea2b3.html",
-    "why": "Elegimos Antena 3 porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
-    "covered_by": 4,
-    "date": "2026-12-24T07:27:17+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/12/24/D75A4A7E-3C43-42B4-BFE9-48EB60ED1974/rey-felipe-zarzuela_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "Antena 3",
+    "date": "2026-12-24T13:43:59+01:00",
+    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2025/06/colas-aeropuerto-prat-469x317.jpg",
+    "image_source": "The Objective",
     "others": [
      {
       "source": "The Objective",
-      "title": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey en la ronda de consultas",
-      "link": "https://theobjective.com/espana/politica/2026-12-24/adelante-andalucia-bildu-erc-junts-bng-rey-consultas/"
+      "title": "CGT denuncia el despido de un maquinista de Renfe por sus declaraciones tras Adamuz",
+      "link": "https://theobjective.com/espana/tribunales/2026-12-24/cgt-despido-maquinista-renfe-adamuz/"
      },
      {
       "source": "20minutos",
-      "title": "Adelante Andalucía no irá a la ronda de consultas con el Rey al ser una \"fuerza andalucista y republicana\"",
-      "link": "https://www.20minutos.es/nacional/adelante-andalucia-descarta-acudir-ronda-consultas-con-rey-definirse-como-una-fuerza-andalucista-republicana_7077585_0.html"
+      "title": "CGT denuncia el despido de un maquinista tras el accidente de Adamuz y acusa a Renfe de \"silenciar\" las voces críticas",
+      "link": "https://www.20minutos.es/andalucia/malaga/cgt-denuncia-despido-un-maquinista-tras-accidente-adamuz-acusa-renfe-silenciar-las-voces-criticas_7077587_0.html"
      },
      {
       "source": "El Debate",
-      "title": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
-      "link": "https://www.eldebate.com/espana/20261224/adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo_495208.html"
+      "title": "Renfe despidió a un maquinista por expresar su miedo tras el accidente de Adamuz",
+      "link": "https://www.eldebate.com/economia/20261224/renfe-despidio-maquinista-expresar-miedo-accidente-adamuz_495145.html"
      }
     ]
    },
@@ -485,25 +391,94 @@
     ]
    },
    {
-    "title": "Cómo mataron a Maradona: los seis culpables y las omisiones que, según los jueces, dejaron morir al Diez en su casa",
-    "summary": "El tribunal de San Isidro impuso penas de entre tres y diez años, aunque ninguno ingresará en prisión hasta que la sentencia sea firme. Más información: El médico de Diego Armando Maradona, condenado a 10 años de prisión por un delito de homicidio simple",
-    "source": "El Español",
-    "link": "https://www.elespanol.com/deportes/futbol/20261224/mataron-maradona-culpables-omisiones-jueces-dejaron-morir-casa/1003744507042_0.html",
-    "why": "Elegimos El Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "El juez del ‘caso Plus Ultra’ desvela maniobras de Anticorrupción para quitarle el sumario",
+    "summary": "El caso Plus Ultra, que se instruye en la Audiencia Nacional por la concesión de una ayuda pública de 53 millones de euros a la aerolínea en plena pandemia, afronta una nueva dimensión. La causa abierta por delitos de tráfico de influencias y blanqueo de capitales, entre otros – en la que también está siendo investigado el expresidente del Gobierno José Luis Rodríguez Zapatero y sus dos hijas por…",
+    "source": "infoLibre",
+    "link": "https://www.infolibre.es/justicia/juez-caso-plus-ultra-desvela-maniobras-anticorrupcion-quitarle-sumario_1_2243256.html",
+    "why": "Elegimos infoLibre porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 3,
-    "date": "2026-12-24T15:02:36+01:00",
-    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432271.jpg?p=w:1706/h:960&h=EzDt3Nxz",
-    "image_source": "El Español",
+    "date": "2026-12-23T19:10:57+00:00",
+    "image": "https://static.infolibre.es/clip/a978eb24-90cd-4be1-9ee4-c11e93efca16_16-9-aspect-ratio_default_0.jpg",
+    "image_source": "infoLibre",
     "others": [
      {
-      "source": "laSexta",
-      "title": "Cómo mataron a Maradona",
-      "link": "https://www.lasexta.com/noticias/deportes/futbol/como-mataron-maradona_202612246b2d2033182d56027db806f6.html"
+      "source": "El Independiente",
+      "title": "Calama podría dejar el 'caso Plus Ultra' a dos meses de que Zapatero vuelva a declarar",
+      "link": "https://www.elindependiente.com/espana/2026/12/24/calama-podria-pasar-caso-plus-ultra-otro-juez-dos-meses-zapatero-vuelva-declarar/"
      },
      {
-      "source": "La Vanguardia",
-      "title": "Cómo mataron a Maradona, según los jueces que culparon a seis sanitarios",
-      "link": "https://www.lavanguardia.com/deportes/futbol/20261224/11716702/maradona-murio-como-sentencia-jueces.html"
+      "source": "El País",
+      "title": "Del rechazo al registro de la casa de Zapatero a la malversación: las fricciones entre Anticorrupción y el juez por el ‘caso Plus Ultra’",
+      "link": "https://elpais.com/espana/2026-12-24/del-rechazo-al-registro-de-la-casa-de-zapatero-a-la-malversacion-las-fricciones-entre-anticorrupcion-y-el-juez-por-el-caso-plus-ultra.html"
+     }
+    ]
+   },
+   {
+    "title": "La Guardia Civil desarticula en Valencia una red vinculada con la financiación de Hamás",
+    "summary": "La Guardia Civil ha detenido a cuatro personas, tres en Valencia y una en Paterna (Valencia), relacionadas con la organización Hermanos Musulmanes por presunta financiación del grupo terrorista palestino Hamás y de su brazo armado, las brigadas de Ezzeldine al-Qassam.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/nacional/noticia-guardia-civil-desarticula-valencia-red-vinculada-financiacion-hamas-20261224103620.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-24T09:36:20+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261224103620_120.jpg",
+    "image_source": "Europa Press",
+    "others": [
+     {
+      "source": "The Objective",
+      "title": "Cuatro detenidos en Valencia por presunta financiación de Hamás",
+      "link": "https://theobjective.com/sociedad/suceso/2026-12-24/detenidos-valencia-presunta-financiacion-hamas/"
+     },
+     {
+      "source": "Euronews",
+      "title": "La Guardia Civil desarticula una presunta red de financiación de Hamás en España",
+      "link": "https://es.euronews.com/2026/12/24/la-guardia-civil-desarticula-una-presunta-red-de-financiacion-de-hamas-en-espana"
+     }
+    ]
+   },
+   {
+    "title": "Felipe VI celebrará los días 28 y 29 de diciembre la ronda de consultas para encargar a Feijóo la formación de Gobierno",
+    "summary": "Felipe VI ya ha puesto fecha al siguiente paso para la formación del nuevo Gobierno de España. El rey celebrará los próximos lunes 28 y martes 29 de diciembre la ronda de consultas con los representantes de las formaciones políticas con presencia parlamentaria, de la que previsiblemente saldrá la propuesta de Alberto Núñez Feijóo como candidato a la investidura . ]]>",
+    "source": "HuffPost",
+    "link": "https://www.huffingtonpost.es/politica/felipe-vi-celebrara-dias-28-29-diciembre-ronda-consultas-encargar-feijoo-formacion-gobierno-f202612.html",
+    "why": "Elegimos HuffPost porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-23T21:20:06+01:00",
+    "image": "https://static.eldiario.es/clip/9b722231-b385-42f3-8b96-dc9ec4e7a308_16-9-discover-aspect-ratio_default_0_x1270y155.jpg",
+    "image_source": "elDiario.es",
+    "others": [
+     {
+      "source": "elDiario.es",
+      "title": "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox",
+      "link": "https://www.eldiario.es/politica/felipe-vi-convoca-ronda-consultas-investidura-28-29-diciembre-acuerdo-ahora-pp-vox_1_13757336.html"
+     },
+     {
+      "source": "El Independiente",
+      "title": "Felipe VI convoca la ronda de consultas con los partidos para los días 28 y 29 de diciembre",
+      "link": "https://www.elindependiente.com/espana/2026/12/23/felipe-vi-convoca-la-ronda-de-consultas-con-los-partidos-para-los-dias-28-y-29-de-diciembre/"
+     }
+    ]
+   },
+   {
+    "title": "La agenda del rey Felipe VI durante la ronda de consultas: empezará con UPN y terminará con el PP de Feijóo",
+    "summary": "ERC, Bildu, BNG y Adelante Andalucía no acudirán a la ronda de consultas. Dichas reuniones durarán entre el 28 y 29 de diciembre y Felipe VI propondrá a un candidato al Gobierno.",
+    "source": "Antena 3",
+    "link": "https://www.antena3.com/noticias/espana/agenda-rey-felipe-ronda-consultas-empezara-upn-terminara-feijoo_202612246b2cbb42187d0d4959bea2b3.html",
+    "why": "Elegimos Antena 3 porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 3,
+    "date": "2026-12-24T07:27:17+01:00",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/12/24/D75A4A7E-3C43-42B4-BFE9-48EB60ED1974/rey-felipe-zarzuela_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "Antena 3",
+    "others": [
+     {
+      "source": "The Objective",
+      "title": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey en la ronda de consultas",
+      "link": "https://theobjective.com/espana/politica/2026-12-24/adelante-andalucia-bildu-erc-junts-bng-rey-consultas/"
+     },
+     {
+      "source": "El Debate",
+      "title": "Adelante Andalucía, Bildu, ERC, Junts y BNG plantan al Rey y no acudirán a las consultas para la investidura de Feijóo",
+      "link": "https://www.eldebate.com/espana/20261224/adelante-andalucia-bildu-erc-junts-bng-plantan-rey-no-acudiran-consultas-investidura-feijoo_495208.html"
      }
     ]
    }
@@ -536,9 +511,9 @@
       "link": "https://www.infobae.com/america/mundo/2026/12/24/un-atentado-suicida-durante-un-funeral-dejo-al-menos-27-muertos-en-el-noroeste-de-pakistan/"
      },
      {
-      "source": "La Razón",
-      "title": "Al menos 27 muertos y 53 heridos en una explosión por un atentado suicida durante una oración fúnebre en Pakistán",
-      "link": "https://www.larazon.es/internacional/menos-27-muertos-53-heridos-explosion-atentado-suicida-oracion-funebre-pakistan_202612246b2d34a5182d56027db80ed9.html"
+      "source": "Euronews",
+      "title": "Un suicida mata al menos a 27 personas y hiere a otras 37 durante un funeral en el noroeste de Pakistán",
+      "link": "https://es.euronews.com/2026/12/24/suicida-mata-menos-27-personas-hiere-otras-37-durante-funeral-noroeste-pakistan"
      },
      {
       "source": "The Objective",
@@ -611,12 +586,60 @@
     ]
    },
    {
+    "title": "Trump rebaja las expectativas sobre una intervención en Cuba",
+    "summary": "Aunque ha aumentado la tensión entre Washington y La Habana, el mandatario estadounidense dijo que aún no ha decidido si recurrirá a la fuerza militar y que la presión podría provocar la caída del Gobierno cubano.",
+    "source": "DW Español",
+    "link": "https://www.dw.com/es/trump-rebaja-las-expectativas-sobre-una-intervención-en-cuba/a-80293237?maca=spa-rss-sp-top-547-rdf",
+    "why": "Elegimos DW Español porque ofrece un resumen más completo, tiene un titular claro y sobrio. France 24 aporta menos detalle.",
+    "covered_by": 8,
+    "date": "2026-12-24T18:34:00+00:00",
+    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/trump-xi-xgips-taiwan-469x317.jpg",
+    "image_source": "The Objective",
+    "others": [
+     {
+      "source": "The Objective",
+      "title": "Trump enfría una posible intervención en Cuba: «No tiene petróleo»",
+      "link": "https://theobjective.com/internacional/2026-12-24/trump-enfria-posible-intervencion-cuba-no-tiene-petroleo/"
+     },
+     {
+      "source": "El Español",
+      "title": "\"Cuba no tiene petróleo\": Trump rebaja la amenaza militar sobre la isla y evita comprometerse a tutelar su transición política",
+      "link": "https://www.elespanol.com/mundo/america/20261224/cuba-no-petroleo-trump-rebaja-amenaza-militar-isla-evita-comprometerse-tutelar-transicion-politica/1003744507207_0.html"
+     },
+     {
+      "source": "La Razón",
+      "title": "Trump rebaja las expectativas sobre una intervención en Cuba porque \"no tiene petróleo\"",
+      "link": "https://www.larazon.es/internacional/trump-rebaja-expectativas-intervencion-cuba-porque-tiene-petroleo_202612246b2d5429ca3ee244ee0b2615.html"
+     },
+     {
+      "source": "El Independiente",
+      "title": "Trump descarta de momento una intervención militar en Cuba: \"No tiene petróleo\"",
+      "link": "https://www.elindependiente.com/internacional/2026/12/24/trump-descarta-de-momento-una-intervencion-militar-en-cuba-no-tiene-petroleo/"
+     },
+     {
+      "source": "laSexta",
+      "title": "Trump aleja la idea de una acción militar en Cuba: dice que \"no tiene petróleo\" como sí tiene Venezuela",
+      "link": "https://www.lasexta.com/noticias/internacional/trump-aleja-idea-accion-militar-cuba-dice-que-tiene-petroleo-como-tiene-venezuela_202612246b2d53a4a7447d0a78c9815e.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Trump rebaja las expectativas sobre una intervención militar en Cuba: \"No tiene petróleo\"",
+      "link": "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html"
+     },
+     {
+      "source": "France 24",
+      "title": "Trump rebaja las expectativas de una intervención militar en Cuba y destaca que la isla no tiene petróleo",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo"
+     }
+    ]
+   },
+   {
     "title": "ONU: La Asamblea General designa a la guyanesa Catherine Pollard como secretaria general interina",
     "summary": "La guyanesa Catherine Pollard fue nombrada este miércoles por la Asamblea General de la ONU, de 193 miembros, como secretaria general interina del organismo tras el fin del mandato de António Guterres, quien aseguró que, aunque para un mandato temporal, ella rompe \"el techo de cristal más alto de la diplomacia global\".",
     "source": "RFI Español",
     "link": "https://www.rfi.fr/es/am%C3%A9ricas/20261224-onu-la-asamblea-general-designa-a-la-guyanesa-catherine-pollard-como-secretaria-general-interina",
     "why": "Elegimos RFI Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 6,
+    "covered_by": 5,
     "date": "2026-12-24T08:53:10+00:00",
     "image": "https://s.rfi.fr/media/display/f5f49684-ff75-11f1-9a46-93f4f5b28d02/w:1024/p:16x9/AP26357752691089.jpg",
     "image_source": "RFI Español",
@@ -637,80 +660,9 @@
       "link": "https://es.euronews.com/2026/12/24/la-onu-nombra-a-catherine-pollard-secretaria-general-interina-por-2-meses"
      },
      {
-      "source": "Noticias ONU",
-      "title": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
-      "link": "https://news.un.org/feed/view/es/story/2026/12/1542331"
-     },
-     {
       "source": "El Mundo",
       "title": "La ONU nombra a la diplomática guyanesa Catherine Pollard como jefa interina ante el bloqueo para elegir un nuevo secretario",
       "link": "https://www.elmundo.es/internacional/2026/12/24/6b2ce0d4e9cf4a250b8b4575.html"
-     }
-    ]
-   },
-   {
-    "title": "Trump rebaja las expectativas sobre una intervención en Cuba porque \"no tiene petróleo\"",
-    "summary": "\"Cuba no tiene petróleo. Tiene una costa preciosa, pero la costa no suele ser tan valiosa como el petróleo. Es bonita, pero no es lo mismo\", declaró Trump a The Wall Street Journal en la noche del miércoles",
-    "source": "El Confidencial",
-    "link": "https://www.elconfidencial.com/mundo/2026-12-24/trump-evalua-intervencion-militar-cuba-1tps_4493825/",
-    "why": "Elegimos El Confidencial porque ofrece un resumen más completo, tiene un titular claro y sobrio. France 24 aporta menos detalle.",
-    "covered_by": 6,
-    "date": "2026-12-24T17:41:00+01:00",
-    "image": "https://images.ecestaticos.com/nVzThr4a8ImexSPm9zVq3PJllXg=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fabe%2F9e8%2F7cd%2Fabe9e87cd082d1d46306881bc2a35798.jpg",
-    "image_source": "El Confidencial",
-    "others": [
-     {
-      "source": "The Objective",
-      "title": "Trump enfría una posible intervención en Cuba: «No tiene petróleo»",
-      "link": "https://theobjective.com/internacional/2026-12-24/trump-enfria-posible-intervencion-cuba-no-tiene-petroleo/"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Trump enfría la opción militar en Cuba ante la falta de petróleo de la isla",
-      "link": "https://www.lavanguardia.com/internacional/20261224/11716739/trump-enfria-opcion-militar-cuba-falta-petroleo-isla.html"
-     },
-     {
-      "source": "20minutos",
-      "title": "Trump rebaja las expectativas sobre una intervención militar en Cuba: \"No tiene petróleo\"",
-      "link": "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html"
-     },
-     {
-      "source": "France 24",
-      "title": "Trump rebaja las expectativas de una intervención militar en Cuba y destaca que la isla no tiene petróleo",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo"
-     },
-     {
-      "source": "El País",
-      "title": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-      "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html"
-     }
-    ]
-   },
-   {
-    "title": "Seis personas mueren fulminadas por un rayo durante un partido de fútbol en Sudáfrica",
-    "summary": "\"De acuerdo con los informes preliminares, otras 16 personas que se encontraban en un torneo de fútbol resultaron heridas y fueron trasladadas de urgencia al hospital para recibir atención médica\", afirmaron las autoridades provinciales Leer",
-    "source": "El Mundo",
-    "link": "https://www.elmundo.es/internacional/2026/12/24/6b2ce9acfdddfff61e8b457c.html",
-    "why": "Elegimos El Mundo porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-24T10:45:18+01:00",
-    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981054976294.jpg",
-    "image_source": "El Mundo",
-    "others": [
-     {
-      "source": "20minutos",
-      "title": "Seis muertos y 16 heridos por un rayo durante un partido de fútbol",
-      "link": "https://www.20minutos.es/internacional/mueren-seis-personas-otras-16-resultan-heridas-por-un-rayo-durante-un-partido-futbol-sudafrica_7077508_0.html"
-     },
-     {
-      "source": "laSexta",
-      "title": "Mueren seis personas en un partido de fútbol en Sudáfrica por la caída de un rayo",
-      "link": "https://www.lasexta.com/noticias/deportes/futbol/mueren-seis-personas-partido-futbol-sudafrica-caida-rayo_202612246b2d1316a7447d0a78c963fc.html"
-     },
-     {
-      "source": "Antena 3",
-      "title": "Mueren seis personas fulminadas por un rayo en un partido de fútbol en Sudáfrica",
-      "link": "https://www.antena3.com/noticias/deportes/futbol/mueren-seis-personas-fulminadas-rayo-partido-futbol-sudafrica_202612246b2ce9a8a7447d0a78c94c07.html"
      }
     ]
    },
@@ -720,7 +672,7 @@
     "source": "Europa Press",
     "link": "https://www.europapress.es/internacional/noticia-rusia-prohibe-entrada-cerca-150-representantes-europeos-respuesta-ultimas-sanciones-ue-20261224142105.html",
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 3,
+    "covered_by": 4,
     "date": "2026-12-24T13:21:05+00:00",
     "image": "https://img.europapress.es/fotoweb/fotonoticia_20261224142105_120.jpg",
     "image_source": "Europa Press",
@@ -731,6 +683,11 @@
       "link": "https://www.infobae.com/america/mundo/2026/12/24/rusia-prohibio-la-entrada-a-cerca-de-150-representantes-europeos-en-respuesta-a-las-ultimas-sanciones-de-la-ue/"
      },
      {
+      "source": "The Objective",
+      "title": "Rusia prohíbe la entrada a 150 representantes europeos en respuesta a las sanciones de la UE",
+      "link": "https://theobjective.com/internacional/2026-12-24/rusia-prohibe-entrada-europeos-sanciones/"
+     },
+     {
       "source": "Cadena SER",
       "title": "Rusia y Ucrania se acusan de incumplir la tregua de Navidad mientras Moscú veta la entrada a 146 representantes europeos",
       "link": "https://cadenaser.com/nacional/2026/12/24/rusia-y-ucrania-se-acusan-de-incumplir-la-tregua-de-navidad-mientras-moscu-veta-la-entrada-a-146-representantes-europeos-cadena-ser/"
@@ -738,25 +695,48 @@
     ]
    },
    {
-    "title": "Ucrania y Rusia se acusan mutuamente de violar la tregua de Navidad",
-    "summary": "La Fuerza Aérea ucraniana denuncia la entrada de un dron ruso, horas después de que Moscú acusara a Kiev de más de 300 violaciones del alto el fuego Entra en vigor la primera de las tres treguas navideñas entre Rusia y Ucrania Rusia ha denunciado este jueves 346 presuntas violaciones del alto el fuego por parte del Ejército ucraniano en el primer día de la tregua navideña , según el Ministerio de…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/internacional/ucrania-rusia-acusan-mutuamente-violar-tregua-navidad_1_13758322.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Seis personas mueren fulminadas por un rayo durante un partido de fútbol en Sudáfrica",
+    "summary": "\"De acuerdo con los informes preliminares, otras 16 personas que se encontraban en un torneo de fútbol resultaron heridas y fueron trasladadas de urgencia al hospital para recibir atención médica\", afirmaron las autoridades provinciales Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/internacional/2026/12/24/6b2ce9acfdddfff61e8b457c.html",
+    "why": "Elegimos El Mundo porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 3,
-    "date": "2026-12-24T13:04:20+00:00",
-    "image": "https://static.eldiario.es/clip/d46cc724-4ddd-4322-88cf-d0552d036c4e_16-9-discover-aspect-ratio_default_1158656.jpg",
-    "image_source": "elDiario.es",
+    "date": "2026-12-24T10:45:18+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981054976294.jpg",
+    "image_source": "El Mundo",
     "others": [
      {
-      "source": "The Objective",
-      "title": "Rusia denuncia unas 350 «violaciones del alto el fuego» por parte de Ucrania",
-      "link": "https://theobjective.com/internacional/2026-12-24/rusia-violaciones-alto-fuego-ucrania/"
+      "source": "20minutos",
+      "title": "Seis muertos y 16 heridos por un rayo durante un partido de fútbol",
+      "link": "https://www.20minutos.es/internacional/mueren-seis-personas-otras-16-resultan-heridas-por-un-rayo-durante-un-partido-futbol-sudafrica_7077508_0.html"
      },
      {
-      "source": "DW Español",
-      "title": "Ucrania y Rusia se acusan mutuamente de violar la tregua",
-      "link": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-top-547-rdf"
+      "source": "Antena 3",
+      "title": "Mueren seis personas fulminadas por un rayo en un partido de fútbol en Sudáfrica",
+      "link": "https://www.antena3.com/noticias/deportes/futbol/mueren-seis-personas-fulminadas-rayo-partido-futbol-sudafrica_202612246b2ce9a8a7447d0a78c94c07.html"
+     }
+    ]
+   },
+   {
+    "title": "Conmoción en París: muere una de las 2 bebés que habrían sido arrojadas por un hombre desde un tercer piso",
+    "summary": "Un hombre de 48 años presuntamente arrojó a dos bebés de tres meses desde un tercer piso en París el miércoles, dejándolas en estado crítico. Posteriormente una de ellas ha muerto. Testigos golpearon luego al sospechoso, hospitalizado con heridas graves.",
+    "source": "Euronews",
+    "link": "https://es.euronews.com/2026/12/24/un-hombre-arroja-presuntamente-a-2-bebes-gemelas-de-su-expareja-desde-un-tercer-piso-en-pa",
+    "why": "Elegimos Euronews porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-24T07:45:15+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17981392980964.jpg",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "El Mundo",
+      "title": "Conmoción en Francia después de que un hombre lanzara desde un tercer piso a las dos bebés de tres meses hijas de su ex pareja: una de ellas ha muerto y la otra está en estado crítico",
+      "link": "https://www.elmundo.es/internacional/2026/12/24/6b2d6ce3e9cf4a320a8b458b.html"
+     },
+     {
+      "source": "El País",
+      "title": "Un hombre lanza por la ventana de un tercer piso a las gemelas de tres meses de su expareja cerca de París",
+      "link": "https://elpais.com/sociedad/2026-12-24/un-hombre-lanza-por-la-ventana-de-un-tercer-piso-a-las-gemelas-de-tres-meses-de-su-expareja-cerca-de-paris.html"
      }
     ]
    },
@@ -778,54 +758,44 @@
      },
      {
       "source": "20minutos",
-      "title": "Al menos tres muertos y siete heridos tras explotar un taxi en Damasco",
+      "title": "Al menos tres fallecidos y siete heridos tras explotar un taxi en Damasco",
       "link": "https://www.20minutos.es/internacional/menos-tres-muertos-siete-heridos-tras-explosion-un-taxi-damasco_7077647_0.html"
      }
     ]
    },
    {
-    "title": "Rescatan a unos 25 mineros atrapados en mina inundada en Bolivia",
-    "summary": "Los trabajadores quedaron atrapados tras ser sorprendidos por una riada y permanecieron bajo tierra por muchas horas, sin agua y comida.",
-    "source": "DW Español",
-    "link": "https://www.dw.com/es/rescatan-a-unos-25-mineros-atrapados-en-mina-inundada-en-bolivia/a-80290369?maca=spa-rss-sp-top-547-rdf",
-    "why": "Elegimos DW Español porque incluye datos concretos, tiene un titular claro y sobrio. El Mundo aporta menos detalle.",
-    "covered_by": 3,
-    "date": "2026-12-24T04:05:00+00:00",
-    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/24/17980695357971.jpg",
-    "image_source": "El Mundo",
+    "title": "Ucrania y Rusia se acusan mutuamente de violar la tregua de Navidad",
+    "summary": "La Fuerza Aérea ucraniana denuncia la entrada de un dron ruso, horas después de que Moscú acusara a Kiev de más de 300 violaciones del alto el fuego Entra en vigor la primera de las tres treguas navideñas entre Rusia y Ucrania Rusia ha denunciado este jueves 346 presuntas violaciones del alto el fuego por parte del Ejército ucraniano en el primer día de la tregua navideña , según el Ministerio de…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/internacional/ucrania-rusia-acusan-mutuamente-violar-tregua-navidad_1_13758322.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-24T13:04:20+00:00",
+    "image": "https://static.eldiario.es/clip/d46cc724-4ddd-4322-88cf-d0552d036c4e_16-9-discover-aspect-ratio_default_1158656.jpg",
+    "image_source": "elDiario.es",
     "others": [
      {
-      "source": "El Mundo",
-      "title": "Los estragos del 'Superniño': operación rescate en Bolivia tras quedar atrapados 27 trabajadores en una mina inundada",
-      "link": "https://www.elmundo.es/internacional/2026/12/24/6b2c5cf1fdddff64228b457d.html"
-     },
-     {
-      "source": "El País",
-      "title": "El Gobierno de Bolivia coordina el rescate de 34 mineros atrapados a 60 metros bajo tierra por una riada",
-      "link": "https://elpais.com/america/2026-12-23/el-gobierno-de-bolivia-coordina-el-rescate-de-34-mineros-atrapados-a-60-metros-bajo-tierra-por-una-riada.html"
+      "source": "DW Español",
+      "title": "Ucrania y Rusia se acusan mutuamente de violar la tregua",
+      "link": "https://www.dw.com/es/ucrania-y-rusia-se-acusan-mutuamente-de-violar-la-tregua/a-80292340?maca=spa-rss-sp-top-547-rdf"
      }
     ]
    },
    {
-    "title": "Un dron impactó en la sede de la Cruz Roja Internacional en Kiev a horas del comienzo de la tregua de Navidad",
-    "summary": "El organismo asegura que el edificio estaba señalizado y que había notificado su ubicación. Una ofensiva con 76 misiles y más de 240 drones dejó al menos 17 muertos en Ucrania",
-    "source": "Infobae",
-    "link": "https://www.infobae.com/america/mundo/2026/12/23/un-dron-impacto-en-la-sede-de-la-cruz-roja-internacional-en-kiev-a-horas-de-la-tregua-de-navidad/",
-    "why": "Elegimos Infobae porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 3,
-    "date": "2026-12-23T20:19:38+00:00",
-    "image": "https://www.infobae.com/resizer/v2/ZVF6VLVEXNHOROZHXKDEQGZ3VI.JPG?auth=f81b2059819d71c00e6bb128f059d330d71c647741af9d492b4f65b7ff5a3c20&smart=true&width=5255&height=3720",
-    "image_source": "Infobae",
+    "title": "Trump mantiene la incógnita sobre una intervención militar en Cuba y dice que decidirá «en unas semanas»",
+    "summary": "El presidente estadounidense, Donald Trump, ha asegurado este jueves que decidirá en las «próximas dos semanas» si lanza alguna operación militar contra Cuba, en medio de crecientes conversaciones en Washington sobre una posible acción contra la isla gobernada por los comunistas.«No lo sabemos, pero en las próximas semanas lo averiguaremos», ha aseverado Trump a NBC News en una llamada telefónica…",
+    "source": "ABC",
+    "link": "https://www.abc.es/internacional/trump-mantiene-incognita-sobre-intervencion-militar-cuba-20261224203715-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-24T20:37:15+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/24/1521988090-kh0-U401051325702mOC-1200x840@diario_abc.JPG",
+    "image_source": "ABC",
     "others": [
      {
-      "source": "Euronews",
-      "title": "Canadá llama a consultas al embajador ruso tras un ataque que dañó su sede diplomática y la de la Cruz Roja",
-      "link": "https://es.euronews.com/2026/12/23/canada-convoca-embajador-ruso-tras-ataque-kiev-dano-sede-diplomatica-cruz-roja"
-     },
-     {
-      "source": "New York Times (español)",
-      "title": "¿El edificio de la Cruz Roja de EE. UU. será la sede de la biblioteca de Trump?",
-      "link": "https://www.nytimes.com/es/2026/12/22/espanol/estados-unidos/cruz-roja-casa-blanca.html"
+      "source": "El Confidencial",
+      "title": "Trump decidirá \"en las próximas semanas\" si es necesaria una intervención militar en Cuba",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-24/trump-evalua-intervencion-militar-cuba-1tps_4493825/"
      }
     ]
    },
@@ -866,38 +836,20 @@
     ]
    },
    {
-    "title": "Conmoción en París: muere una de las 2 bebés que habrían sido arrojadas por un hombre desde un tercer piso",
-    "summary": "Un hombre de 48 años presuntamente arrojó a dos bebés de tres meses desde un tercer piso en París el miércoles, dejándolas en estado crítico. Posteriormente una de ellas ha muerto. Testigos golpearon luego al sospechoso, hospitalizado con heridas graves.",
-    "source": "Euronews",
-    "link": "https://es.euronews.com/2026/12/24/un-hombre-arroja-presuntamente-a-2-bebes-gemelas-de-su-expareja-desde-un-tercer-piso-en-pa",
-    "why": "Elegimos Euronews porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Muere a los 97 años el pintor colombiano David Manzur, una de las grandes figuras del arte latinoamericano",
+    "summary": "El artista colombiano David Manzur falleció este jueves a los 97 años en Barichara, en el departamento de Santander, por causas naturales, según confirmó el equipo de su estudio.",
+    "source": "France 24",
+    "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-muere-a-los-97-a%C3%B1os-el-pintor-colombiano-david-manzur-una-de-las-grandes-figuras-del-arte-latinoamericano",
+    "why": "Elegimos France 24 porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-24T07:45:15+01:00",
-    "image": null,
-    "image_source": null,
+    "date": "2026-12-24T18:23:07+00:00",
+    "image": "https://s.france24.com/media/display/a5e3329e-ffc6-11f1-b702-216aed18483f/w:1024/p:16x9/5875b70a65e756f059a00203bc619fb13ab3f936w.jpg",
+    "image_source": "France 24",
     "others": [
      {
-      "source": "El País",
-      "title": "Un hombre lanza por la ventana de un tercer piso a las gemelas de tres meses de su expareja cerca de París",
-      "link": "https://elpais.com/sociedad/2026-12-24/un-hombre-lanza-por-la-ventana-de-un-tercer-piso-a-las-gemelas-de-tres-meses-de-su-expareja-cerca-de-paris.html"
-     }
-    ]
-   },
-   {
-    "title": "Irán informa de que se han incendiado 4 petroleros por minas en el estrecho de Ormuz",
-    "summary": "El Instituto para el Estudio de la Guerra afirma que Irán amenaza con seguir atacando buques con petróleo iraquí si el primer ministro Ali al-Zeidi continúa restringiendo la influencia iraní y de milicias iraquíes respaldadas por Teherán.",
-    "source": "Euronews",
-    "link": "https://es.euronews.com/2026/12/24/iran-informa-de-que-se-han-incendiado-4-petroleros-por-minas-en-el-estrecho-de-ormuz",
-    "why": "Elegimos Euronews porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-24T09:54:19+01:00",
-    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/09/13/F0EFD9D1-E4B0-4793-9992-8C7665B3D1ED/buques-navegando-ormuz_96.jpg?crop=1200,675,x0,y102&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "laSexta",
-    "others": [
-     {
-      "source": "laSexta",
-      "title": "Guerra en Irán en directo | Irán asegura que otros cuatro petroleros han sufrido \"incendios\" tras chocar con minas navales en Ormuz",
-      "link": "https://www.lasexta.com/noticias/internacional/guerra-iran-estados-unidos-directo-noticias-ultima-hora_202612026b0fbf7ff6da642efefff2a4.html"
+      "source": "20minutos",
+      "title": "Muere David Manzur, referente de la pintura colombiana, a los 97 años",
+      "link": "https://www.20minutos.es/cultura/muere-david-manzur-referente-pintura-colombiana-los-97-anos_7077629_0.html"
      }
     ]
    },
@@ -918,57 +870,75 @@
       "link": "https://www.antena3.com/noticias/mundo/entra-vigor-primer-tres-treguas-navidenas-pactadas-ucrania-rusia_202612246b2cb399e379b114e4e39548.html"
      }
     ]
+   },
+   {
+    "title": "AfD nombra a un alto cargo que fue condenado por atropellar a un manifestante de izquierdas y darse a la fuga",
+    "summary": "Felix Cassel, nuevo jefe de la oficina del Ministerio de Justicia en Sajonia-Anhalt, fue condenado a siete meses de prisión por el Tribunal Regional de Colonia en 2024",
+    "source": "La Razón",
+    "link": "https://www.larazon.es/internacional/afd-nombra-alto-cargo-que-fue-condenado-atropellar-manifestante-izquierdas-darse-fuga_202612246b2d5bbba7447d0a78c98497.html",
+    "why": "Elegimos La Razón porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-24T18:51:55+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/12/18/DE5E2E4C-314A-4039-9352-9AAF91C10A0D/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "La Razón",
+    "others": [
+     {
+      "source": "El País",
+      "title": "La alemana AfD coloca en un alto cargo a un condenado por atropellar a un manifestante de izquierdas",
+      "link": "https://elpais.com/internacional/2026-12-24/la-alemana-afd-coloca-en-un-alto-cargo-a-un-condenado-por-atropellar-a-un-manifestante-de-izquierdas.html"
+     }
+    ]
    }
   ],
   "local": [
    {
-    "title": "Mor un motorista de 26 anys en un accident a la Diagonal",
-    "summary": "Un home de 26 anys ha mort aquest dijous en un accident de moto a l’avinguda Diagonal amb avinguda del Doctor Marañón, al districte de les Corts. Segons ha informat l’Ajuntament de Barcelona, el sinistre mortal ha tingut lloc quan el motorista ha topat amb un cotxe. Amb aquesta víctima són 18 les persones mortes […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/societat/mor-motorista-26-anys-accident-diagonal/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. Catalunya Press, Nació Digital, Ajuntament de Barcelona aportan menos detalle.",
+    "title": "Desconvocada la vaga del servei de neteja a Badalona després d'arribar a un acord amb l'empresa",
+    "summary": "La plantilla accepta increments salarials, laborals i socials en tres anys, en lloc de cinc, com plantejava l'empresa",
+    "source": "Nació Digital",
+    "link": "https://naciodigital.cat/societat/desconvocada-la-vaga-del-servei-de-neteja-a-badalona-despres-darribar-a-un-acord-amb-lempresa.html",
+    "why": "Elegimos Nació Digital porque tiene un titular claro y sobrio.",
     "covered_by": 4,
-    "date": "2026-12-24T11:31:12+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/accident-autopista-cotxes-241226-1-2026-12-24.jpg",
-    "image_source": "Betevé",
+    "date": "2026-12-24T20:44:39+01:00",
+    "image": "https://naciodigital.cat/jpg-media/articulos-817934-social.jpg",
+    "image_source": "Nació Digital",
     "others": [
      {
-      "source": "Catalunya Press",
-      "title": "Un jove de 26 anys mor en un accident de moto a la Diagonal de Barcelona",
-      "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-24/6145207-jove-26-anys-mor-accident-moto-diagonal-barcelona"
+      "source": "VilaWeb",
+      "title": "Desconvoquen la vaga de neteja a Badalona arran d’un acord entre els treballadors i FCC",
+      "link": "https://www.vilaweb.cat/noticies/desconvocada-vaga-neteja-badalona-acord-treballadors-fcc/"
      },
      {
-      "source": "Nació Digital",
-      "title": "Mor un motorista de 26 anys en un accident a la Diagonal de Barcelona",
-      "link": "https://naciodigital.cat/societat/mor-un-motorista-de-26-anys-en-un-accident-a-la-diagonal-de-barcelona.html"
+      "source": "3CatInfo",
+      "title": "Desconvocada la vaga de recollida d'escombraries a Badalona després d'un acord",
+      "link": "https://www.3cat.cat/3catinfo/contenidors-desbordats-a-badalona-i-brossa-acumulada-en-el-quart-dia-de-vaga/noticia/3446981/"
      },
      {
-      "source": "Ajuntament de Barcelona",
-      "title": "Mor un motorista en un sinistre de trànsit a Les Corts",
-      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/24/mor-un-motorista-en-un-sinistre-de-transit-a-les-corts-3/"
+      "source": "El Nacional",
+      "title": "Desconvocada la vaga del servei de neteja a Badalona després de l'acord entre treballadors i FCC",
+      "link": "https://www.elnacional.cat/ca/societat/vaga-escombraries-badalona-aquest-nadal-malestar-veinal-carrers-plens-brossa_1745049_102.html"
      }
     ]
    },
    {
-    "title": "Presó per a un multireincident amb 86 antecedents policials detingut a la rambla de Catalunya",
-    "summary": "Un jutjat de Barcelona ha decretat presó provisional, comunicada i sense fiança per a un home amb 86 antecedents policials, 61 dels quals per delictes contra el patrimoni. La Guàrdia Urbana el va detenir el 16 de desembre a la rambla de Catalunya com a presumpte autor d’un furt en un establiment comercial. Segons ha […]",
+    "title": "El ‘Cant de la Sibil·la’ torna a anunciar l’Apocalipsi a la Catedral amb la revisió de Ramon Humet",
+    "summary": "(ACN/Redacció) Com cada 24 de desembre, el Cant de la Sibil·la torna a sonar entre les parets de la Catedral de Barcelona amb el Cor Francesc Valls i sota la direcció de Pere Lluís Biosca. Un any més, la mezzosoprano Mariona Llobera interpreta el paper de la Sibil·la, un personatge femení que, vestida amb riques […]",
     "source": "Betevé",
-    "link": "https://beteve.cat/societat/preso-lladre-multireincident-86-antecedents/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "link": "https://beteve.cat/cultura/cant-sibila-apocalipsi-catedral-barcelona-revisio-ramon-humet/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Punt Avui aporta menos detalle.",
     "covered_by": 3,
-    "date": "2026-12-24T12:02:14+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/04/guardia-urbana-detencio-robatori-25624.jpg",
+    "date": "2026-12-24T19:12:27+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/cant-sibilla-catedral-1-2026-12-24.jpg",
     "image_source": "Betevé",
     "others": [
      {
-      "source": "Catalunya Press",
-      "title": "Presó per a un multireincident amb 86 antecedents",
-      "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-24/6144760-preso-per-multireincident-amb-86-antecedents"
+      "source": "Ara",
+      "title": "El Cant de la Sibil·la sona un any més entre les parets de la Catedral de Barcelona amb la revisió de Ramon Humet",
+      "link": "https://www.ara.cat/cultura/musica/cant-sibil-sona-any-mes-parets-catedral-barcelona-revisio-ramon-humet_25_5953342.html"
      },
      {
-      "source": "Ajuntament de Barcelona",
-      "title": "Presó provisional per a un multireincident amb 86 antecedents policials",
-      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/24/preso-provisional-per-a-un-multireincident-amb-86-antecedents-policials/"
+      "source": "El Punt Avui",
+      "title": "La catedral de Barcelona és l’escenari un any més del ‘Cant de la Sibil·la’ amb la revisió de Ramon Humet",
+      "link": "https://www.elpuntavui.cat/cultura/article/19-cultura/2701033-la-catedral-de-barcelona-es-l-escenari-un-any-mes-del-cant-de-la-sibil-la-amb-la-revisio-de-ramon-humet.html"
      }
     ]
    },
@@ -996,25 +966,48 @@
     ]
    },
    {
-    "title": "Albiol signa un decret d'emergència a Badalona (Barcelona) pel risc sanitari de les escombraries",
-    "summary": "L'alcalde de Badalona (Barcelona), Xavier Garcia Albiol, ha anunciat que ha signat un decret d'emergència davant el risc per a la salut pública i la seguretat veïnal causat per l'acumulació d'escombraries i \"l'incompliment parcial\" dels serveis mínims durant la vaga dels treballadors de neteja de la ciutat.",
-    "source": "Europa Press Catalunya",
-    "link": "https://www.aldia.cat/catalunya/noticia-albiol-signa-decret-demergencia-badalona-barcelona-pel-risc-sanitari-les-escombraries-20261224154132.html",
-    "why": "Elegimos Europa Press Catalunya porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "title": "Un jutjat de Badalona admet a tràmit la querella contra Albiol per discursos discriminatoris",
+    "summary": "La magistrada requereix l'expedient del desallotjament de l'antic institut B9 i demana un informe tècnic als Mossos que analitzi el discurs polític del popular",
+    "source": "3CatInfo",
+    "link": "https://www.3cat.cat/3catinfo/un-jutjat-de-badalona-admet-a-tramit-la-querella-contra-albiol-per-discursos-discriminatoris/noticia/3447041/",
+    "why": "Elegimos 3CatInfo porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 3,
-    "date": "2026-12-24T14:41:32+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261224154132_120.jpg",
-    "image_source": "Europa Press Catalunya",
+    "date": "2026-12-24T20:29:44+01:00",
+    "image": "https://img.3cat.cat/multimedia/jpg/2/6/1794998584062.jpg",
+    "image_source": "3CatInfo",
+    "others": [
+     {
+      "source": "Ara",
+      "title": "Un jutjat de Badalona admet a tràmit la querella que la CUP i Guanyem van presentar contra Albiol per discriminació",
+      "link": "https://www.ara.cat/politica/jutjat-badalona-admet-tramit-querella-cup-guanyem-presentar-albiol-discriminacio_25_5953423.html"
+     },
+     {
+      "source": "El Punt Avui",
+      "title": "Admeten a tràmit una querella contra Albiol per un presumpte delicte de discriminació",
+      "link": "https://www.elpuntavui.cat/societat/article/5-societat/2700943-admeten-a-tramit-una-querella-contra-albiol-per-un-presumpte-delicte-de-discriminacio.html"
+     }
+    ]
+   },
+   {
+    "title": "Un jove de 26 anys mor en un accident de moto a la Diagonal de Barcelona",
+    "summary": "La capital catalana suma 18 víctimes mortals en accidents de trànsit enguany",
+    "source": "Catalunya Press",
+    "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-24/6145207-jove-26-anys-mor-accident-moto-diagonal-barcelona",
+    "why": "Elegimos Catalunya Press porque incluye datos concretos, tiene un titular claro y sobrio. Nació Digital, Ajuntament de Barcelona aportan menos detalle.",
+    "covered_by": 3,
+    "date": "2026-12-24T17:55:56+01:00",
+    "image": "https://www.catalunyapress.cat/images/showid/8286839",
+    "image_source": "Catalunya Press",
     "others": [
      {
       "source": "Nació Digital",
-      "title": "Albiol signa un decret d'emergència per reforçar les escombraries durant la vaga",
-      "link": "https://naciodigital.cat/societat/albiol-signa-un-decret-demergencia-per-reforcar-les-escombraries-durant-la-vaga.html"
+      "title": "Mor un motorista de 26 anys en un accident a la Diagonal de Barcelona",
+      "link": "https://naciodigital.cat/societat/mor-un-motorista-de-26-anys-en-un-accident-a-la-diagonal-de-barcelona.html"
      },
      {
-      "source": "3CatInfo",
-      "title": "Albiol signa un decret d'emergència per retirar l'acumulació de brossa a Badalona per la vaga",
-      "link": "https://www.3cat.cat/3catinfo/contenidors-desbordats-a-badalona-i-brossa-acumulada-en-el-quart-dia-de-vaga/noticia/3446981/"
+      "source": "Ajuntament de Barcelona",
+      "title": "Mor un motorista en un sinistre de trànsit a Les Corts",
+      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/24/mor-un-motorista-en-un-sinistre-de-transit-a-les-corts-3/"
      }
     ]
    },
@@ -1037,24 +1030,6 @@
     ]
    },
    {
-    "title": "Mor un motorista de 26 anys en xocar amb un cotxe a l'avinguda Diagonal de Barcelona",
-    "summary": "Un home de 26 anys ha mort aquest dijous en un accident de trànsit a l'avinguda Diagonal de Barcelona a l'altura de l'avinguda Doctor Marañón, en xocar la moto que conduïa amb un cotxe, segons ha explicat l'Ajuntament en un comunicat.",
-    "source": "Europa Press Catalunya",
-    "link": "https://www.aldia.cat/gent/noticia-mor-motorista-26-anys-xocar-amb-cotxe-lavinguda-diagonal-barcelona-20261224130228.html",
-    "why": "Elegimos Europa Press Catalunya porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-24T12:02:28+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261224130228_120.jpg",
-    "image_source": "Europa Press Catalunya",
-    "others": [
-     {
-      "source": "Catalunya Press",
-      "title": "Mor un motorista de 26 anys a la Diagonal",
-      "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-24/6144932-mor-motorista-26-anys-diagonal"
-     }
-    ]
-   },
-   {
     "title": "El transport públic de Barcelona, amb horaris especials durant les festes de Nadal",
     "summary": "El transport públic de Barcelona i l’àrea metropolitana té horaris especials durant les festes de Nadal. En aquest article es recullen alguns dels canvis més significatius, però es recomana consultar amb cada servei per qualsevol modificació d’última hora que hi pugui haver. El metro, el transport més utilitzat a la ciutat, té horaris molt diferents … Continued",
     "source": "Tot Barcelona",
@@ -1073,38 +1048,20 @@
     ]
    },
    {
-    "title": "El Cant de la Sibil·la sona un any més entre les parets de la Catedral de Barcelona amb la revisió de Ramon Humet",
-    "summary": "El Cant de la Sibil·la torna a sonar un any més a la catedral de Barcelona de la mà del Cor Francesc Valls i interpretada per la mezzosoprano Mariona Llobera i dirigida per Pere Lluís Biosca. Aquesta vegada l’encàrrec de fer-ne una revisió contemporània l’ha entomat el compositor Ramon Humet.",
-    "source": "Ara",
-    "link": "https://www.ara.cat/cultura/musica/cant-sibil-sona-any-mes-parets-catedral-barcelona-revisio-ramon-humet_25_5953342.html",
-    "why": "Elegimos Ara porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Punt Avui aporta menos detalle.",
+    "title": "Albiol signa un decret d'emergència a Badalona (Barcelona) pel risc sanitari de les escombraries",
+    "summary": "L'alcalde de Badalona (Barcelona), Xavier Garcia Albiol, ha anunciat que ha signat un decret d'emergència davant el risc per a la salut pública i la seguretat veïnal causat per l'acumulació d'escombraries i \"l'incompliment parcial\" dels serveis mínims durant la vaga dels treballadors de neteja de la ciutat.",
+    "source": "Europa Press Catalunya",
+    "link": "https://www.aldia.cat/catalunya/noticia-albiol-signa-decret-demergencia-badalona-barcelona-pel-risc-sanitari-les-escombraries-20261224154132.html",
+    "why": "Elegimos Europa Press Catalunya porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-24T14:34:29+00:00",
-    "image": "https://static1.ara.cat/clip/40afa67d-eaad-4051-9040-d17f91dcadc0_source-aspect-ratio_default_0_x2112y1542.jpg",
-    "image_source": "Ara",
+    "date": "2026-12-24T14:41:32+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261224154132_120.jpg",
+    "image_source": "Europa Press Catalunya",
     "others": [
      {
-      "source": "El Punt Avui",
-      "title": "La catedral de Barcelona és l’escenari un any més del ‘Cant de la Sibil·la’ amb la revisió de Ramon Humet",
-      "link": "https://www.elpuntavui.cat/cultura/article/19-cultura/2701033-la-catedral-de-barcelona-es-l-escenari-un-any-mes-del-cant-de-la-sibil-la-amb-la-revisio-de-ramon-humet.html"
-     }
-    ]
-   },
-   {
-    "title": "Barcelona aprueba el reglamento de las Taser y desencalla la entrega de 22 pistolas eléctricas a la Guàrdia Urbana",
-    "summary": "El pleno municipal ha tramitado definitivamente el protocolo de uso de estas armas, que está previsto que se puedan empezar a usar durante el segundo semestre de 2027 PSC, Junts, PP y Vox dan el primer paso para comprar pistolas eléctricas a la Guàrdia Urbana de Barcelona El Ayuntamiento de Barcelona ha aprobado definitivamente este miércoles el reglamento que regula la dotación y el uso de las…",
-    "source": "elDiario.es Catalunya",
-    "link": "https://www.eldiario.es/catalunya/barcelona-aprueba-reglamento-taser-desencalla-entrega-22-pistolas-electricas-guardia-urbana_1_13755700.html",
-    "why": "Elegimos elDiario.es Catalunya porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-23T11:23:44+00:00",
-    "image": "https://static.eldiario.es/clip/f9940b49-0d86-4942-8bc3-9011ce866f28_16-9-discover-aspect-ratio_default_0.jpg",
-    "image_source": "elDiario.es Catalunya",
-    "others": [
-     {
-      "source": "El País Cataluña",
-      "title": "Barcelona aprueba el de uso de pistolas táser con los votos de PSC, Junts, PP y Vox",
-      "link": "https://elpais.com/espana/catalunya/2026-12-23/barcelona-aprueba-el-de-uso-de-pistolas-taser-con-los-votos-de-psc-junts-pp-y-vox.html"
+      "source": "Nació Digital",
+      "title": "Albiol signa un decret d'emergència per reforçar les escombraries durant la vaga",
+      "link": "https://naciodigital.cat/societat/albiol-signa-un-decret-demergencia-per-reforcar-les-escombraries-durant-la-vaga.html"
      }
     ]
    },
@@ -1127,24 +1084,6 @@
     ]
    },
    {
-    "title": "Horarios del transporte público de Barcelona durante las fiestas de Navidad: metro y autobuses en Nochebuena, Navidad y Sant Esteve",
-    "summary": "TMB adelanta el cierre del metro y los autobuses en Nochebuena, mientras que ofrecerá servicio ininterrumpido en Sant Esteve y Nochevieja Relacionado: Así será la fiesta de Fin de Año 2026 en Barcelona: espectáculo con drones, pirotecnia y música en su ubicación habitual",
-    "source": "Metrópoli Abierta",
-    "link": "https://metropoliabierta.elespanol.com/movilidad/20261224/horarios-transporte-publico-barcelona-fiestas-navidad-metro-autobuses-nochebuena-sant-esteve-trt/1003742823247_0.html",
-    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos. La Vanguardia Barcelona aporta menos detalle.",
-    "covered_by": 2,
-    "date": "2026-12-24T08:35:21+01:00",
-    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/407394.jpg?p=c:4000:2250:nowe:0:386/w:1706/h:960&h=n73FQrYU",
-    "image_source": "Metrópoli Abierta",
-    "others": [
-     {
-      "source": "La Vanguardia Barcelona",
-      "title": "Horarios del transporte público para Navidad y Fin de Año en el área de Barcelona",
-      "link": "https://www.lavanguardia.com/local/barcelona/20261223/11715634/horarios-transporte-publico-navidad-ano-area-barcelona.html"
-     }
-    ]
-   },
-   {
     "title": "Prisión provisional para un ladrón con 86 antecedentes detenido en Barcelona",
     "summary": "El juez aprecia un riesgo elevado de reiteración y atiende la petición del Ayuntamiento, que ejerce la acusación y suma seis encarcelamientos por esta vía",
     "source": "El País Cataluña",
@@ -1159,24 +1098,6 @@
       "source": "20minutos Barcelona",
       "title": "Prisión provisional para un multirreincidente con 86 antecedentes",
       "link": "https://www.20minutos.es/cataluna/barcelona/prision-provisional-para-un-multirreincidente-con-86-antecedentes_7077530_0.html"
-     }
-    ]
-   },
-   {
-    "title": "Así será la cubierta de cristal que insonorizará la Ronda de Dalt: la alternativa del Ayuntamiento al soterramiento",
-    "summary": "La presencia de las vías del metro y de terrenos privados entre Montbau y Vall d’Hebron dificulta llevar a cabo el plan inicial Relacionado: Inversión metropolitana en las rondas: más de ocho millones para las vías rápidas de la ciudad",
-    "source": "Metrópoli Abierta",
-    "link": "https://metropoliabierta.elespanol.com/movilidad/20261224/cubierta-cristal-insonorizara-ronda-dalt-alternativa-ayuntamiento-soterramiento/1003742823318_0.html",
-    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-24T13:12:31+01:00",
-    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/583698.jpg?p=c:1155:650:nowe:0:5/w:1706/h:960&h=vnJx0R9z",
-    "image_source": "Metrópoli Abierta",
-    "others": [
-     {
-      "source": "La Vanguardia Barcelona",
-      "title": "Barcelona probará una cubierta de cristal en la Ronda de Dalt ante el elevado coste de cubrirla",
-      "link": "https://www.lavanguardia.com/local/barcelona/20261223/11715212/barcelona-probara-cubierta-cristal-ronda-dalt-elevado-coste-cubrirla.html"
      }
     ]
    },
@@ -1199,41 +1120,137 @@
     ]
    },
    {
-    "title": "Un jutjat de Badalona admet a tràmit la querella que la CUP i Guanyem van presentar contra Albiol per discriminació",
-    "summary": "La Secció d’Instrucció del Tribunal d’Instància de Badalona ha admès a tràmit la querella que la CUP i Guanyem Badalona van presentar contra l’alcalde de la població i diputat del PP, Xavier Garcia Albiol.",
-    "source": "Ara",
-    "link": "https://www.ara.cat/politica/jutjat-badalona-admet-tramit-querella-cup-guanyem-presentar-albiol-discriminacio_25_5953423.html",
-    "why": "Elegimos Ara porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "title": "Presó provisional per a un multireincident amb 86 antecedents policials",
+    "summary": "La Guàrdia Urbana de Barcelona va detenir dimecres 16 de desembre, un home a la rambla de Catalunya com a presumpte autor d’un delicte menys greu de furt.",
+    "source": "Ajuntament de Barcelona",
+    "link": "https://ajuntament.barcelona.cat/premsa/2026/12/24/preso-provisional-per-a-un-multireincident-amb-86-antecedents-policials/",
+    "why": "Elegimos Ajuntament de Barcelona porque incluye datos concretos, tiene un titular claro y sobrio. Catalunya Press aporta menos detalle.",
     "covered_by": 2,
-    "date": "2026-12-24T16:15:02+00:00",
-    "image": "https://static1.ara.cat/clip/885febad-1373-4408-9f05-eb6b4f1b0171_source-aspect-ratio_default_0.jpg",
-    "image_source": "Ara",
+    "date": "2026-12-24T09:00:49+00:00",
+    "image": "https://www.catalunyapress.cat/images/showid/8286868",
+    "image_source": "Catalunya Press",
     "others": [
      {
-      "source": "El Punt Avui",
-      "title": "Admeten a tràmit una querella contra Albiol per un presumpte delicte de discriminació",
-      "link": "https://www.elpuntavui.cat/societat/article/5-societat/2700943-admeten-a-tramit-una-querella-contra-albiol-per-un-presumpte-delicte-de-discriminacio.html"
+      "source": "Catalunya Press",
+      "title": "A presó un multirreincidente amb 86 antecedents per un presumpte furt a Barcelona",
+      "link": "https://www.catalunyapress.cat/article/barcelona/2026-12-24/6145234-preso-multirreincidente-amb-86-antecedents-per-presumpte-furt-barcelona"
      }
     ]
+   },
+   {
+    "title": "CCOO anuncia accions legals contra Albiol per haver vulnerat el dret de vaga a Badalona",
+    "summary": "El sindicat denuncia el decret d’emergència signat pel batlle arran de la vaga dels treballadors del servei de neteja i recollida de residus",
+    "source": "VilaWeb",
+    "link": "https://www.vilaweb.cat/noticies/ccoo-accions-legals-albiol-dret-vaga-badalona/",
+    "why": "Elegimos VilaWeb porque tiene un titular claro y sobrio. Catalunya Press aporta menos detalle.",
+    "covered_by": 2,
+    "date": "2026-12-24T15:00:08+00:00",
+    "image": "https://imatges.vilaweb.cat/nacional/wp-content/uploads/2026/12/894809ae-c7fc-42cf-8542-984e7e9a96a1-1024x786.jpeg",
+    "image_source": "VilaWeb",
+    "others": [
+     {
+      "source": "Catalunya Press",
+      "title": "CCOO anuncia accions legals contra Albiol per la vaga de neteja a Badalona",
+      "link": "https://www.catalunyapress.cat/article/badalona/2026-12-24/6145111-ccoo-anuncia-accions-legals-contra-albiol-per-vaga-neteja-badalona"
+     }
+    ]
+   },
+   {
+    "title": "El bar La Plata, una història de supervivència al Gòtic",
+    "summary": "La història del bar La Plata, un clàssic del barri Gòtic, és la vida de la família Marjanet Planas. El 1945 va obrir a la confluència dels actuals carrers de la Mercè i la Plata aquest establiment que sustenta la seva existència en quatre tapes -l’amanida de tomàquet, ceba i olives, les barquetes d’anxova i … Continued",
+    "source": "Tot Barcelona",
+    "link": "https://www.totbarcelona.cat/societat/el-bar-la-plata-una-historia-de-supervivencia-al-gotic-762371/",
+    "why": "Elegimos Tot Barcelona porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T19:46:54+00:00",
+    "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2026/12/09122026plata_10-scaled.jpg",
+    "image_source": "Tot Barcelona",
+    "others": []
+   },
+   {
+    "title": "El MUHBA desbanca el Picasso com el museu municipal més visitat de la ciutat el 2026",
+    "summary": "El Museu d’Història de Barcelona (MUHBA) ha desbancat el Museu Picasso com el més visitat d’entre els equipaments i exposicions municipals aquest 2026, amb un total de 861.000 visitants. Supera per ben poc (7.000 persones més) el museu dedicat a Pablo Picasso, que en els darrers anys havia estat l’equipament amb més afluència de públic […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/cultura/muhba-desbanca-picasso-museu-mes-visitat-barcelona-2026/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T19:16:45+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2025/04/born-muhba-100425.jpg",
+    "image_source": "Betevé",
+    "others": []
    }
   ],
   "front": [
    {
-    "title": "Endesa reporta un ciberataque que compromete datos personales de clientes",
-    "summary": "Endesa ha informado a sus clientes de que uno de los proveedores tecnológicos que presta servicios a la compañía ha sufrido «un incidente de seguridad» que ha comprometido determinados datos personales de los usuarios, pero no la información bancaria.En concreto, el pasado 9 de diciembre la compañía tuvo conocimiento de que se había producido un incidente como consecuencia de un ataque externo a…",
-    "source": "ABC",
-    "link": "https://www.abc.es/economia/endesa-reporta-ciberataque-compromete-datos-personales-clientes-20261224125037-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 11,
-    "date": "2026-12-24T12:50:37+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/24/EuropaPress_3971057_sede_endesa-kph-U401048591598abF-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
+    "title": "El PSOE amenaza con recurrir al Tribunal Constitucional si PP y Vox eliminan las lenguas cooficiales en el Congreso",
+    "summary": "El exvicepresidente primero de la Mesa se sorprende de que Feijóo \"sea gallego y agreda a su propia lengua\". Más información: El discurso de Álvarez de Toledo y el paso al frente de Abascal cohesionan a la nueva mayoría ante el reto de formar Gobierno",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/espana/politica/20261224/psoe-amenaza-recurrir-tribunal-constitucional-pp-vox-eliminan-lenguas-cooficiales-congreso/1003744506665_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 10,
+    "date": "2026-12-24T11:46:36+01:00",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432044.jpg?p=c:1920:1080:nowe:0:12/w:1706/h:960&h=fAt4PmkX",
+    "image_source": "El Español",
     "others": [
      {
-      "source": "elDiario.es",
-      "title": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
-      "link": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html"
+      "source": "HuffPost",
+      "title": "El PSOE está dispuesto a llevar al Constitucional la reforma del Reglamento del Congreso",
+      "link": "https://www.huffingtonpost.es/politica/el-psoe-esta-dispuesto-llevar-constitucional-reforma-reglamento-congreso-f202612.html"
      },
+     {
+      "source": "Libertad Digital",
+      "title": "El PSOE amenaza con ir al Constitucional si PP y Vox prohíben los pinganillos",
+      "link": "https://www.libertaddigital.com/espana/2026-12-24/el-psoe-amenaza-con-ir-al-constitucional-si-pp-y-vox-prohiben-los-pinganillos-7509570/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "El País",
+      "title": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
+      "link": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
+     },
+     {
+      "source": "El Independiente",
+      "title": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso",
+      "link": "https://www.elindependiente.com/espana/2026/12/24/el-psoe-estudiara-acudir-al-constitucional-si-se-prohiben-las-lenguas-en-el-congreso/"
+     },
+     {
+      "source": "El Mundo",
+      "title": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
+      "link": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "El PSOE estudia recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
+      "link": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Las nacionalidades se tienen que ver reflejadas\"",
+      "link": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html"
+     },
+     {
+      "source": "El Debate",
+      "title": "El PSOE amenaza con acudir al Constitucional si Álvarez de Toledo elimina los pinganillos del Congreso",
+      "link": "https://www.eldebate.com/espana/20261224/psoe-amenaza-acudir-constitucional-alvarez-toledo-elimina-pinganillos-congreso_495050.html"
+     },
+     {
+      "source": "Euronews",
+      "title": "El PSOE estudia recurrir al Constitucional si PP y Vox eliminan las lenguas cooficiales del Congreso",
+      "link": "https://es.euronews.com/2026/12/24/el-psoe-estudia-recurrir-al-constitucional-si-pp-y-vox-eliminan-las-lenguas-cooficiales-de"
+     }
+    ],
+    "section": "national"
+   },
+   {
+    "title": "Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes",
+    "summary": "La empresa tuvo conocimiento el 9 de diciembre del incidente de seguridad en la compañía que le presta el servicio de firma digital de contratos y ya lo ha notificado a Protección de Datos Opacidad y eufemismos para maquillar la ola de ciberataques: “La IA está exponiendo las vergüenzas de todos” Endesa ha informado a sus clientes de que uno de los proveedores tecnológicos que presta servicios a…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/tecnologia/endesa-denuncia-ciberataque-proveedores-robo-datos-numeros-telefono-clientes_1_13757707.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 9,
+    "date": "2026-12-24T09:12:54+00:00",
+    "image": "https://static.eldiario.es/clip/0259ceca-dd3d-47cf-a498-b58d55234771_16-9-discover-aspect-ratio_default_0.jpg",
+    "image_source": "elDiario.es",
+    "others": [
      {
       "source": "Maldita.es",
       "title": "Qué sabemos del ciberataque a Endesa que ha comprometido algunos datos de sus clientes: la empresa ha avisado a sus clientes en un mail",
@@ -1248,11 +1265,6 @@
       "source": "Europa Press",
       "title": "Endesa reporta un incidente de seguridad que compromete datos personales de clientes",
       "link": "https://www.europapress.es/economia/energia-00341/noticia-endesa-reporta-incidente-seguridad-compromete-datos-personales-clientes-20261224123342.html"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Endesa denuncia un ciberataque a un proveedor que compromete datos personales y números de teléfonos de sus clientes",
-      "link": "https://www.elmundo.es/economia/empresas/2026/12/24/6b2cfd2f21efa038468b45a8.html"
      },
      {
       "source": "The Objective",
@@ -1309,9 +1321,9 @@
       "link": "https://www.infobae.com/america/mundo/2026/12/24/un-atentado-suicida-durante-un-funeral-dejo-al-menos-27-muertos-en-el-noroeste-de-pakistan/"
      },
      {
-      "source": "La Razón",
-      "title": "Al menos 27 muertos y 53 heridos en una explosión por un atentado suicida durante una oración fúnebre en Pakistán",
-      "link": "https://www.larazon.es/internacional/menos-27-muertos-53-heridos-explosion-atentado-suicida-oracion-funebre-pakistan_202612246b2d34a5182d56027db80ed9.html"
+      "source": "Euronews",
+      "title": "Un suicida mata al menos a 27 personas y hiere a otras 37 durante un funeral en el noroeste de Pakistán",
+      "link": "https://es.euronews.com/2026/12/24/suicida-mata-menos-27-personas-hiere-otras-37-durante-funeral-noroeste-pakistan"
      },
      {
       "source": "The Objective",
@@ -1337,55 +1349,6 @@
     "section": "international"
    },
    {
-    "title": "El PSOE amenaza con recurrir al Tribunal Constitucional si PP y Vox eliminan las lenguas cooficiales en el Congreso",
-    "summary": "El exvicepresidente primero de la Mesa se sorprende de que Feijóo \"sea gallego y agreda a su propia lengua\". Más información: El discurso de Álvarez de Toledo y el paso al frente de Abascal cohesionan a la nueva mayoría ante el reto de formar Gobierno",
-    "source": "El Español",
-    "link": "https://www.elespanol.com/espana/politica/20261224/psoe-amenaza-recurrir-tribunal-constitucional-pp-vox-eliminan-lenguas-cooficiales-congreso/1003744506665_0.html",
-    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 8,
-    "date": "2026-12-24T11:46:36+01:00",
-    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432044.jpg?p=c:1920:1080:nowe:0:12/w:1706/h:960&h=fAt4PmkX",
-    "image_source": "El Español",
-    "others": [
-     {
-      "source": "HuffPost",
-      "title": "El PSOE está dispuesto a llevar al Constitucional la reforma del Reglamento del Congreso",
-      "link": "https://www.huffingtonpost.es/politica/el-psoe-esta-dispuesto-llevar-constitucional-reforma-reglamento-congreso-f202612.html"
-     },
-     {
-      "source": "El País",
-      "title": "El PSOE estudiará acudir al Tribunal Constitucional si el Congreso prohíbe el uso de las lenguas cooficiales",
-      "link": "https://elpais.com/espana/2026-12-24/el-psoe-estudiara-acudir-al-tribunal-constitucional-si-el-congreso-prohibe-el-uso-de-las-lenguas-cooficiales.html"
-     },
-     {
-      "source": "El Independiente",
-      "title": "El PSOE estudiará acudir al Constitucional si se prohíben las lenguas en el Congreso",
-      "link": "https://www.elindependiente.com/espana/2026/12/24/el-psoe-estudiara-acudir-al-constitucional-si-se-prohiben-las-lenguas-en-el-congreso/"
-     },
-     {
-      "source": "El Mundo",
-      "title": "El PSOE estudiará acudir al Tribunal Constitucional si se prohíben las lenguas cooficiales en el Congreso",
-      "link": "https://www.elmundo.es/espana/2026/12/24/6b2cee01fdddff941d8b457f.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "El PSOE estudiará recurrir al TC si se eliminan las lenguas cooficiales del Congreso",
-      "link": "https://www.lavanguardia.com/politica/20261224/11716317/psoe-estudia-recurrir-tc-eliminan-lenguas-cooficiales-congreso.html"
-     },
-     {
-      "source": "20minutos",
-      "title": "El PSOE estudiará acudir al TC si se prohíben las lenguas en el Congreso: \"Las nacionalidades se tienen que ver reflejadas\"",
-      "link": "https://www.20minutos.es/nacional/psoe-estudiara-acudir-constitucional-si-se-prohiben-las-lenguas-congreso_7077456_0.html"
-     },
-     {
-      "source": "Euronews",
-      "title": "El PSOE estudia recurrir al Constitucional si PP y Vox eliminan las lenguas cooficiales del Congreso",
-      "link": "https://es.euronews.com/2026/12/24/el-psoe-estudia-recurrir-al-constitucional-si-pp-y-vox-eliminan-las-lenguas-cooficiales-de"
-     }
-    ],
-    "section": "national"
-   },
-   {
     "title": "Sánchez se despide por videoconferencia de los militares desplegados en el exterior: \"Ha sido un inmenso honor\"",
     "summary": "Ensalza el trabajo realizado por los militares españoles fuera de nuestras fronteras y recuerda a los 175 fallecidos en 37 años.",
     "source": "Libertad Digital",
@@ -1403,7 +1366,7 @@
      },
      {
       "source": "La Vanguardia",
-      "title": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un inmenso honor”",
+      "title": "Sánchez se despide de las tropas españolas en el exterior: “Ha sido un honor”",
       "link": "https://www.lavanguardia.com/politica/20261224/11716363/sanchez-despide-tropas-espanolas-exterior-sido-inmenso-honor.html"
      },
      {
@@ -1484,12 +1447,61 @@
     "section": "international"
    },
    {
+    "title": "Trump rebaja las expectativas sobre una intervención en Cuba",
+    "summary": "Aunque ha aumentado la tensión entre Washington y La Habana, el mandatario estadounidense dijo que aún no ha decidido si recurrirá a la fuerza militar y que la presión podría provocar la caída del Gobierno cubano.",
+    "source": "DW Español",
+    "link": "https://www.dw.com/es/trump-rebaja-las-expectativas-sobre-una-intervención-en-cuba/a-80293237?maca=spa-rss-sp-top-547-rdf",
+    "why": "Elegimos DW Español porque ofrece un resumen más completo, tiene un titular claro y sobrio. France 24 aporta menos detalle.",
+    "covered_by": 8,
+    "date": "2026-12-24T18:34:00+00:00",
+    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/trump-xi-xgips-taiwan-469x317.jpg",
+    "image_source": "The Objective",
+    "others": [
+     {
+      "source": "The Objective",
+      "title": "Trump enfría una posible intervención en Cuba: «No tiene petróleo»",
+      "link": "https://theobjective.com/internacional/2026-12-24/trump-enfria-posible-intervencion-cuba-no-tiene-petroleo/"
+     },
+     {
+      "source": "El Español",
+      "title": "\"Cuba no tiene petróleo\": Trump rebaja la amenaza militar sobre la isla y evita comprometerse a tutelar su transición política",
+      "link": "https://www.elespanol.com/mundo/america/20261224/cuba-no-petroleo-trump-rebaja-amenaza-militar-isla-evita-comprometerse-tutelar-transicion-politica/1003744507207_0.html"
+     },
+     {
+      "source": "La Razón",
+      "title": "Trump rebaja las expectativas sobre una intervención en Cuba porque \"no tiene petróleo\"",
+      "link": "https://www.larazon.es/internacional/trump-rebaja-expectativas-intervencion-cuba-porque-tiene-petroleo_202612246b2d5429ca3ee244ee0b2615.html"
+     },
+     {
+      "source": "El Independiente",
+      "title": "Trump descarta de momento una intervención militar en Cuba: \"No tiene petróleo\"",
+      "link": "https://www.elindependiente.com/internacional/2026/12/24/trump-descarta-de-momento-una-intervencion-militar-en-cuba-no-tiene-petroleo/"
+     },
+     {
+      "source": "laSexta",
+      "title": "Trump aleja la idea de una acción militar en Cuba: dice que \"no tiene petróleo\" como sí tiene Venezuela",
+      "link": "https://www.lasexta.com/noticias/internacional/trump-aleja-idea-accion-militar-cuba-dice-que-tiene-petroleo-como-tiene-venezuela_202612246b2d53a4a7447d0a78c9815e.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Trump rebaja las expectativas sobre una intervención militar en Cuba: \"No tiene petróleo\"",
+      "link": "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html"
+     },
+     {
+      "source": "France 24",
+      "title": "Trump rebaja las expectativas de una intervención militar en Cuba y destaca que la isla no tiene petróleo",
+      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo"
+     }
+    ],
+    "section": "international"
+   },
+   {
     "title": "Una jueza de Badalona investiga a Albiol por sus declaraciones contra los migrantes del B9",
     "summary": "Miembros de Guanyem Badalona y la CUP presentaron una querella contra el alcalde aunque la Fiscalía ya archivó otra causa por delito de odio por las mismas afirmaciones ANÁLISIS - El caso Albiol o por qué no todo lo odioso es delito de odio Una jueza de Badalona ha admitido a trámite una querella contra el alcalde de Badalona, Xavier García Albiol (PP) , por presuntos delitos de odio. Miembros de…",
     "source": "elDiario.es",
     "link": "https://www.eldiario.es/catalunya/jueza-badalona-investiga-albiol-declaraciones-migrantes-b9_1_13757634.html",
     "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 7,
+    "covered_by": 5,
     "date": "2026-12-24T10:09:23+00:00",
     "image": "https://static.eldiario.es/clip/5c2b307d-529a-4123-93c0-96e33f840fb3_16-9-discover-aspect-ratio_default_0_x1189y379.jpg",
     "image_source": "elDiario.es",
@@ -1513,16 +1525,40 @@
       "source": "El Mundo",
       "title": "Un juez de Badalona abre diligencias a Albiol por sus declaraciones contra los migrantes",
       "link": "https://www.elmundo.es/cataluna/2026/12/24/6b2d26abfdddffb3308b4578.html"
+     }
+    ],
+    "section": "national"
+   },
+   {
+    "title": "Países Bajos prohíbe la venta de las gafas inteligentes de Meta y Ray-Ban por vulnerar la privacidad",
+    "summary": "Un tribunal de Ámsterdam considera que el diseño discreto y la escasa eficacia de su luz LED de aviso facilitan las grabaciones ocultas y señala que su uso obliga a las personas a desconfiar de cualquier gafa aparentemente normal La letra pequeña de Muse, el nuevo agente de IA de Zuckerberg que ya lidera las descargas en España Un tribunal de Ámsterdam ha prohibido este jueves a Meta , con efecto…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/tecnologia/paises-bajos-prohibe-venta-gafas-inteligentes-meta-ray-ban-vulnerar-privacidad_1_13758220.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 5,
+    "date": "2026-12-24T12:16:35+00:00",
+    "image": "https://static.eldiario.es/clip/57e0184c-e49e-470f-bd49-f30a8169cc74_16-9-discover-aspect-ratio_default_0_x706y170.jpg",
+    "image_source": "elDiario.es",
+    "others": [
+     {
+      "source": "El País",
+      "title": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+      "link": "https://elpais.com/tecnologia/2026-12-24/paises-bajos-prohibe-la-venta-de-las-gafas-de-meta-por-vulnerar-la-privacidad.html"
      },
      {
-      "source": "Ara",
-      "title": "Un jutjat de Badalona admet a tràmit la querella que la CUP i Guanyem van presentar contra Albiol per discriminació",
-      "link": "https://www.ara.cat/politica/jutjat-badalona-admet-tramit-querella-cup-guanyem-presentar-albiol-discriminacio_25_5953423.html"
+      "source": "La Razón",
+      "title": "Países Bajos prohíbe a Meta vender sus gafas inteligentes en el país",
+      "link": "https://www.larazon.es/sociedad/paises-bajos-prohibe-meta-vender-sus-gafas-inteligentes-pais_202612246b2d4319182d56027db81469.html"
      },
      {
-      "source": "El Punt Avui",
-      "title": "Admeten a tràmit una querella contra Albiol per un presumpte delicte de discriminació",
-      "link": "https://www.elpuntavui.cat/societat/article/5-societat/2700943-admeten-a-tramit-una-querella-contra-albiol-per-un-presumpte-delicte-de-discriminacio.html"
+      "source": "DW Español",
+      "title": "Países Bajos prohíbe la venta de los lentes inteligentes de Meta",
+      "link": "https://www.dw.com/es/países-bajos-prohíbe-la-venta-de-los-lentes-inteligentes-de-meta/a-80293184?maca=spa-rss-sp-top-547-rdf"
+     },
+     {
+      "source": "The Objective",
+      "title": "Países Bajos prohíbe las gafas inteligentes de Meta por vulnerar la privacidad de terceros",
+      "link": "https://theobjective.com/internacional/2026-12-24/paises-bajos-prohibe-gafas-inteligentes-meta/"
      }
     ],
     "section": "national"
@@ -1533,7 +1569,7 @@
     "source": "RFI Español",
     "link": "https://www.rfi.fr/es/am%C3%A9ricas/20261224-onu-la-asamblea-general-designa-a-la-guyanesa-catherine-pollard-como-secretaria-general-interina",
     "why": "Elegimos RFI Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 6,
+    "covered_by": 5,
     "date": "2026-12-24T08:53:10+00:00",
     "image": "https://s.rfi.fr/media/display/f5f49684-ff75-11f1-9a46-93f4f5b28d02/w:1024/p:16x9/AP26357752691089.jpg",
     "image_source": "RFI Español",
@@ -1554,11 +1590,6 @@
       "link": "https://es.euronews.com/2026/12/24/la-onu-nombra-a-catherine-pollard-secretaria-general-interina-por-2-meses"
      },
      {
-      "source": "Noticias ONU",
-      "title": "La Asamblea General de la ONU nombra a Catherine Pollard Secretaria General interina",
-      "link": "https://news.un.org/feed/view/es/story/2026/12/1542331"
-     },
-     {
       "source": "El Mundo",
       "title": "La ONU nombra a la diplomática guyanesa Catherine Pollard como jefa interina ante el bloqueo para elegir un nuevo secretario",
       "link": "https://www.elmundo.es/internacional/2026/12/24/6b2ce0d4e9cf4a250b8b4575.html"
@@ -1567,127 +1598,54 @@
     "section": "international"
    },
    {
-    "title": "Trump rebaja las expectativas sobre una intervención en Cuba porque \"no tiene petróleo\"",
-    "summary": "\"Cuba no tiene petróleo. Tiene una costa preciosa, pero la costa no suele ser tan valiosa como el petróleo. Es bonita, pero no es lo mismo\", declaró Trump a The Wall Street Journal en la noche del miércoles",
-    "source": "El Confidencial",
-    "link": "https://www.elconfidencial.com/mundo/2026-12-24/trump-evalua-intervencion-militar-cuba-1tps_4493825/",
-    "why": "Elegimos El Confidencial porque ofrece un resumen más completo, tiene un titular claro y sobrio. France 24 aporta menos detalle.",
-    "covered_by": 6,
-    "date": "2026-12-24T17:41:00+01:00",
-    "image": "https://images.ecestaticos.com/nVzThr4a8ImexSPm9zVq3PJllXg=/0x0:2272x1514/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fabe%2F9e8%2F7cd%2Fabe9e87cd082d1d46306881bc2a35798.jpg",
-    "image_source": "El Confidencial",
-    "others": [
-     {
-      "source": "The Objective",
-      "title": "Trump enfría una posible intervención en Cuba: «No tiene petróleo»",
-      "link": "https://theobjective.com/internacional/2026-12-24/trump-enfria-posible-intervencion-cuba-no-tiene-petroleo/"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Trump enfría la opción militar en Cuba ante la falta de petróleo de la isla",
-      "link": "https://www.lavanguardia.com/internacional/20261224/11716739/trump-enfria-opcion-militar-cuba-falta-petroleo-isla.html"
-     },
-     {
-      "source": "20minutos",
-      "title": "Trump rebaja las expectativas sobre una intervención militar en Cuba: \"No tiene petróleo\"",
-      "link": "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html"
-     },
-     {
-      "source": "France 24",
-      "title": "Trump rebaja las expectativas de una intervención militar en Cuba y destaca que la isla no tiene petróleo",
-      "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-trump-rebaja-las-expectativas-de-una-intervenci%C3%B3n-militar-en-cuba-y-destaca-que-la-isla-no-tiene-petr%C3%B3leo"
-     },
-     {
-      "source": "El País",
-      "title": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-      "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html"
-     }
-    ],
-    "section": "international"
-   },
-   {
-    "title": "El Gobierno de Ayuso aprueba otros 426 millones de euros para Quirón y Ribera Salud",
-    "summary": "El Ejecutivo de Ayuso da luz verde a nuevos pagos millonarios para los gigantes sanitarios y aumenta en casi 46 millones la financiación para la Jiménez Díaz en el último Consejo de Gobierno del año, sin informar sobre ello en la rueda de prensa posterior El Gobierno de Ayuso desiste en 27 litigios con Quirón y acepta pagarle otros 175 millones El Gobierno de Isabel Díaz Ayuso vuelve a aprobar un…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/madrid/gobierno-ayuso-aprueba-426-millones-euros-quiron-ribera-salud_1_13757614.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 5,
-    "date": "2026-12-24T09:00:11+00:00",
-    "image": "https://static.eldiario.es/clip/5b0532c7-05e1-4283-9c4e-bac1c1c8fd38_16-9-discover-aspect-ratio_default_1158622.jpg",
-    "image_source": "elDiario.es",
-    "others": [
-     {
-      "source": "El Salto",
-      "title": "Ayuso le da 390 millones de euros a Quirón antes de que acabe el año",
-      "link": "https://www.elsaltodiario.com/comunidad-madrid/ayuso-le-da-390-millones-euros-quiron-antes-acabe-ano?utm_source=feed"
-     },
-     {
-      "source": "HuffPost",
-      "title": "Ayuso despide el año con nuevos pagos a Quirón y Ribera Salud sin anunciarlo a la prensa: 422'7 millones",
-      "link": "https://www.huffingtonpost.es/politica/ayuso-nuevos-pagos-millonarios-quiron-ribera-salud-sin-informar-rueda-prensa-f202612.html"
-     },
-     {
-      "source": "El País",
-      "title": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud y su portavoz lo omite en la última rueda de prensa del año",
-      "link": "https://elpais.com/espana/madrid/2026-12-24/el-gobierno-de-ayuso-aprueba-426-millones-mas-para-quiron-y-ribera-salud-y-su-portavoz-lo-omite-en-la-ultima-rueda-de-prensa-del-ano.html"
-     },
-     {
-      "source": "laSexta",
-      "title": "El Gobierno de Ayuso aprueba 426 millones más para Quirón y Ribera Salud",
-      "link": "https://www.lasexta.com/noticias/nacional/gobierno-ayuso-aprueba-426-millones-mas-quiron-ribera-salud_202612246b2d1222187d0d4959bed12d.html"
-     }
-    ],
-    "section": "national"
-   },
-   {
-    "title": "Mor un motorista de 26 anys en un accident a la Diagonal",
-    "summary": "Un home de 26 anys ha mort aquest dijous en un accident de moto a l’avinguda Diagonal amb avinguda del Doctor Marañón, al districte de les Corts. Segons ha informat l’Ajuntament de Barcelona, el sinistre mortal ha tingut lloc quan el motorista ha topat amb un cotxe. Amb aquesta víctima són 18 les persones mortes […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/societat/mor-motorista-26-anys-accident-diagonal/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. Catalunya Press, Nació Digital, Ajuntament de Barcelona aportan menos detalle.",
+    "title": "Desconvocada la vaga del servei de neteja a Badalona després d'arribar a un acord amb l'empresa",
+    "summary": "La plantilla accepta increments salarials, laborals i socials en tres anys, en lloc de cinc, com plantejava l'empresa",
+    "source": "Nació Digital",
+    "link": "https://naciodigital.cat/societat/desconvocada-la-vaga-del-servei-de-neteja-a-badalona-despres-darribar-a-un-acord-amb-lempresa.html",
+    "why": "Elegimos Nació Digital porque tiene un titular claro y sobrio.",
     "covered_by": 4,
-    "date": "2026-12-24T11:31:12+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/accident-autopista-cotxes-241226-1-2026-12-24.jpg",
-    "image_source": "Betevé",
+    "date": "2026-12-24T20:44:39+01:00",
+    "image": "https://naciodigital.cat/jpg-media/articulos-817934-social.jpg",
+    "image_source": "Nació Digital",
     "others": [
      {
-      "source": "Catalunya Press",
-      "title": "Un jove de 26 anys mor en un accident de moto a la Diagonal de Barcelona",
-      "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-24/6145207-jove-26-anys-mor-accident-moto-diagonal-barcelona"
+      "source": "VilaWeb",
+      "title": "Desconvoquen la vaga de neteja a Badalona arran d’un acord entre els treballadors i FCC",
+      "link": "https://www.vilaweb.cat/noticies/desconvocada-vaga-neteja-badalona-acord-treballadors-fcc/"
      },
      {
-      "source": "Nació Digital",
-      "title": "Mor un motorista de 26 anys en un accident a la Diagonal de Barcelona",
-      "link": "https://naciodigital.cat/societat/mor-un-motorista-de-26-anys-en-un-accident-a-la-diagonal-de-barcelona.html"
+      "source": "3CatInfo",
+      "title": "Desconvocada la vaga de recollida d'escombraries a Badalona després d'un acord",
+      "link": "https://www.3cat.cat/3catinfo/contenidors-desbordats-a-badalona-i-brossa-acumulada-en-el-quart-dia-de-vaga/noticia/3446981/"
      },
      {
-      "source": "Ajuntament de Barcelona",
-      "title": "Mor un motorista en un sinistre de trànsit a Les Corts",
-      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/24/mor-un-motorista-en-un-sinistre-de-transit-a-les-corts-3/"
+      "source": "El Nacional",
+      "title": "Desconvocada la vaga del servei de neteja a Badalona després de l'acord entre treballadors i FCC",
+      "link": "https://www.elnacional.cat/ca/societat/vaga-escombraries-badalona-aquest-nadal-malestar-veinal-carrers-plens-brossa_1745049_102.html"
      }
     ],
     "section": "local"
    },
    {
-    "title": "Presó per a un multireincident amb 86 antecedents policials detingut a la rambla de Catalunya",
-    "summary": "Un jutjat de Barcelona ha decretat presó provisional, comunicada i sense fiança per a un home amb 86 antecedents policials, 61 dels quals per delictes contra el patrimoni. La Guàrdia Urbana el va detenir el 16 de desembre a la rambla de Catalunya com a presumpte autor d’un furt en un establiment comercial. Segons ha […]",
+    "title": "El ‘Cant de la Sibil·la’ torna a anunciar l’Apocalipsi a la Catedral amb la revisió de Ramon Humet",
+    "summary": "(ACN/Redacció) Com cada 24 de desembre, el Cant de la Sibil·la torna a sonar entre les parets de la Catedral de Barcelona amb el Cor Francesc Valls i sota la direcció de Pere Lluís Biosca. Un any més, la mezzosoprano Mariona Llobera interpreta el paper de la Sibil·la, un personatge femení que, vestida amb riques […]",
     "source": "Betevé",
-    "link": "https://beteve.cat/societat/preso-lladre-multireincident-86-antecedents/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "link": "https://beteve.cat/cultura/cant-sibila-apocalipsi-catedral-barcelona-revisio-ramon-humet/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Punt Avui aporta menos detalle.",
     "covered_by": 3,
-    "date": "2026-12-24T12:02:14+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/04/guardia-urbana-detencio-robatori-25624.jpg",
+    "date": "2026-12-24T19:12:27+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/cant-sibilla-catedral-1-2026-12-24.jpg",
     "image_source": "Betevé",
     "others": [
      {
-      "source": "Catalunya Press",
-      "title": "Presó per a un multireincident amb 86 antecedents",
-      "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-24/6144760-preso-per-multireincident-amb-86-antecedents"
+      "source": "Ara",
+      "title": "El Cant de la Sibil·la sona un any més entre les parets de la Catedral de Barcelona amb la revisió de Ramon Humet",
+      "link": "https://www.ara.cat/cultura/musica/cant-sibil-sona-any-mes-parets-catedral-barcelona-revisio-ramon-humet_25_5953342.html"
      },
      {
-      "source": "Ajuntament de Barcelona",
-      "title": "Presó provisional per a un multireincident amb 86 antecedents policials",
-      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/24/preso-provisional-per-a-un-multireincident-amb-86-antecedents-policials/"
+      "source": "El Punt Avui",
+      "title": "La catedral de Barcelona és l’escenari un any més del ‘Cant de la Sibil·la’ amb la revisió de Ramon Humet",
+      "link": "https://www.elpuntavui.cat/cultura/article/19-cultura/2701033-la-catedral-de-barcelona-es-l-escenari-un-any-mes-del-cant-de-la-sibil-la-amb-la-revisio-de-ramon-humet.html"
      }
     ],
     "section": "local"
