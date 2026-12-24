@@ -1,0 +1,8 @@
+national 390 390,15,15
+local 390 390,14,15
+front 390 390,12,12
+international 390 390,15,15
+front 1280 1280,12,12
+international 1280 1280,15,15
+national 1280 1280,15,15
+local 1280 1280,14,15
