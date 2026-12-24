@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel de noticias</title>
+<style>
+:root{--bg:#f6f5f1;--fg:#1d1d1b;--mut:#6b6a64;--card:#fff;--line:#e3e1d9;--acc:#0b5cad}
+@media(prefers-color-scheme:dark){:root{--bg:#161614;--fg:#eceae3;--mut:#a09f97;--card:#201f1d;--line:#34332f;--acc:#6fb1f2}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+header,main{max-width:760px;margin:0 auto;padding:1rem}
+h1{margin:.5rem 0 0;font-size:1.5rem}.sub{color:var(--mut);font-size:.9rem}
+nav{display:flex;gap:.5rem;margin:1rem 0}
+nav button{flex:1;padding:.6rem;border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;font-size:1rem;cursor:pointer}
+nav button[aria-selected=true]{background:var(--acc);color:#fff;border-color:var(--acc)}
+article{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem;margin-bottom:.8rem}
+article h2{margin:.1rem 0 .4rem;font-size:1.1rem;line-height:1.3}
+article h2 a{color:var(--fg);text-decoration:none}article h2 a:hover{text-decoration:underline}
+.src{font-size:.8rem;color:var(--mut)}p{margin:.3rem 0}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.6rem}
+.actions button{border:1px solid var(--line);background:none;color:var(--acc);border-radius:6px;padding:.25rem .6rem;cursor:pointer;font-size:.85rem}
+.panel{margin-top:.6rem;padding:.6rem .8rem;border-left:3px solid var(--acc);background:var(--bg);font-size:.9rem;border-radius:0 6px 6px 0}
+.panel ul{margin:.2rem 0;padding-left:1.1rem}.panel a{color:var(--acc)}
+.err{color:var(--mut);font-size:.8rem;margin-top:1rem}
+</style>
+</head>
+<body>
+<header>
+  <h1>Panel de noticias</h1>
+  <div class="sub" id="fecha">Cargando…</div>
+  <nav role="tablist">
+    <button role="tab" data-sec="national" aria-selected="true">España</button>
+    <button role="tab" data-sec="local" aria-selected="false">Maresme y Barcelona</button>
+  </nav>
+</header>
+<main id="main"></main>
+<script>
+const main = document.getElementById('main');
+let data, sec = 'national';
+function el(tag, props = {}, ...kids) {
+  const e = document.createElement(tag);
+  for (const [k, v] of Object.entries(props)) k === 'class' ? e.className = v : e[k] = v;
+  kids.flat().forEach(k => e.append(k));
+  return e;
+}
+function safe(u) { try { const x = new URL(u); return /^https?:$/.test(x.protocol) ? x.href : '#'; } catch { return '#'; } }
+function card(s) {
+  const why = el('div', {class: 'panel', hidden: true}, s.why);
+  const oth = el('div', {class: 'panel', hidden: true},
+    s.others.length ? el('ul', {}, s.others.map(o => el('li', {}, el('strong', {textContent: o.source + ': '}),
+      el('a', {href: safe(o.link), target: '_blank', rel: 'noopener', textContent: o.title})))) : 'Solo la ha publicado este medio.');
+  const toggle = (b, p, label) => b.addEventListener('click', () => { p.hidden = !p.hidden; b.setAttribute('aria-expanded', !p.hidden); });
+  const b1 = el('button', {textContent: '¿Por qué esta?'}), b2 = el('button', {textContent: `Ver en otros medios (${s.others.length})`});
+  toggle(b1, why); toggle(b2, oth);
+  return el('article', {},
+    el('div', {class: 'src', textContent: s.source}),
+    el('h2', {}, el('a', {href: safe(s.link), target: '_blank', rel: 'noopener', textContent: s.title})),
+    s.summary ? el('p', {textContent: s.summary}) : '',
+    el('div', {class: 'actions'}, b1, b2), why, oth);
+}
+function render() {
+  main.replaceChildren();
+  const list = data.sections[sec] || [];
+  if (!list.length) main.append(el('p', {textContent: 'No hay noticias disponibles para esta sección.'}));
+  list.forEach(s => main.append(card(s)));
+  if (data.errors.length) main.append(el('div', {class: 'err', textContent: 'Fuentes no disponibles hoy: ' + data.errors.map(e => e.split(':')[0]).join(', ')}));
+}
+document.querySelectorAll('nav button').forEach(b => b.addEventListener('click', () => {
+  sec = b.dataset.sec;
+  document.querySelectorAll('nav button').forEach(x => x.setAttribute('aria-selected', x === b));
+  render();
+}));
+fetch('data.json').then(r => r.json()).then(d => {
+  data = d;
+  document.getElementById('fecha').textContent = 'Actualizado: ' +
+    new Date(d.generated).toLocaleString('es-ES', {dateStyle: 'full', timeStyle: 'short'});
+  render();
+}).catch(() => document.getElementById('fecha').textContent = 'No se pudieron cargar las noticias.');
+</script>
+</body>
+</html>

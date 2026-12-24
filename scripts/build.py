@@ -1,0 +1,211 @@
+#!/usr/bin/env python3
+"""Genera docs/data.json: agrupa noticias iguales de distintos medios y elige la mejor.
+
+Solo usa la librería estándar (coste cero). Los criterios de elección son
+explícitos para poder explicar al lector por qué se eligió cada noticia.
+"""
+import json, math, re, sys, unicodedata, urllib.request
+import xml.etree.ElementTree as ET
+from collections import Counter
+from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
+from html import unescape
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+STOP = set("""el la los las un una unos unas de del al y e o u a en con por para que se su sus lo le les es son
+ha han fue ser como mas pero sus este esta estos estas ese esa tras sobre entre sin ya no si hay muy
+el els les un una uns unes i o amb per que es son del dels al als ha han com mes pero seu seva aquest aquesta
+sobre entre sense ja no hi molt""".split())
+CLICKBAIT = re.compile(r"\b(increible|brutal|alucinante|no te vas a creer|asi es|te contamos|lo que no sabias|"
+                       r"viral|impactante|escandalo|bomba|sorpresa)\b")
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s.lower())
+    return "".join(c for c in s if not unicodedata.combining(c))
+
+
+def clean(s):
+    return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def tokens(text):
+    return [w for w in re.findall(r"[a-z0-9]+", norm(text)) if w not in STOP and len(w) > 2]
+
+
+def parse_date(s):
+    if not s:
+        return None
+    try:
+        d = parsedate_to_datetime(s)
+    except Exception:
+        try:
+            d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+
+
+def parse_feed(xml_bytes, source):
+    root = ET.fromstring(xml_bytes)
+    items = []
+    for it in root.iter():
+        tag = it.tag.split("}")[-1]
+        if tag not in ("item", "entry"):
+            continue
+        g = {c.tag.split("}")[-1]: c for c in it}
+        title = clean(g["title"].text) if "title" in g else ""
+        link = (g["link"].text or g["link"].get("href")) if "link" in g else ""
+        desc = ""
+        for k in ("description", "summary", "encoded", "content"):
+            if k in g and g[k].text:
+                desc = clean(g[k].text)
+                break
+        date = None
+        for k in ("pubDate", "published", "updated", "date"):
+            if k in g:
+                date = parse_date(g[k].text)
+                break
+        if title and link:
+            items.append({"source": source["name"], "weight": source.get("weight", 1.0), "title": title,
+                          "link": link.strip(), "summary": desc[:400], "date": date})
+    return items
+
+
+def fetch(source, timeout=20):
+    req = urllib.request.Request(source["url"], headers={"User-Agent": "DailyNewsPanel/1.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+def vec(item):
+    c = Counter(tokens(item["title"]))
+    for w, n in Counter(tokens(item["summary"])).items():
+        c[w] += 0.4 * n
+    return c
+
+
+def cosine(a, b, idf):
+    num = sum(a[w] * b[w] * idf.get(w, 1) ** 2 for w in a if w in b)
+    da = math.sqrt(sum((v * idf.get(w, 1)) ** 2 for w, v in a.items()))
+    db = math.sqrt(sum((v * idf.get(w, 1)) ** 2 for w, v in b.items()))
+    return num / (da * db) if da and db else 0.0
+
+
+def cluster(items, threshold=0.38):
+    vecs = [vec(i) for i in items]
+    df = Counter(w for v in vecs for w in v)
+    n = len(items)
+    idf = {w: math.log((n + 1) / (c + 0.5)) + 1 for w, c in df.items()}
+    groups = []  # cada grupo: lista de índices
+    for i, v in enumerate(vecs):
+        best, best_s = None, 0
+        for g in groups:
+            if any(items[j]["source"] == items[i]["source"] for j in g):
+                continue  # un medio no se repite dentro de la misma noticia
+            s = max(cosine(v, vecs[j], idf) for j in g)
+            if s > best_s:
+                best, best_s = g, s
+        if best is not None and best_s >= threshold:
+            best.append(i)
+        else:
+            groups.append([i])
+    return [[items[i] for i in g] for g in groups]
+
+
+def score(item, now):
+    """Devuelve (puntuación, lista de motivos legibles)."""
+    pts, why = 0.0, {}
+    t, s = item["title"], item["summary"]
+    ln = len(s)
+    detail = min(ln / 300, 1.0)
+    pts += 3 * detail
+    why["detalle"] = detail
+    nums = len(re.findall(r"\d", t + " " + s)) > 0
+    pts += 1 if nums else 0
+    why["datos"] = nums
+    sens = bool(CLICKBAIT.search(norm(t))) or t.count("!") > 0 or t.count("?") > 1 or \
+        sum(w.isupper() and len(w) > 3 for w in t.split()) > 1
+    pts -= 2 if sens else 0
+    why["sensacionalismo"] = sens
+    good_len = 40 <= len(t) <= 120
+    pts += 1 if good_len else 0
+    why["titular_claro"] = good_len
+    age = (now - item["date"]).total_seconds() / 3600 if item["date"] else 24
+    fresh = max(0.0, 1 - age / 24)
+    pts += 1.5 * fresh
+    pts *= item["weight"]
+    return pts, why
+
+
+def explain(best, why, others):
+    parts = []
+    if why["detalle"] >= 0.6:
+        parts.append("ofrece un resumen más completo")
+    if why["datos"]:
+        parts.append("incluye datos concretos")
+    if why["titular_claro"] and not why["sensacionalismo"]:
+        parts.append("tiene un titular claro y sobrio")
+    if not parts:
+        parts.append("fue la versión mejor valorada según nuestros criterios")
+    txt = f"Elegimos {best['source']} porque " + ", ".join(parts) + "."
+    if others:
+        sens = [o["source"] for o in others if o["_why"]["sensacionalismo"]]
+        if sens:
+            txt += " " + ", ".join(sens) + (" usa" if len(sens) == 1 else " usan") + " un tono más sensacionalista."
+        weak = [o["source"] for o in others if o["_why"]["detalle"] < 0.3]
+        if weak:
+            txt += " " + ", ".join(weak) + " aporta" + ("" if len(weak) == 1 else "n") + " menos detalle."
+    return txt
+
+
+def build_section(items, now, limit):
+    groups = cluster(items)
+    stories = []
+    for g in groups:
+        for it in g:
+            it["_score"], it["_why"] = score(it, now)
+        g.sort(key=lambda x: -x["_score"])
+        best, others = g[0], g[1:]
+        # relevancia: cuántos medios la cubren pesa más que la calidad individual
+        rank = len(g) * 3 + best["_score"]
+        stories.append({"rank": rank, "title": best["title"], "summary": best["summary"], "source": best["source"],
+                        "link": best["link"], "why": explain(best, best["_why"], others),
+                        "covered_by": len(g),
+                        "others": [{"source": o["source"], "title": o["title"], "link": o["link"]} for o in others]})
+    stories.sort(key=lambda s: -s["rank"])
+    for s in stories:
+        del s["rank"]
+    return stories[:limit]
+
+
+def collect(sources, now, hours=30):
+    items, errors = [], []
+    for s in sources:
+        try:
+            got = parse_feed(fetch(s), s)
+        except Exception as e:
+            errors.append(f"{s['name']}: {e}")
+            continue
+        items += [i for i in got if i["date"] is None or now - i["date"] <= timedelta(hours=hours)]
+    return items, errors
+
+
+def main():
+    cfg = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
+    now = datetime.now(timezone.utc)
+    out = {"generated": now.isoformat(), "sections": {}, "errors": []}
+    for name, limit in (("national", 15), ("local", 15)):
+        items, errs = collect(cfg[name], now)
+        out["errors"] += errs
+        out["sections"][name] = build_section(items, now, limit)
+    (ROOT / "docs").mkdir(exist_ok=True)
+    (ROOT / "docs" / "data.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+    for e in out["errors"]:
+        print("AVISO:", e, file=sys.stderr)
+    print({k: len(v) for k, v in out["sections"].items()})
+
+
+if __name__ == "__main__":
+    main()

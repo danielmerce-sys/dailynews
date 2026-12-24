@@ -1,0 +1,24 @@
+{
+ "generated": "2026-12-24T08:00:14.195824+00:00",
+ "errors": [],
+ "sections": {
+  "national": [
+   {
+    "title": "Ejemplo: noticia de muestra",
+    "summary": "Datos reales llegarán con la primera ejecución diaria.",
+    "source": "Muestra",
+    "link": "https://example.com",
+    "why": "Elegimos Muestra porque es un ejemplo.",
+    "covered_by": 2,
+    "others": [
+     {
+      "source": "Otro",
+      "title": "Misma noticia en otro medio",
+      "link": "https://example.com"
+     }
+    ]
+   }
+  ],
+  "local": []
+ }
+}
