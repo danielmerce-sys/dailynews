@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T08:00:40.181636+00:00",
+ "generated": "2026-12-24T08:03:33.014410+00:00",
  "sections": {
   "national": [
    {
@@ -375,7 +375,7 @@
  },
  "errors": [
   "RTVE: HTTP Error 404: Not Found",
-  "El Punt Avui: not well-formed (invalid token): line 24, column 114",
+  "El Punt Avui: not well-formed (invalid token): line 17, column 88",
   "Diari de Mataró: <urlopen error [Errno -2] Name or service not known>",
   "El Maresme: <urlopen error timed out>"
  ]
