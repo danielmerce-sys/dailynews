@@ -21,13 +21,22 @@ article h2 a{color:var(--fg);text-decoration:none}article h2 a:hover{text-decora
 .actions button{border:1px solid var(--line);background:none;color:var(--acc);border-radius:6px;padding:.25rem .6rem;cursor:pointer;font-size:.85rem}
 .panel{margin-top:.6rem;padding:.6rem .8rem;border-left:3px solid var(--acc);background:var(--bg);font-size:.9rem;border-radius:0 6px 6px 0}
 .panel ul{margin:.2rem 0;padding-left:1.1rem}.panel a{color:var(--acc)}
-.sub a{color:var(--acc)}.err{color:var(--mut);font-size:.8rem;margin-top:1rem}
+.sub a{color:var(--acc)}#keyform{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.5rem}#keyform[hidden]{display:none}#keyform input{flex:1;min-width:12rem;padding:.4rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}#keyform button{padding:.4rem .7rem;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}#msg{margin-left:.4rem}.err{color:var(--mut);font-size:.8rem;margin-top:1rem}
 </style>
 </head>
 <body>
 <header>
   <h1>Panel de noticias</h1>
-  <div class="sub"><span id="fecha">Cargando…</span> · <a href="https://github.com/danielmerce-sys/dailynews/actions/workflows/daily.yml" target="_blank" rel="noopener">Actualizar ahora</a> <span title="Pulsa Run workflow y espera 1 minuto">ⓘ</span></div>
+  <div class="sub"><span id="fecha">Cargando…</span> ·
+    <a id="upd" href="https://github.com/danielmerce-sys/dailynews/actions/workflows/daily.yml" target="_blank" rel="noopener">Actualizar ahora</a> ·
+    <a id="cfg" href="#">Clave</a>
+    <span id="msg" role="status"></span></div>
+  <form id="keyform" hidden>
+    <input id="key" type="password" autocomplete="off" placeholder="Pega aquí tu clave de GitHub" aria-label="Clave de GitHub">
+    <button type="submit">Guardar</button>
+    <button type="button" id="del">Borrar clave</button>
+    <div class="sub">La clave se guarda solo en este navegador y solo se envía a api.github.com.</div>
+  </form>
   <nav role="tablist">
     <button role="tab" data-sec="national" aria-selected="true">España</button>
     <button role="tab" data-sec="local" aria-selected="false">Maresme y Barcelona</button>
@@ -70,12 +79,35 @@ document.querySelectorAll('nav button').forEach(b => b.addEventListener('click',
   document.querySelectorAll('nav button').forEach(x => x.setAttribute('aria-selected', x === b));
   render();
 }));
-fetch('data.json').then(r => r.json()).then(d => {
-  data = d;
-  document.getElementById('fecha').textContent = 'Actualizado: ' +
-    new Date(d.generated).toLocaleString('es-ES', {dateStyle: 'full', timeStyle: 'short'});
-  render();
-}).catch(() => document.getElementById('fecha').textContent = 'No se pudieron cargar las noticias.');
+
+const KEY='gh_token', msg=document.getElementById('msg'), upd=document.getElementById('upd'), form=document.getElementById('keyform');
+const say=t=>msg.textContent=t;
+function loadData(){
+  return fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
+    data=d;
+    document.getElementById('fecha').textContent='Actualizado: '+new Date(d.generated).toLocaleString('es-ES',{dateStyle:'full',timeStyle:'short'});
+    render();return d;
+  });
+}
+function syncUpd(){upd.dataset.direct=localStorage.getItem(KEY)?'1':'';}
+document.getElementById('cfg').addEventListener('click',e=>{e.preventDefault();form.hidden=!form.hidden;});
+form.addEventListener('submit',e=>{e.preventDefault();const v=document.getElementById('key').value.trim();
+  if(v){localStorage.setItem(KEY,v);document.getElementById('key').value='';form.hidden=true;syncUpd();say('Clave guardada.');}});
+document.getElementById('del').addEventListener('click',()=>{localStorage.removeItem(KEY);syncUpd();say('Clave borrada.');});
+upd.addEventListener('click',async e=>{
+  const tok=localStorage.getItem(KEY); if(!tok) return; // sin clave: abre GitHub
+  e.preventDefault(); say('Lanzando actualización…');
+  try{
+    const r=await fetch('https://api.github.com/repos/danielmerce-sys/dailynews/actions/workflows/daily.yml/dispatches',
+      {method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:JSON.stringify({ref:'main'})});
+    if(r.status===204){say('Actualizando… se recargará en 90 s.');const before=data.generated;
+      setTimeout(()=>loadData().then(d=>say(d.generated!==before?'Actualizado.':'Aún no está listo; recarga en un minuto.')),90000);}
+    else if(r.status===401||r.status===403||r.status===404){say('La clave no es válida, ha caducado o le falta el permiso Actions (lectura y escritura). Bórrala y crea otra.');}
+    else say('GitHub respondió '+r.status+'.');
+  }catch{say('No se pudo contactar con GitHub.');}
+});
+syncUpd();
+loadData().catch(()=>document.getElementById('fecha').textContent='No se pudieron cargar las noticias.');
 </script>
 </body>
 </html>
