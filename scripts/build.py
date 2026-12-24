@@ -67,8 +67,12 @@ def parse_feed(xml_bytes, source):
             if k in g:
                 date = parse_date(g[k].text)
                 break
+        name = source["name"]
+        if source.get("per_item_source") and "source" in g and g["source"].text:
+            name = clean(g["source"].text)
+            title = re.sub(r"\s+-\s+" + re.escape(name) + r"$", "", title)
         if title and link:
-            items.append({"source": source["name"], "weight": source.get("weight", 1.0), "title": title,
+            items.append({"source": name, "weight": source.get("weight", 1.0), "title": title,
                           "link": link.strip(), "summary": desc[:400], "date": date})
     return items
 

@@ -1,18 +1,68 @@
 {
   "national": [
-    {"name": "El País", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada", "weight": 1.0},
-    {"name": "El Mundo", "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml", "weight": 1.0},
-    {"name": "ABC", "url": "https://www.abc.es/rss/2.0/portada/", "weight": 1.0},
-    {"name": "La Vanguardia", "url": "https://www.lavanguardia.com/rss/home.xml", "weight": 1.0},
-    {"name": "elDiario.es", "url": "https://www.eldiario.es/rss/", "weight": 1.0},
-    {"name": "RTVE", "url": "https://www.rtve.es/api/noticias.rss", "weight": 1.1},
-    {"name": "20minutos", "url": "https://www.20minutos.es/rss/", "weight": 0.9}
+    {
+      "name": "El País",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+      "weight": 1.0
+    },
+    {
+      "name": "El Mundo",
+      "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+      "weight": 1.0
+    },
+    {
+      "name": "ABC",
+      "url": "https://www.abc.es/rss/2.0/portada/",
+      "weight": 1.0
+    },
+    {
+      "name": "La Vanguardia",
+      "url": "https://www.lavanguardia.com/rss/home.xml",
+      "weight": 1.0
+    },
+    {
+      "name": "elDiario.es",
+      "url": "https://www.eldiario.es/rss/",
+      "weight": 1.0
+    },
+    {
+      "name": "20minutos",
+      "url": "https://www.20minutos.es/rss/",
+      "weight": 0.9
+    },
+    {
+      "name": "RTVE",
+      "url": "https://api2.rtve.es/rss/temas_noticias.xml",
+      "weight": 1.1
+    }
   ],
   "local": [
-    {"name": "La Vanguardia Barcelona", "url": "https://www.lavanguardia.com/rss/local/barcelona.xml", "weight": 1.0},
-    {"name": "El Punt Avui", "url": "https://www.elpuntavui.cat/rss", "weight": 1.0},
-    {"name": "Diari de Mataró", "url": "https://www.diarimaresme.cat/feed", "weight": 1.0},
-    {"name": "Betevé", "url": "https://beteve.cat/feed/", "weight": 1.0},
-    {"name": "El Maresme", "url": "https://www.elmaresme.es/feed/", "weight": 1.0}
+    {
+      "name": "La Vanguardia Barcelona",
+      "url": "https://www.lavanguardia.com/rss/local/barcelona.xml",
+      "weight": 1.0
+    },
+    {
+      "name": "Betevé",
+      "url": "https://beteve.cat/feed/",
+      "weight": 1.0
+    },
+    {
+      "name": "Ara",
+      "url": "https://www.ara.cat/rss/",
+      "weight": 1.0
+    },
+    {
+      "name": "Maresme (Google Noticias)",
+      "url": "https://news.google.com/rss/search?q=Maresme+when:1d&hl=es&gl=ES&ceid=ES:es",
+      "weight": 1.0,
+      "per_item_source": true
+    },
+    {
+      "name": "Barcelona (Google Noticias)",
+      "url": "https://news.google.com/rss/search?q=Barcelona+when:1d&hl=es&gl=ES&ceid=ES:es",
+      "weight": 1.0,
+      "per_item_source": true
+    }
   ]
 }
