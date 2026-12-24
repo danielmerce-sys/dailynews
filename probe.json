@@ -1,0 +1,2087 @@
+[
+ {
+  "section": "I",
+  "name": "BBC Mundo",
+  "tests": [
+   {
+    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+    "items": 34,
+    "dated": 34,
+    "recent": 12,
+    "newest": "2026-12-24T04:43:24+00:00",
+    "summary": 164,
+    "sample": [
+     "Qué es la Cámara de los Lores y por qué el gobierno de Reino Unido quiere abolirla tras casi 7 siglos de historia",
+     "La nueva represa para salvar el Canal de Panamá que desplazará a cientos de familias",
+     "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
+     "Mapocho verde: cuáles son los posibles efectos para la salud de los metales tóxicos vertidos en el principal río de Santiago de Chile"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "DW Español",
+  "tests": [
+   {
+    "url": "https://rss.dw.com/xml/rss-es-all",
+    "error": "XML: syntax error: line 1, column 0",
+    "head": "Error: no feed by that name."
+   },
+   {
+    "url": "https://rss.dw.com/rdf/rss-sp-all",
+    "items": 19,
+    "dated": 19,
+    "recent": 12,
+    "newest": "2026-12-24T05:17:00+00:00",
+    "summary": 180,
+    "sample": [
+     "Estados Unidos revoca o deniega visas a 20 políticos en Guatemala",
+     "Australia desconecta servicios por temor a ciberataques en las fiestas",
+     "Ucrania y Rusia inician la tregua navideña tras bombardeos rusos",
+     "Juez frena plan de Trump para deportar unos 4.400 refugiados somalíes"
+    ]
+   },
+   {
+    "url": "https://rss.dw.com/rdf/rss-sp-top",
+    "items": 23,
+    "dated": 23,
+    "recent": 14,
+    "newest": "2026-12-24T05:17:00+00:00",
+    "summary": 168,
+    "sample": [
+     "Ucrania y Rusia inician la tregua navideña tras bombardeos rusos",
+     "Un bombardeo ruso incendia sede de la Cruz Roja en Kiev",
+     "Tregua de Navidad en Ucrania: un respiro breve con expectativas bajas",
+     "Estados Unidos revoca o deniega visas a 20 políticos en Guatemala"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "France 24",
+  "tests": [
+   {
+    "url": "https://www.france24.com/es/rss",
+    "items": 24,
+    "dated": 24,
+    "recent": 24,
+    "newest": "2026-12-24T02:01:38+00:00",
+    "summary": 344,
+    "sample": [
+     "Anglo American, la minera que encara la Justicia y la ira en Chile por el desastre ambiental de Mapocho",
+     "El Niño golpea América Latina: graves inundaciones en Paraguay y ley de alivio financiero en Ecuador",
+     "Trump amenaza a Cuba por ser un “Estado fallido”: ¿realmente lo es?",
+     "Una guyanesa hace historia: Catherine Pollard liderará la ONU de forma interina"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "Euronews",
+  "tests": [
+   {
+    "url": "https://es.euronews.com/rss",
+    "items": 50,
+    "dated": 50,
+    "recent": 50,
+    "newest": "2026-12-24T08:47:28+01:00",
+    "summary": 199,
+    "sample": [
+     "Meliá abrirá su primer resort en La Gomera, en las islas Canarias",
+     "EssilorLuxottica compra la canadiense New Look Vision Group y suma 500 ópticas en Norteamérica",
+     "El cantante y actor alemán Frank Zander invita a 2.500 personas sin hogar a su cena de Navidad en Berlín",
+     "¿Cómo está blindando Europa su industria de Defensa frente al sabotaje ruso?"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "El País Internacional",
+  "tests": [
+   {
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+    "items": 23,
+    "dated": 23,
+    "recent": 13,
+    "newest": "2026-12-24T04:30:01+00:00",
+    "summary": 139,
+    "sample": [
+     "La creciente amenaza rusa plantea a Polonia el dilema de cómo responder",
+     "Explosión en la fábrica de TNT en Serbia: qué se sabe hasta ahora",
+     "Gabriel Romanelli, párroco de Gaza: “No hay horizonte de esperanza en Gaza”",
+     "Delirio trumpista en Doral, naufragio en Washington"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "El Mundo Internacional",
+  "tests": [
+   {
+    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/internacional.xml",
+    "items": 52,
+    "dated": 52,
+    "recent": 12,
+    "newest": "2026-12-24T08:48:28+01:00",
+    "summary": 164,
+    "sample": [
+     "Diplomacia",
+     "Europa",
+     "Internacional",
+     "Europa"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "La Vanguardia Internacional",
+  "tests": [
+   {
+    "url": "https://www.lavanguardia.com/rss/internacional.xml",
+    "items": 100,
+    "dated": 100,
+    "recent": 22,
+    "newest": "2026-12-24T09:06:57+01:00",
+    "summary": 115,
+    "sample": [
+     "SpaceX admite que limitó Starlink en Ucrania y debilitó sus defensas aéreas ante ataques rusos",
+     "Rescatados con vida 26 mineros en un yacimiento inundado en Bolivia",
+     "La deriva oriental de la UE",
+     "Corleone planta cara al turismo de la mafia"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "ABC Internacional",
+  "tests": [
+   {
+    "url": "https://www.abc.es/rss/2.0/internacional/",
+    "items": 25,
+    "dated": 25,
+    "recent": 8,
+    "newest": "2026-12-24T01:12:28+01:00",
+    "summary": 400,
+    "sample": [
+     "La UE intenta restablecer sus lazos con Israel sin romper sus consensos internos",
+     "EE.UU. y China prorrogan seis meses la tregua arancelaria",
+     "Rusia mata al menos a 14 personas en Ucrania horas antes del comienzo de la tregua navideña",
+     "Polonia reduce las entradas ilegales desde Bielorrusia de 39.000 en 2021 a menos de 500"
+    ]
+   },
+   {
+    "url": "https://www.abc.es/rss/feeds/abc_Internacional.xml",
+    "items": 20,
+    "dated": 20,
+    "recent": 7,
+    "newest": "2026-12-24T01:11:07+01:00",
+    "summary": 400,
+    "sample": [
+     "La UE intenta restablecer sus lazos con Israel sin romper sus consensos internos",
+     "EE.UU. y China prorrogan seis meses la tregua arancelaria",
+     "Polonia reduce las entradas ilegales desde Bielorrusia de 39.000 en 2021 a menos de 500",
+     "El presidente de Portugal promulga los presupuestos, pero sigue sin cerrar la crisis política"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "El Confidencial Mundo",
+  "tests": [
+   {
+    "url": "https://rss.elconfidencial.com/mundo/",
+    "items": 15,
+    "dated": 15,
+    "recent": 11,
+    "newest": "2026-12-24T07:57:00+01:00",
+    "summary": 180,
+    "sample": [
+     "Rusia denuncia un ataque ucraniano contra la región de Rostov justo antes de la tregua",
+     "Aumenta a 54 el número de muertos y a 60 los desaparecidos tras un alud en los Andes peruanos",
+     "Navidad en el exilio: \"El camino que lleva a Belén está lleno de 'checkpoints'\"",
+     "Estados Unidos y China acuerdan extender seis meses la tregua comercial"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "Europa Press Internacional",
+  "tests": [
+   {
+    "url": "https://www.europapress.es/rss/rss.aspx?ch=00069",
+    "items": 10,
+    "dated": 10,
+    "recent": 9,
+    "newest": "2026-12-23T22:34:31+00:00",
+    "summary": 264,
+    "sample": [
+     "Catherine Pollard jura su cargo como primera secretaria general en funciones en la historia de la ONU",
+     "El líder golpista de Birmania anuncia un alto el fuego temporal por la Navidad",
+     "Rusia anuncia el comienzo de la primera tregua de estas Navidades en Ucrania",
+     "Mueren 13 personas por un nuevo \"ataque masivo\" lanzado por el Ejército de Rusia contra Ucrania"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "elDiario.es Internacional",
+  "tests": [
+   {
+    "url": "https://www.eldiario.es/rss/internacional/",
+    "items": 24,
+    "dated": 24,
+    "recent": 9,
+    "newest": "2026-12-23T21:31:21+00:00",
+    "summary": 400,
+    "sample": [
+     "Estados Unidos y China acuerdan extender seis meses la tregua comercial",
+     "Entra en vigor la primera de las tres treguas navideñas entre Rusia y Ucrania",
+     "La vida en Cuba, amenazada y estrangulada por EEUU: \"La gente está agotada, sobreviviendo día a día\"",
+     "La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard"
+    ]
+   },
+   {
+    "url": "https://www.eldiario.es/rss/internacional",
+    "items": 24,
+    "dated": 24,
+    "recent": 9,
+    "newest": "2026-12-23T21:31:21+00:00",
+    "summary": 400,
+    "sample": [
+     "Estados Unidos y China acuerdan extender seis meses la tregua comercial",
+     "Entra en vigor la primera de las tres treguas navideñas entre Rusia y Ucrania",
+     "La vida en Cuba, amenazada y estrangulada por EEUU: \"La gente está agotada, sobreviviendo día a día\"",
+     "La Asamblea de la ONU nombra secretaria general interina a Catherine Pollard"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "Noticias ONU",
+  "tests": [
+   {
+    "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
+    "error": "XML: not well-formed (invalid token): line 1, column 0",
+    "head": "\u001f�\b\u0000\u0000\u0000\u0000\u0000\u0004\u0003�Mo\u001bW����\u00155\u0006�7#�\u001f���V<P$�v��\u0018q܍A�a\\�%��b\u0015S�R,����,z3@\u0016^\f�\u000bf�ҿd���[$%�\u000e3\"\u0004y�F:\u0011���u랷�y�{N\u001d�ۻA\u001a]�E�����ڛ"
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "I",
+  "name": "CNN en Español",
+  "tests": [
+   {
+    "url": "https://cnnespanol.cnn.com/feed/",
+    "error": "HTTPError: HTTP Error 404: OK"
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "I",
+  "name": "Infobae",
+  "tests": [
+   {
+    "url": "https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml",
+    "items": 100,
+    "dated": 100,
+    "recent": 100,
+    "newest": "2026-12-24T08:01:22+00:00",
+    "summary": 239,
+    "sample": [
+     "La familia del pediatra gazatí Abu Safiya pide su liberación tras 2 años preso sin cargos",
+     "Brasil subraya que las maniobras de EEUU cerca de Cuba son \"una amenaza más para la paz y la seguridad\"",
+     "China amenaza con represalias por la ley de chips pese a prorrogar la tregua con EE. UU.",
+     "Rauw Alejandro estalla tras anunciar que ha sido padre y pide que dejen de inventar: \"Una vida privada es más bonita\""
+    ]
+   },
+   {
+    "url": "https://www.infobae.com/feeds/rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "RFI Español",
+  "tests": [
+   {
+    "url": "https://www.rfi.fr/es/rss",
+    "items": 22,
+    "dated": 22,
+    "recent": 10,
+    "newest": "2026-12-23T16:03:09+00:00",
+    "summary": 332,
+    "sample": [
+     "Rafael Correa a RFI: “Cuando se derrumbe este mamotreto, regresaré al país y podría ser asambleísta o vicepresidente\"",
+     "\"De todo corazón, prefiero que me maten de un tiro a morir de hambre\", testimonio desde Cuba a RFI",
+     "Argentina prohíbe juguetes chinos por riesgos para la salud infantil",
+     "Estados Unidos realiza ejercicios militares cerca de Cuba en medio de una creciente tensión"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "Swissinfo",
+  "tests": [
+   {
+    "url": "https://www.swissinfo.ch/spa/feed/",
+    "error": "HTTPError: HTTP Error 410: Gone"
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "I",
+  "name": "Voz de América",
+  "tests": [
+   {
+    "url": "https://www.vozdeamerica.com/api/",
+    "items": 20,
+    "dated": 20,
+    "recent": 0,
+    "newest": "2025-03-31T17:00:00-04:00",
+    "summary": 88,
+    "sample": [
+     "El Mundo al Día (Radio)",
+     "El Mundo al Día (Radio)",
+     "Foro",
+     "Foro (Radio)"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "El Orden Mundial",
+  "tests": [
+   {
+    "url": "https://elordenmundial.com/feed/",
+    "items": 10,
+    "dated": 10,
+    "recent": 0,
+    "newest": "2026-12-22T12:14:29+00:00",
+    "summary": 205,
+    "sample": [
+     "Un ‘apartheid’ de género. Así han acabado los talibanes con los derechos de las mujeres en Afganistán",
+     "Una ONU sin cabeza para un mundo incierto",
+     "Por qué el modelo Bukele no funcionará en Haití",
+     "¿Va Estados Unidos a atacar Cuba? Podría ocurrir de aquí a Año Nuevo"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "New York Times ES",
+  "tests": [
+   {
+    "url": "https://www.nytimes.com/es/rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://rss.nytimes.com/services/xml/rss/nyt/es.xml",
+    "items": 63,
+    "dated": 63,
+    "recent": 15,
+    "newest": "2026-12-24T06:00:11+00:00",
+    "summary": 150,
+    "sample": [
+     "EE. UU. revoca las visas de algunos políticos de Guatemala",
+     "El uso de la fuerza policial contra estudiantes aumenta en las escuelas de Houston",
+     "Así es cómo EE. UU. ejerce el control sobre Venezuela",
+     "¿Quién es el posible nuevo líder de Cuba?"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "Global Voices",
+  "tests": [
+   {
+    "url": "https://es.globalvoices.org/feed/",
+    "items": 10,
+    "dated": 10,
+    "recent": 2,
+    "newest": "2026-12-24T06:00:23+00:00",
+    "summary": 210,
+    "sample": [
+     "En Kirguistán, reuniones públicas con el presidente se convierten en una búsqueda de justicia",
+     "Pese a avances, reconocimiento a sobrevivientes de violencia sexual durante la guerra en Bosnia sigue desigual",
+     "Sector de alimentos ultraprocesados recurre al juzgado para retrasar políticas de salud pública en Brasil",
+     "Proyecto comunitario capacita a mujeres para que se conviertan en asistentes legales comunitarias en Brasil"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "The Guardian",
+  "tests": [
+   {
+    "url": "https://www.theguardian.com/world/rss",
+    "items": 45,
+    "dated": 45,
+    "recent": 36,
+    "newest": "2026-12-24T07:55:50+00:00",
+    "summary": 400,
+    "sample": [
+     "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+     "A 3.7bn-year-old continental core in Botswana is rewriting plate tectonics",
+     "US homeland security orders Somali refugees to leave country or be deported",
+     "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "BBC World",
+  "tests": [
+   {
+    "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "items": 29,
+    "dated": 29,
+    "recent": 22,
+    "newest": "2026-12-24T07:48:00+00:00",
+    "summary": 116,
+    "sample": [
+     "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
+     "US and China agree to extend trade truce by six months",
+     "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "Severe weather sweeps across US on busiest travel day before Christmas"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "I",
+  "name": "Al Jazeera",
+  "tests": [
+   {
+    "url": "https://www.aljazeera.com/xml/rss/all.xml",
+    "items": 25,
+    "dated": 25,
+    "recent": 25,
+    "newest": "2026-12-24T07:41:07+00:00",
+    "summary": 104,
+    "sample": [
+     "Bomb kills at least 10 people at funeral ceremony in northwestern Pakistan",
+     "‘It wasn’t easy’: The Rohingya who went to ICJ to win rare genocide ruling",
+     "Malaysia king orders ministers who resigned to stay on amid political row",
+     "Chilean police clash with protestors over copper mine spill"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "El País",
+  "tests": [
+   {
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada",
+    "items": 144,
+    "dated": 144,
+    "recent": 110,
+    "newest": "2026-12-24T06:47:07+00:00",
+    "summary": 168,
+    "sample": [
+     "PP y Vox abren su primer frente en el Congreso: el uso de las lenguas cooficiales",
+     "El 75% de los países del mundo permite que se hable más de una lengua oficial en el Parlamento",
+     "Defender el plurilingüismo, defender España",
+     "Cuando Feijóo criticaba a Álvarez de Toledo por “perder los papeles” y ella le afeaba sus “gallegadas”"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "El Mundo",
+  "tests": [
+   {
+    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml",
+    "items": 26,
+    "dated": 26,
+    "recent": 26,
+    "newest": "2026-12-24T08:32:30+01:00",
+    "summary": 145,
+    "sample": [
+     "Política",
+     "Política",
+     "Política",
+     "Historias"
+    ]
+   },
+   {
+    "url": "https://e00-elmundo.uecdn.es/rss/portada.xml",
+    "items": 26,
+    "dated": 26,
+    "recent": 26,
+    "newest": "2026-12-24T08:32:30+01:00",
+    "summary": 145,
+    "sample": [
+     "Política",
+     "Política",
+     "Política",
+     "Historias"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "El Mundo España",
+  "tests": [
+   {
+    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/espana.xml",
+    "items": 54,
+    "dated": 54,
+    "recent": 34,
+    "newest": "2026-12-23T23:59:51+01:00",
+    "summary": 140,
+    "sample": [
+     "Política",
+     "El último escaño",
+     "Monarquía",
+     "España"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "ABC",
+  "tests": [
+   {
+    "url": "https://www.abc.es/rss/2.0/portada/",
+    "items": 25,
+    "dated": 25,
+    "recent": 25,
+    "newest": "2026-12-24T08:54:01+01:00",
+    "summary": 384,
+    "sample": [
+     "Comprueba el documento con todos los premios",
+     "Cristina Pedroche, ¿embarazada de nuevo?",
+     "Vicente Vallés, 63 años: «Tenemos la costumbre de hacer dos viajes fuera de España. Uno en verano y otro en Navidad»",
+     "Raphael: «Desayuno un yogur o una porción de leche desnatada con cereales y una tostada»"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "ABC España",
+  "tests": [
+   {
+    "url": "https://www.abc.es/rss/2.0/espana/",
+    "items": 25,
+    "dated": 25,
+    "recent": 25,
+    "newest": "2026-12-24T08:47:05+01:00",
+    "summary": 400,
+    "sample": [
+     "Hay nuevo 'sheriff' y se llama Cayetana",
+     "Carlos Velázquez felicita la Navidad y apela a constuir entre todos «la mejor ciudad para vivir»",
+     "La red de tranvías y metros de Andalucía se duplica con una inversión de 1.975 millones",
+     "Cinco startups que abanderan el salto en Córdoba desde el taller a la vanguardia de la inteligencia artificial"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "La Vanguardia",
+  "tests": [
+   {
+    "url": "https://www.lavanguardia.com/rss/home.xml",
+    "items": 137,
+    "dated": 137,
+    "recent": 123,
+    "newest": "2026-12-24T08:30:00+01:00",
+    "summary": 123,
+    "sample": [
+     "Las negociaciones PP y Vox: posible investidura la semana del 11 de enero",
+     "El Rey convoca la ronda de consultas con los partidos para proponer un candidato a presidente del Gobierno",
+     "Álvarez de Toledo reivindica el español y promete reformar el reglamento del Congreso",
+     "Viva España, muera el ruido"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "elDiario.es",
+  "tests": [
+   {
+    "url": "https://www.eldiario.es/rss/",
+    "items": 96,
+    "dated": 96,
+    "recent": 78,
+    "newest": "2026-12-24T08:00:37+00:00",
+    "summary": 397,
+    "sample": [
+     "PP y Vox prometen una reforma en profundidad del Congreso y ponen en la diana las lenguas cooficiales",
+     "Felipe VI convoca la ronda de consultas para la investidura el 28 y 29 de diciembre sin un acuerdo por ahora entre PP y Vox",
+     "Una marquesa en el estrado",
+     "Álvarez de Toledo cesa al letrado mayor del Congreso y lo releva por la candidata del PP de Ayuso al Constitucional"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "20minutos",
+  "tests": [
+   {
+    "url": "https://www.20minutos.es/rss/",
+    "final": "https://www.20minutos.es/rss",
+    "items": 190,
+    "dated": 190,
+    "recent": 150,
+    "newest": "2026-12-24T08:08:32+01:00",
+    "summary": 147,
+    "sample": [
+     "El PP admite que no sabe si Vox entrará en el Gobierno tras tantearle sin éxito y aleja el pacto hasta después de Reyes",
+     "El Rey abrirá el lunes la ronda de consultas para la investidura con la ausencia de ERC, Bildu, Junts, BNG y Adelante Andalucía",
+     "Escándalo en el Congreso: el español es la lengua común",
+     "Cuánto cobrarán los diputados por formar parte de la Mesa del Congreso: el 'extra' para la presidenta, vicepresidentes y secretarios"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "RTVE",
+  "tests": [
+   {
+    "url": "https://api2.rtve.es/rss/temas_noticias.xml",
+    "items": 40,
+    "dated": 40,
+    "recent": 0,
+    "newest": "2022-06-10T01:05:00+02:00",
+    "summary": 224,
+    "sample": [
+     "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
+     "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
+     "Estados Unidos avisa a Irán de que sus actos hacen peligrar la vuelta al acuerdo nuclear",
+     "La NASA crea un equipo para el estudio de Fenómenos Aéreos no Identificados"
+    ]
+   },
+   {
+    "url": "https://www.rtve.es/rss/temas_noticias.xml",
+    "final": "https://api2.rtve.es/rss/temas_noticias.xml",
+    "items": 40,
+    "dated": 40,
+    "recent": 0,
+    "newest": "2022-06-10T01:05:00+02:00",
+    "summary": 224,
+    "sample": [
+     "Tres muertos y tres heridos en un nuevo tiroteo masivo en Estados Unidos",
+     "Ucrania - Rusia, última hora de la guerra | Zelenski anuncia nuevas sanciones contra Putin y sus principales aliados en el Kremlin",
+     "Estados Unidos avisa a Irán de que sus actos hacen peligrar la vuelta al acuerdo nuclear",
+     "La NASA crea un equipo para el estudio de Fenómenos Aéreos no Identificados"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "Europa Press",
+  "tests": [
+   {
+    "url": "https://www.europapress.es/rss/rss.aspx",
+    "items": 10,
+    "dated": 10,
+    "recent": 10,
+    "newest": "2026-12-23T21:18:58+00:00",
+    "summary": 273,
+    "sample": [
+     "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
+     "Álvarez de Toledo busca regenerar el Congreso ejerciendo con \"independencia\" y con el español como \"lengua común\"",
+     "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
+     "¿Quiénes son los 350 diputados del nuevo Congreso? Consulta el buscador por provincias y partidos"
+    ]
+   },
+   {
+    "url": "https://www.europapress.es/rss/rss.aspx?ch=00066",
+    "items": 10,
+    "dated": 10,
+    "recent": 10,
+    "newest": "2026-12-23T19:21:33+00:00",
+    "summary": 294,
+    "sample": [
+     "Álvarez de Toledo busca regenerar el Congreso ejerciendo con \"independencia\" y con el español como \"lengua común\"",
+     "Pepa Millán, Francina Armengol, Rafael Simancas y Jaime de Olano, nuevos vicepresidentes del Congreso",
+     "Felipe VI cita a los partidos el 28 y 29 de diciembre para sondear los apoyos a Feijóo para su investidura",
+     "¿Quiénes son los 350 diputados del nuevo Congreso? Consulta el buscador por provincias y partidos"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "El Confidencial",
+  "tests": [
+   {
+    "url": "https://rss.elconfidencial.com/espana/",
+    "items": 14,
+    "dated": 14,
+    "recent": 8,
+    "newest": "2026-12-24T09:05:00+01:00",
+    "summary": 180,
+    "sample": [
+     "Afectado por inhalación de humo tras incendiarse una vivienda de Puebla de Don Rodrigo a causa de un brasero",
+     "El IGN registra un terremoto de magnitud 2,1 al sureste de Tenerife en plena madrugada de Nochebuena",
+     "Herido un menor de 13 años con un machete en una pierna en Seseña Nuevo (Toledo)",
+     "Discurso de Navidad del Rey: horario y dónde ver por TV en directo el mensaje de Felipe VI"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "El Español",
+  "tests": [
+   {
+    "url": "https://www.elespanol.com/rss",
+    "final": "https://www.elespanol.com/rss/",
+    "items": 30,
+    "dated": 30,
+    "recent": 28,
+    "newest": "2026-12-24T05:00:00+01:00",
+    "summary": 285,
+    "sample": [
+     "EuropaPress_8048530_presidente_vox_santiago_abascal_nueva_presidenta_congreso_cayetana_alvarez.jpg",
+     "67426d49c135203210baeeb98071d0d6268ea4f8w.jpg",
+     "galindo-ep.jpg",
+     "Francina Armengol y Rebeca Torró, este miércoles en el Congreso."
+    ]
+   },
+   {
+    "url": "https://www.elespanol.com/rss/",
+    "items": 30,
+    "dated": 30,
+    "recent": 28,
+    "newest": "2026-12-24T05:00:00+01:00",
+    "summary": 285,
+    "sample": [
+     "EuropaPress_8048530_presidente_vox_santiago_abascal_nueva_presidenta_congreso_cayetana_alvarez.jpg",
+     "67426d49c135203210baeeb98071d0d6268ea4f8w.jpg",
+     "galindo-ep.jpg",
+     "Francina Armengol y Rebeca Torró, este miércoles en el Congreso."
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "La Razón",
+  "tests": [
+   {
+    "url": "https://www.larazon.es/rss/portada.xml",
+    "error": "HTTPError: HTTP Error 503: Service Unavailable"
+   },
+   {
+    "url": "https://www.larazon.es/?outputType=xml",
+    "items": 173,
+    "dated": 173,
+    "recent": 147,
+    "newest": "2026-12-24T09:11:33+01:00",
+    "summary": 131,
+    "sample": [
+     "Investigan el hallazgo de una mandíbula en el cauce del río Guadalhorce en Málaga",
+     "Los grandes tenedores compran un 40% menos de pisos en Cataluña con el ITP al 20% y los jóvenes, un 29% más",
+     "La Guardia Civil recupera unas 200 garrafas de combustible en una playa de Almería",
+     "Así será la cubierta de cristal en la Ronda de Dalt frente a la Vall d'Hebron: las obras empezarán en 2027"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "Público",
+  "tests": [
+   {
+    "url": "https://www.publico.es/rss/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.publico.es/rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "infoLibre",
+  "tests": [
+   {
+    "url": "https://www.infolibre.es/rss/",
+    "items": 49,
+    "dated": 49,
+    "recent": 28,
+    "newest": "2026-12-24T05:01:33+00:00",
+    "summary": 378,
+    "sample": [
+     "El juez del ‘caso Plus Ultra’ desvela maniobras de Anticorrupción para quitarle el sumario",
+     "El Poder Judicial ya da por hecha la reforma de PP y Vox que volverá a imponer el 'rodillo' conservador",
+     "Abascal administra los tiempos de la negociación ante la urgencia de Feijóo por llegar al poder",
+     "Ignacio González o el caso del tonto que benefició a su familia sin enterarse"
+    ]
+   },
+   {
+    "url": "https://www.infolibre.es/rss",
+    "items": 49,
+    "dated": 49,
+    "recent": 28,
+    "newest": "2026-12-24T05:01:33+00:00",
+    "summary": 378,
+    "sample": [
+     "El juez del ‘caso Plus Ultra’ desvela maniobras de Anticorrupción para quitarle el sumario",
+     "El Poder Judicial ya da por hecha la reforma de PP y Vox que volverá a imponer el 'rodillo' conservador",
+     "Abascal administra los tiempos de la negociación ante la urgencia de Feijóo por llegar al poder",
+     "Ignacio González o el caso del tonto que benefició a su familia sin enterarse"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "HuffPost",
+  "tests": [
+   {
+    "url": "https://www.huffingtonpost.es/feeds/index.xml",
+    "items": 61,
+    "dated": 61,
+    "recent": 61,
+    "newest": "2026-12-24T09:00:00+01:00",
+    "summary": 306,
+    "sample": [
+     "La recomendación de la semana de Mariola Cubells: 'De puntillas'",
+     "El joven diputado de ERC que fue en chándal al Congreso da la réplica perfecta a quien usa la IA para trajearlo",
+     "Silvia Intxaurrondo revela cómo ella aprendió euskera ante la polémica con las lenguas cooficiales y da una lección: \"Tiene que quedarles claro a ustedes\"",
+     "Detenidos en Brasil dos sospechosos de planear \"actos extremistas\" ante la inauguración del mandato de Lula"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "El Independiente",
+  "tests": [
+   {
+    "url": "https://www.elindependiente.com/feed/",
+    "items": 50,
+    "dated": 50,
+    "recent": 50,
+    "newest": "2026-12-24T07:11:18+00:00",
+    "summary": 125,
+    "sample": [
+     "Hay zapatillas que presumen de suela gruesa y luego están las SAGUARO, planas, ligeras y rebajadas en Amazon",
+     "Las 10 mejores ofertas de hoy (24 de diciembre) en Amazon: hasta un -54% en adidas, Blink, Under Armour y más",
+     "Sueños de libertad, avance semanal del lunes 28 de diciembre al viernes 1 de enero",
+     "Llevas años fregando el pasillo a las diez de la noche y el Xiaomi Robot Vacuum H50 lo hace por poco más de 300 euros"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "The Objective",
+  "tests": [
+   {
+    "url": "https://theobjective.com/feed/",
+    "items": 20,
+    "dated": 20,
+    "recent": 20,
+    "newest": "2026-12-24T07:47:28+00:00",
+    "summary": 146,
+    "sample": [
+     "Aena prevé operar cerca de 4.900 vuelos en Nochebuena",
+     "El temporal remite y deja a Menorca en alerta naranja por olas de hasta nueve metros",
+     "Julio García Gómez, experto en comunicación: «El mensaje de Navidad del Rey necesita dejar atrás el teleprompter»",
+     "El Supremo avala que un torero desahucie a los hijos de su antiguo mozo de espadas"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "El Debate",
+  "tests": [
+   {
+    "url": "https://www.eldebate.com/rss/home.xml",
+    "items": 123,
+    "dated": 123,
+    "recent": 112,
+    "newest": "2026-12-24T08:57:33+01:00",
+    "summary": 0,
+    "sample": [
+     "Tres semanas para la investidura de Feijóo y el nuevo Gobierno",
+     "El Gobierno aprueba cinco años después y en su penúltimo Consejo de Ministros 16 millones para reconstruir tras el volcán",
+     "Más del 43 % de los españoles prefiere que Abascal se quede fuera del Gobierno y lidere Vox desde el Congreso",
+     "Álvarez de Toledo fulmina al letrado mayor del Congreso que avaló la tramitación de la amnistía"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "Libertad Digital",
+  "tests": [
+   {
+    "url": "https://feeds2.feedburner.com/libertaddigital/portada",
+    "items": 169,
+    "dated": 169,
+    "recent": 88,
+    "newest": "2026-12-24T07:35:15+01:00",
+    "summary": 135,
+    "sample": [
+     "Marlaska presiona a Perelló para entrar en el Gabinete de la Sala del Supremo que decidiría la imputación de Sánchez",
+     "El tándem Álvarez de Toledo-Pepa Millán lidiará en el Congreso con una izquierda en rebeldía",
+     "El hombre por el que Bono medió ante Koldo avaló con dos sociedades sus dos grandes proyectos renovables en Dominicana",
+     "El PSOE revalida sus alianzas con ERC y el PNV para ganar fuerza en su oposición a la derecha"
+    ]
+   },
+   {
+    "url": "http://rss.libertaddigital.com/libertaddigital/portada",
+    "items": 169,
+    "dated": 169,
+    "recent": 88,
+    "newest": "2026-12-24T07:35:15+01:00",
+    "summary": 135,
+    "sample": [
+     "Marlaska presiona a Perelló para entrar en el Gabinete de la Sala del Supremo que decidiría la imputación de Sánchez",
+     "El tándem Álvarez de Toledo-Pepa Millán lidiará en el Congreso con una izquierda en rebeldía",
+     "El hombre por el que Bono medió ante Koldo avaló con dos sociedades sus dos grandes proyectos renovables en Dominicana",
+     "El PSOE revalida sus alianzas con ERC y el PNV para ganar fuerza en su oposición a la derecha"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "Vozpópuli",
+  "tests": [
+   {
+    "url": "https://www.vozpopuli.com/rss/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.vozpopuli.com/feed/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.vozpopuli.com/portada.xml",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "Newtral",
+  "tests": [
+   {
+    "url": "https://www.newtral.es/feed/",
+    "items": 10,
+    "dated": 10,
+    "recent": 10,
+    "newest": "2026-12-24T05:00:00+00:00",
+    "summary": 139,
+    "sample": [
+     "Así funcionan las comisiones permanentes del Congreso: los grupos tienen 10 días para configurarlas",
+     "El complicado origen astronómico de la Estrella de Belén: la teoría más consistente (y menos científica) es “que fuera un ovni”",
+     "De los 215.000 euros de Cayetana Álvarez de Toledo a los 110.000 de Pepa Millán: cuánto cobran los nuevos miembros de la Mesa del Congreso",
+     "Este vídeo de viajeros siendo desinfectados al bajar de un avión es de 2020 y no se grabó en China"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "Maldita.es",
+  "tests": [
+   {
+    "url": "https://maldita.es/feed/",
+    "final": "https://maldita.es/feed",
+    "items": 50,
+    "dated": 50,
+    "recent": 16,
+    "newest": "2026-12-23T17:40:29+01:00",
+    "summary": 331,
+    "sample": [
+     "El fiscal europeo que “investiga a Vox” y el “registro” de la sede del partido: preguntas y respuestas",
+     "El sello ovalado en los envases de carne indica el último establecimiento por el que pasó la carne, que no siempre coincide con la provincia donde se ha criado",
+     "Ardores y gases: cómo prevenir y tratar los síntomas de una digestión pesada",
+     "Qué sabemos sobre este vídeo de la policía británica movilizándose para, supuestamente, buscar al responsable de colocar una bandera de Reino Unido en una “zona musulmana”"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "Cadena SER",
+  "tests": [
+   {
+    "url": "https://cadenaser.com/rss/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://cadenaser.com/arc/outboundfeeds/rss/?outputType=xml",
+    "items": 100,
+    "dated": 100,
+    "recent": 97,
+    "newest": "2026-12-24T08:04:15+00:00",
+    "summary": 143,
+    "sample": [
+     "La Junta confía en que las obras del Alcaraz Space Lab puedan comenzar \"en dos o tres años\"",
+     "Dónde y cómo disfrutar en el norte de Madrid de la Nochebuena y prepararse para Nochevieja",
+     "Arrecife ya tiene aprobado su nuevo Plan General 14 años después",
+     "Irunbus activa horarios especiales para Nochebuena, Navidad, Nochevieja y Año Nuevo"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "COPE",
+  "tests": [
+   {
+    "url": "https://www.cope.es/rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.cope.es/api/es/news/rss.xml",
+    "items": 20,
+    "dated": 20,
+    "recent": 20,
+    "newest": "2026-12-24T09:06:48+01:00",
+    "summary": 400,
+    "sample": [
+     "Lorca Planes anima a vivir la Navidad desde la caridad y con deseos de paz",
+     "Un estudio revela que cuatro de cada diez mayores en Palencia sufre soledad no deseada",
+     "El obispo de Córdoba marca el rumbo de la diócesis: evangelización, formación y cercanía social",
+     "Cataluña actualiza su mapa de inundaciones: 11 nuevos tramos en riesgo y 300.000 personas más en peligro"
+    ]
+   },
+   {
+    "url": "https://www.cope.es/api/es/videos/rss.xml",
+    "items": 20,
+    "dated": 20,
+    "recent": 1,
+    "newest": "2026-12-23T18:08:36+01:00",
+    "summary": 0,
+    "sample": [
+     "El Cascabel, 22 de diciembre de 2026",
+     "\"Ojo, queda un Consejo de Ministros, me echo a temblar, no se les vaya a ocurrir a alguno de que Ábalos y Koldo siguen en la cárcel\"",
+     "El Cascabel, 21 de diciembre de 2026",
+     "'Ecclesia al día' del martes, 22 de diciembre de 2026"
+    ]
+   },
+   {
+    "url": "https://www.cope.es/api/es/audios/rss.xml",
+    "items": 20,
+    "dated": 20,
+    "recent": 20,
+    "newest": "2026-12-24T01:35:00+01:00",
+    "summary": 385,
+    "sample": [
+     "#VayaFiesta, Capítulo 419 (23-12-26)",
+     "Miguel Ángel Paniagua, experto de la NBA, explica los detalles de la creación de la nueva franquicia en Las Vegas",
+     "José Luis Garci recuerda a Clint Eastwood: \"Era un genio, es el último clásico del cine que se ha ido\"",
+     "Mayte Alcaraz: \"Con Cayetana Álvarez de Toledo se ha demostrado que ha cambiado el ciclo con una presidencia en el Congreso que va a ser muy ejecutiva y llega para empezar a desmontar el sanchismo\""
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "Onda Cero",
+  "tests": [
+   {
+    "url": "https://www.ondacero.es/rss/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.ondacero.es/rss/8145.xml",
+    "items": 50,
+    "dated": 50,
+    "recent": 10,
+    "newest": "2026-12-24T08:19:58+01:00",
+    "summary": 180,
+    "sample": [
+     "Latorre felicita la Navidad a sus odiadores: \"No hay personaje más navideño, sin el cual no estaría completo el Belén\"",
+     "ERC, Bildu, BNG y Adelante Andalucía no acudirán a la ronda de consultas con el rey",
+     "\"¡Qué día tan cálido!\": Roberto Brasero avanza la previsión para Nochebuena y Navidad con sol, niebla y máximas de 20º",
+     "Qué se comía en Nochebuena antes de los langostinos: la historia de la cena de Navidad en España"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "Antena 3",
+  "tests": [
+   {
+    "url": "https://www.antena3.com/noticias/rss/",
+    "final": "https://www.antena3.com/noticias/",
+    "error": "XML: not well-formed (invalid token): line 8, column 0",
+    "head": "<!DOCTYPE html><html lang=\"es\" prefix=\"og: http://ogp.me/ns #fb: http://ogp.me/ns/fb# article: http://ogp.me/ns/article#"
+   },
+   {
+    "url": "https://www.antena3.com/noticias/rss/4013050.xml",
+    "items": 35,
+    "dated": 35,
+    "recent": 29,
+    "newest": "2026-12-24T08:51:12+01:00",
+    "summary": 173,
+    "sample": [
+     "Horarios de las tiendas hoy 24 de diciembre y en Nochebuena y Navidad 2026",
+     "César Gonzalo nos cuenta cómo será el recorrido de Papá Noel por todo el mundo para entregar los regalos de Navidad",
+     "Rescatan con vida a 25 mineros en Bolivia y a otro fallecido tras casi dos días atrapados",
+     "La agenda del rey Felipe VI durante la ronda de consultas: empezará con UPN y terminará con el PP de Feijóo"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "laSexta",
+  "tests": [
+   {
+    "url": "https://www.lasexta.com/rss/",
+    "error": "XML: not well-formed (invalid token): line 7, column 0",
+    "head": "<!DOCTYPE html><html lang=\"es\" prefix=\"og: http://ogp.me/ns# fb: http://ogp.me/ns/fb# article: http://ogp.me/ns/article#"
+   },
+   {
+    "url": "https://www.lasexta.com/rss/351410.xml",
+    "items": 18,
+    "dated": 18,
+    "recent": 18,
+    "newest": "2026-12-24T08:56:27+01:00",
+    "summary": 208,
+    "sample": [
+     "Nochebuena estable en España, con cielos poco nubosos y ausencia de precipitaciones",
+     "Guerra Rusia-Ucrania en directo | SpaceX, empresa de Elon Musk, reconoce haber restringido en octubre el uso de Starlink a Ucrania",
+     "Trump celebra el comienzo de la primera de las tres treguas entre Rusia y Ucrania: \"Es un importante paso hacia la paz\"",
+     "Constitución de las Cortes, en directo | ERC, Bildu, BNG y Adelante Andalucía no irán a la ronda con el rey"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "El Salto",
+  "tests": [
+   {
+    "url": "https://www.elsaltodiario.com/general/feed",
+    "items": 72,
+    "dated": 72,
+    "recent": 13,
+    "newest": "2026-12-25T16:59:00+00:00",
+    "summary": 272,
+    "sample": [
+     "Futuros urbanos nocturnos en disputa",
+     "¿De qué va el nuevo acuerdo nuclear EEUU-Arabia Saudí? I",
+     "Volver a encontrarnos",
+     "'La Directa' denuncia el uso político de la protección de datos para silenciar sus trabajos sobre infiltrados"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "N",
+  "name": "EFE",
+  "tests": [
+   {
+    "url": "https://efe.com/feed/",
+    "error": "HTTPError: HTTP Error 500: Internal Server Error"
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "N",
+  "name": "El Periódico",
+  "tests": [
+   {
+    "url": "https://www.elperiodico.com/es/rss/rss_portada.xml",
+    "error": "HTTPError: HTTP Error 403: WAF Forbidden"
+   }
+  ],
+  "home_error": "HTTPError: HTTP Error 403: WAF Forbidden"
+ },
+ {
+  "section": "N",
+  "name": "Agencia SINC",
+  "tests": [
+   {
+    "url": "https://www.agenciasinc.es/rss/feed/noticias",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "La Vanguardia Barcelona",
+  "tests": [
+   {
+    "url": "https://www.lavanguardia.com/rss/local/barcelona.xml",
+    "items": 103,
+    "dated": 103,
+    "recent": 13,
+    "newest": "2026-12-23T20:18:34+01:00",
+    "summary": 112,
+    "sample": [
+     "Generalitat y Ayuntamiento blindan con la Sagrada Família la escalinata y la finalización de las obras",
+     "Los trabajadores de los filtros de seguridad de El Prat suspenden la huelga tras cerrar un acuerdo",
+     "Catalunya se pone como objetivo que nadie duerma en la calle en el 2035",
+     "El Campus Clínic de la Diagonal aspira a atender a 700.000 personas de su entorno metropolitano"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "La Vanguardia Maresme",
+  "tests": [
+   {
+    "url": "https://www.lavanguardia.com/rss/local/maresme.xml",
+    "items": 100,
+    "dated": 100,
+    "recent": 3,
+    "newest": "2026-12-23T18:00:09+01:00",
+    "summary": 149,
+    "sample": [
+     "Sant Cebrià de Vallalta amplía la protección del cielo nocturno en dos urbanizaciones",
+     "El Cementiri de Sinera permitirá enterrar las cenizas de las mascotas con las de sus propietarios",
+     "Más de 109 millones para ampliar el hospital de Calella y construir un sociosanitario en Mataró",
+     "Proyecto para eliminar las barreras sanitarias a las personas con discapacidad intelectual"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Betevé",
+  "tests": [
+   {
+    "url": "https://beteve.cat/feed/",
+    "items": 15,
+    "dated": 15,
+    "recent": 15,
+    "newest": "2026-12-24T07:53:23+00:00",
+    "summary": 323,
+    "sample": [
+     "L’Europa explica com aconseguir les entrades pel partit de Copa contra el Reial Madrid",
+     "Perpetio, la IA que fa que els records familiars no morin",
+     "El pessebre més desenfadat de Barcelona torna per 16è any consecutiu a La Casa dels Entremesos",
+     "Què fer a Barcelona? Agenda d’activitats actualitzada per a avui, demà i més dies"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Ara",
+  "tests": [
+   {
+    "url": "https://www.ara.cat/rss/",
+    "items": 145,
+    "dated": 145,
+    "recent": 69,
+    "newest": "2026-12-24T08:00:32+00:00",
+    "summary": 357,
+    "sample": [
+     "Cayetana Álvarez de Toledo votant.",
+     "Cayetana Álvarez de Toledoa amb els membres de la nova mesa del Congrés.",
+     "El diputat de Vox Alberto Asarta presideix la mesa d'edat del Congrés",
+     "Núñez Feijóo a la sessió constitutiva del Congrés."
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Capgròs",
+  "tests": [
+   {
+    "url": "https://capgros.elnacional.cat/rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://capgros.elnacional.cat/ca/rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://capgros.elnacional.cat/uploads/feeds/feed_capgros_ca.xml",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.capgros.com/rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://capgros.elnacional.cat/uploads/feeds/feed_ca.xml",
+    "items": 15,
+    "dated": 15,
+    "recent": 12,
+    "newest": "2026-12-24T08:00:00+01:00",
+    "summary": 200,
+    "sample": [
+     "El cel del Maresme, més fosc: s'amplia la zona de màxima protecció nocturna",
+     "Mataró amplia a sis escoles l'oferta de grups singulars per combatre la segregació escolar",
+     "Preinscripció escolar a Mataró: mateixos grups i un criteri establert per tancar línies públiques",
+     "La saga de Jumanji torna a Kinépolis amb 'Jumanji: Mundo abierto'"
+    ]
+   },
+   {
+    "url": "https://capgros.elnacional.cat/uploads/feeds/feed_capgros_ca_1.xml",
+    "items": 50,
+    "dated": 50,
+    "recent": 5,
+    "newest": "2026-12-24T08:00:00+01:00",
+    "summary": 230,
+    "sample": [
+     "Mataró amplia a sis escoles l'oferta de grups singulars per combatre la segregació escolar",
+     "Preinscripció escolar a Mataró: mateixos grups i un criteri establert per tancar línies públiques",
+     "Mataró ampliarà les voreres del tram més cèntric del carrer Sant Cugat",
+     "El valor del silenci per Nadal: una necessitat per a tot l'any"
+    ]
+   },
+   {
+    "url": "https://capgros.elnacional.cat/uploads/feeds/feed_capgros_ca_2.xml",
+    "items": 50,
+    "dated": 50,
+    "recent": 5,
+    "newest": "2026-12-24T08:00:00+01:00",
+    "summary": 204,
+    "sample": [
+     "El cel del Maresme, més fosc: s'amplia la zona de màxima protecció nocturna",
+     "El TSJC obliga un centre educatiu del Maresme a retolar en castellà a petició d'una família",
+     "La Generalitat finança amb 1,5 milions d'euros la futura biblioteca de Les Clarisses d'Arenys de Mar",
+     "Arenys de Mar permetrà enterrar les cendres de les mascotes amb els seus propietaris"
+    ]
+   },
+   {
+    "url": "https://capgros.elnacional.cat/uploads/feeds/feed_capgros_ca_3.xml",
+    "items": 50,
+    "dated": 50,
+    "recent": 1,
+    "newest": "2026-12-23T09:27:26+01:00",
+    "summary": 121,
+    "sample": [
+     "Jaume Creixell i Mataró: cinquanta anys d'una història d'amor",
+     "El Club FEM, FEM-UEM Mataró, reconegut als VIII Premis Inclusius de l'Esport Català",
+     "A Mataró, Nadal també és esport: quatre cites per viure unes festes ben actives",
+     "El Llavaneres s'imposa a La Llàntia i altres duels de Segona Catalana"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "maresme360",
+  "tests": [
+   {
+    "url": "https://maresme360.cat/feed/",
+    "error": "URLError: <urlopen error timed out>"
+   }
+  ],
+  "home_error": "URLError: <urlopen error timed out>"
+ },
+ {
+  "section": "L",
+  "name": "marina360",
+  "tests": [
+   {
+    "url": "https://marina360.cat/feed/",
+    "items": 10,
+    "dated": 10,
+    "recent": 10,
+    "newest": "2026-12-24T07:04:12+00:00",
+    "summary": 400,
+    "sample": [
+     "Tot pot començar amb un ‘bon dia’",
+     "L’ACA identifica nous trams amb risc d’inundació a la Tordera i la riera d’Arbúcies",
+     "Ramon Cunillera rep a títol pòstum la Medalla Josep Trueta al mèrit sanitari",
+     "El Maresme aprova un nou Pla de Joventut per combatre les desigualtats entre municipis"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Mataró Audiovisual",
+  "tests": [
+   {
+    "url": "https://www.mataroaudiovisual.cat/feed/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://tvmataro.cat/api/rss/ca",
+    "items": 5,
+    "dated": 5,
+    "recent": 0,
+    "newest": "2026-12-09T20:11:49+01:00",
+    "summary": 134,
+    "sample": [
+     "tvmataró estrena un documental en homenatge a la gent gran activa de Mataró",
+     "Segona oportunitat per l'I3 de l'escola Joan Coromines",
+     "Fins a 1.300 estudiants d’FP s’enfronten a reptes empresarials",
+     "El Maresme produeix dues de cada tres ponsèties venudes a Catalunya"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "tvmataró",
+  "tests": [
+   {
+    "url": "https://www.tvmataro.cat/feed/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.tvmataro.cat/api/rss/ca",
+    "items": 5,
+    "dated": 5,
+    "recent": 0,
+    "newest": "2026-12-09T20:11:49+01:00",
+    "summary": 134,
+    "sample": [
+     "tvmataró estrena un documental en homenatge a la gent gran activa de Mataró",
+     "Segona oportunitat per l'I3 de l'escola Joan Coromines",
+     "Fins a 1.300 estudiants d’FP s’enfronten a reptes empresarials",
+     "El Maresme produeix dues de cada tres ponsèties venudes a Catalunya"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "El Tot Mataró",
+  "tests": [
+   {
+    "url": "https://www.totmataro.cat/feed/",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+   },
+   {
+    "url": "https://www.totmataro.cat/?format=feed&type=rss",
+    "error": "HTTPError: HTTP Error 403: Forbidden"
+   }
+  ],
+  "home_error": "HTTPError: HTTP Error 403: Forbidden"
+ },
+ {
+  "section": "L",
+  "name": "Les Vegueries",
+  "tests": [
+   {
+    "url": "https://lesvegueries.cat/feed/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://lesvegueries.cat/ambit-metropolita-de-barcelona/maresme?format=feed&type=rss",
+    "items": 14,
+    "dated": 14,
+    "recent": 0,
+    "newest": "2026-12-10T19:22:51+01:00",
+    "summary": 289,
+    "sample": [
+     "Unes 200 persones es manifesten a Sant Cebrià de Vallalta per la imposició del castellà a l'institut El Pi Gros",
+     "Cinc edificis emblemàtics de Mataró es transformen en jocs de llums, sons i colors per celebrar l'Any Gaudí",
+     "El Maresme demana un \"calendari d'inversions\" per \"resoldre les deficiències estructurals\" de l'R1",
+     "Continua la recerca d’una dona que va caure a la riera a Cabrera de Mar"
+    ]
+   },
+   {
+    "url": "https://lesvegueries.cat/ambit-metropolita-de-barcelona/maresme?format=feed&type=atom",
+    "items": 14,
+    "dated": 14,
+    "recent": 0,
+    "newest": "2026-12-10T19:22:51+01:00",
+    "summary": 289,
+    "sample": [
+     "Unes 200 persones es manifesten a Sant Cebrià de Vallalta per la imposició del castellà a l'institut El Pi Gros",
+     "Cinc edificis emblemàtics de Mataró es transformen en jocs de llums, sons i colors per celebrar l'Any Gaudí",
+     "El Maresme demana un \"calendari d'inversions\" per \"resoldre les deficiències estructurals\" de l'R1",
+     "Continua la recerca d’una dona que va caure a la riera a Cabrera de Mar"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "Ràdio Arenys",
+  "tests": [
+   {
+    "url": "https://www.radioarenys.cat/feed/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "Ràdio Calella",
+  "tests": [
+   {
+    "url": "https://www.radiocalella.cat/feed/",
+    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+   }
+  ],
+  "home_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+ },
+ {
+  "section": "L",
+  "name": "Ràdio Premià",
+  "tests": [
+   {
+    "url": "https://www.radiopremiademar.cat/feed/",
+    "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+   }
+  ],
+  "home_error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "section": "L",
+  "name": "El Masnou Viu",
+  "tests": [
+   {
+    "url": "https://www.elmasnouviu.cat/feed/",
+    "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+   }
+  ],
+  "home_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>"
+ },
+ {
+  "section": "L",
+  "name": "Caldes d'Estrac (Ajuntament)",
+  "tests": [
+   {
+    "url": "https://www.caldesdestrac.cat/rss/18/0/",
+    "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+   },
+   {
+    "url": "https://www.caldesdestrac.cat/feed/",
+    "error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+   }
+  ],
+  "home_error": "URLError: <urlopen error [Errno -2] Name or service not known>"
+ },
+ {
+  "section": "L",
+  "name": "Arenys de Mar (Ajuntament)",
+  "tests": [
+   {
+    "url": "https://www.arenysdemar.cat/feed/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "http://arenysdemar.cat/a.php?fer=SINDICACIO",
+    "final": "https://arenysdemar.cat/a.php?fer=SINDICACIO",
+    "items": 15,
+    "dated": 15,
+    "recent": 7,
+    "newest": "2026-12-30T17:00:00+01:00",
+    "summary": 23,
+    "sample": [
+     "La Llotja Reial arriba al port d'Arenys els dies 2 i 3 de gener amb una aventura màgica per als infants",
+     "Convocatòria de les subvencions de lliure concurrència en l'àmbit d'Igualtat de l'any 2026",
+     "Arenys continua avançant com a vila cardioprotegida",
+     "La Nit de l'Esport Arenyenc 2025-2026 se celebra el dilluns 21 de desembre"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "Mataró (Ajuntament)",
+  "tests": [
+   {
+    "url": "https://www.mataro.cat/ca/actualitat/noticies/RSS",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.mataro.cat/ca/actualitat/noticies/noticies/RSS",
+    "items": 15,
+    "dated": 15,
+    "recent": 2,
+    "newest": "2026-12-23T13:49:20+00:00",
+    "summary": 271,
+    "sample": [
+     "Arrenca una campanya per impulsar el reciclatge d'envasos de vidre entre els bars i restaurants de Mataró",
+     "Les obres de renovació de les xarxes d’aigua i clavegueram i de reurbanització d’un tram del carrer de Sant Cugat començaran després de Nadal",
+     "Mataró signa el Pacte pel Benestar Emocional i la Salut Mental",
+     "L’Ajuntament dona llum verda definitiva als comptes i les Ordenances fiscals per al 2027"
+    ]
+   },
+   {
+    "url": "https://www.mataro.cat/ca/actualitat/noticies/noticies/rss.xml",
+    "items": 15,
+    "dated": 0,
+    "recent": 0,
+    "newest": null,
+    "summary": 271,
+    "sample": [
+     "Arrenca una campanya per impulsar el reciclatge d'envasos de vidre entre els bars i restaurants de Mataró",
+     "Les obres de renovació de les xarxes d’aigua i clavegueram i de reurbanització d’un tram del carrer de Sant Cugat començaran després de Nadal",
+     "Mataró signa el Pacte pel Benestar Emocional i la Salut Mental",
+     "L’Ajuntament dona llum verda definitiva als comptes i les Ordenances fiscals per al 2027"
+    ]
+   },
+   {
+    "url": "https://www.mataro.cat/ca/actualitat/noticies/noticies/atom.xml",
+    "items": 15,
+    "dated": 15,
+    "recent": 2,
+    "newest": "2026-12-23T14:49:20+01:00",
+    "summary": 271,
+    "sample": [
+     "Arrenca una campanya per impulsar el reciclatge d'envasos de vidre entre els bars i restaurants de Mataró",
+     "Les obres de renovació de les xarxes d’aigua i clavegueram i de reurbanització d’un tram del carrer de Sant Cugat començaran després de Nadal",
+     "Mataró signa el Pacte pel Benestar Emocional i la Salut Mental",
+     "L’Ajuntament dona llum verda definitiva als comptes i les Ordenances fiscals per al 2027"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "El Nacional",
+  "tests": [
+   {
+    "url": "https://www.elnacional.cat/uploads/feeds/feed_ca.xml",
+    "items": 386,
+    "dated": 386,
+    "recent": 159,
+    "newest": "2026-12-24T09:10:00+01:00",
+    "summary": 123,
+    "sample": [
+     "Flick planeja fer debutar un jugador més aquesta temporada amb el primer equip del Barça",
+     "Si tens un Mac una mica antic, et quedaràs sense ChatGPT",
+     "Fernando Alonso calla, però hi ha una dada que deixa en ridícul Aston Martin",
+     "L'error a l'hora de reescalfar la carn de Nadal que fa que perdi tota la seva gràcia"
+    ]
+   },
+   {
+    "url": "https://www.elnacional.cat/rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Nació Digital",
+  "tests": [
+   {
+    "url": "https://naciodigital.cat/rss",
+    "final": "https://naciodigital.cat/rss/",
+    "items": 25,
+    "dated": 25,
+    "recent": 25,
+    "newest": "2026-12-24T08:48:19+01:00",
+    "summary": 202,
+    "sample": [
+     "Rússia comença la primera treva amb Ucraïna per Nadal",
+     "Controls policials: és més probable que t'aturin si condueixes un cotxe vell o nou?",
+     "Albiach defensa «desobeir» sentències per blindar la immersió lingüística davant de PP i Vox",
+     "Des de «Santa Nit» fins a «Els pastorets»: l'Escolania de Montserrat omple la Sagrada Família de nadales"
+    ]
+   },
+   {
+    "url": "https://www.naciodigital.cat/rss",
+    "final": "https://naciodigital.cat/rss/",
+    "items": 25,
+    "dated": 25,
+    "recent": 25,
+    "newest": "2026-12-24T08:48:19+01:00",
+    "summary": 202,
+    "sample": [
+     "Rússia comença la primera treva amb Ucraïna per Nadal",
+     "Controls policials: és més probable que t'aturin si condueixes un cotxe vell o nou?",
+     "Albiach defensa «desobeir» sentències per blindar la immersió lingüística davant de PP i Vox",
+     "Des de «Santa Nit» fins a «Els pastorets»: l'Escolania de Montserrat omple la Sagrada Família de nadales"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "VilaWeb",
+  "tests": [
+   {
+    "url": "https://www.vilaweb.cat/feed/",
+    "items": 25,
+    "dated": 25,
+    "recent": 25,
+    "newest": "2026-12-24T07:15:10+00:00",
+    "summary": 143,
+    "sample": [
+     "SpaceX admet que va restringir les comunicacions militars ucraïneses per satèl·lit",
+     "Les portades del dijous 24 de desembre de 2026",
+     "Et poden detenir per un crim amb què no tens cap relació? L’atípic cas que ha reobert el debat sobre la llibertat d’expressió a Mèxic",
+     "Pedro Rollán, el paladí de Felipe VI i Llarena obsessionat amb ETA"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "3CatInfo",
+  "tests": [
+   {
+    "url": "https://www.ccma.cat/rss/324/",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.324.cat/rss/",
+    "final": "https://www.3cat.cat/3catinfo/",
+    "error": "XML: not well-formed (invalid token): line 1, column 50166",
+    "head": "<!DOCTYPE html><html lang=\"ca\" class=\"catinfo\"><head><meta charSet=\"utf-8\" data-next-head=\"\"/><meta name=\"viewport\" cont"
+   },
+   {
+    "url": "https://www.ccma.cat/feeds/rss/324/portada.xml",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://api.3cat.cat/noticies?_format=rss&origen=frontal&frontal=n324-portada-noticia&version=2.0",
+    "items": 31,
+    "dated": 31,
+    "recent": 28,
+    "newest": "2026-12-24T07:07:47+01:00",
+    "summary": 134,
+    "sample": [
+     "Un milió de persones ja viuen en zones inundables: consulta el mapa dels municipis afectats",
+     "En marxa la treva de Nadal entre Ucraïna i Rússia després d'una jornada d'atacs amb almenys 20 morts",
+     "Ucraïna mira amb cert optimisme la guerra al front en el pitjor any de Rússia al camp de batalla",
+     "Creix la pressió a l'est d'Europa: l'exèrcit finlandès abat un dron dins de les seves fronteres"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "El Punt Avui",
+  "tests": [
+   {
+    "url": "https://www.elpuntavui.cat/barcelona.feed?type=rss",
+    "items": 10,
+    "dated": 10,
+    "recent": 8,
+    "newest": "2026-12-24T02:00:00+01:00",
+    "summary": 204,
+    "sample": [
+     "L’art té vida quan el porta algú",
+     "Llàgrimes i paper: Francesca Llopis a Ca l’Ardiaca",
+     "Els germans Torres obren parada a la Boqueria l’1 de febrer",
+     "“Reivindico que l’NBA em reconegui com el primer enviat especial espanyol”"
+    ]
+   },
+   {
+    "url": "https://www.elpuntavui.cat/?format=feed&type=rss",
+    "final": "https://www.elpuntavui.cat/index.php?option=com_epabot&view=form&status=307&bid=100&ip=172.203.196.229&template=basic&tmpl=component&hash=20b1607472df9e78c93922c88d3f59d6&url=https%3A%2F%2Fwww.elpuntavui.cat%2F%3Fformat%3Dfeed%26type%3Drss",
+    "error": "XML: not well-formed (invalid token): line 17, column 88",
+    "head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\""
+   },
+   {
+    "url": "https://www.elpuntavui.cat/rss",
+    "final": "https://www.elpuntavui.cat/index.php?botstop=1&option=com_epabot&view=form&status=307&bid=111&ip=172.203.196.229&template=basic&tmpl=component&hash=d78f968b9e36f497bb646621bf15dd92&url=https%3A%2F%2Fwww.elpuntavui.cat%2Frss",
+    "error": "XML: not well-formed (invalid token): line 17, column 88",
+    "head": "<!DOCTYPE html PUBLIC \"-//W3C//DTD XHTML 1.0 Transitional//EN\" \"http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd\""
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "El Periódico Barcelona",
+  "tests": [
+   {
+    "url": "https://www.elperiodico.com/es/rss/barcelona/rss.xml",
+    "error": "HTTPError: HTTP Error 403: WAF Forbidden"
+   }
+  ],
+  "home_error": "HTTPError: HTTP Error 403: WAF Forbidden"
+ },
+ {
+  "section": "L",
+  "name": "El País Cataluña",
+  "tests": [
+   {
+    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/espana/subsection/catalunya",
+    "items": 34,
+    "dated": 34,
+    "recent": 14,
+    "newest": "2026-12-24T04:30:01+00:00",
+    "summary": 135,
+    "sample": [
+     "El soterramiento de la Ronda de Dalt entre Vall d’Hebron y Montbau es “inviable”: se cubrirá con pantallas",
+     "Mueren tres personas al estrellarse un helicóptero de control de aludes en el Port de la Bonaigua (Lleida)",
+     "La basura se acumula en las calles de Badalona por la huelga del servicio de limpieza",
+     "Cataluña y el regreso del fascismo"
+    ]
+   },
+   {
+    "url": "https://feeds.elpais.com/mrss-s/list/ep/site/elpais.com/section/espana/subsection/catalunya",
+    "items": 25,
+    "dated": 25,
+    "recent": 13,
+    "newest": "2026-12-24T04:30:01+00:00",
+    "summary": 121,
+    "sample": [
+     "Cataluña y el regreso del fascismo",
+     "El Sindicato de Inquilinas pide a Illa en una reunión que blinde las leyes de vivienda ante la llegada de PP y Vox",
+     "Un accidente múltiple causa 15 heridos en l’Ametlla de Mar (Tarragona)",
+     "El soterramiento de la Ronda de Dalt entre Vall d’Hebron y Montbau es “inviable”: se cubrirá con pantallas"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "elDiario.es Catalunya",
+  "tests": [
+   {
+    "url": "https://www.eldiario.es/rss/catalunya/",
+    "items": 17,
+    "dated": 17,
+    "recent": 9,
+    "newest": "2026-12-23T17:34:59+00:00",
+    "summary": 400,
+    "sample": [
+     "Catalunya impone la primera multa, por 720.000 euros, a un gran tenedor que ha incumplido el tope de alquileres",
+     "Lo que une a Illa y Puigdemont",
+     "El Sindicat de Llogateres presenta a Illa su receta para proteger la vivienda en Catalunya ante el embiste de la derecha",
+     "Rescatados los cuerpos de las tres víctimas del helicóptero accidentado en el Port de la Bonaigua (Lleida)"
+    ]
+   },
+   {
+    "url": "https://www.eldiario.es/rss/catalunya",
+    "items": 17,
+    "dated": 17,
+    "recent": 9,
+    "newest": "2026-12-23T17:34:59+00:00",
+    "summary": 400,
+    "sample": [
+     "Catalunya impone la primera multa, por 720.000 euros, a un gran tenedor que ha incumplido el tope de alquileres",
+     "Lo que une a Illa y Puigdemont",
+     "El Sindicat de Llogateres presenta a Illa su receta para proteger la vivienda en Catalunya ante el embiste de la derecha",
+     "Rescatados los cuerpos de las tres víctimas del helicóptero accidentado en el Port de la Bonaigua (Lleida)"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "El Mundo Cataluña",
+  "tests": [
+   {
+    "url": "https://e00-elmundo.uecdn.es/elmundo/rss/cataluna.xml",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "20minutos Barcelona",
+  "tests": [
+   {
+    "url": "https://www.20minutos.es/rss/barcelona/",
+    "final": "https://www.20minutos.es/rss/cataluna/barcelona/",
+    "items": 26,
+    "dated": 26,
+    "recent": 9,
+    "newest": "2026-12-23T17:30:00+01:00",
+    "summary": 132,
+    "sample": [
+     "Barcelona descarta soterrar la Ronda de Dalt entre las avenidas Jordà y Estatut e instalará una cubierta transparente",
+     "La Generalitat y el Ayuntamiento acuerdan con la Sagrada Familia la construcción de la escalinata y la culminación del templo",
+     "El gobierno de Collboni ve como un \"error\" que BComú se levante de la mesa de negociación de los presupuestos",
+     "El Govern atribuye el socavón de la L9 en Barcelona a una \"sobreexcavación\" y errores al interpretar las alertas de la tuneladora"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Europa Press Catalunya",
+  "tests": [
+   {
+    "url": "https://www.europapress.es/rss/rss.aspx?ch=00056",
+    "items": 10,
+    "dated": 10,
+    "recent": 10,
+    "newest": "2026-12-23T20:29:31+00:00",
+    "summary": 288,
+    "sample": [
+     "Catherine Pollard jura el càrrec com a primera secretària general en funcions en la història de l'ONU",
+     "O dono de Sargadelos di á Inspección de Traballo que solicita o peche de Burelarte, que adquiriu en xullo",
+     "Condenan a dous anos de cárcere a un home por participar no intento de atraco ao xuíz decano de Ourense",
+     "A planadora calcinada nunha praia de Mañón, á espera de ser retirada unha semana despois da súa localización"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Tot Barcelona",
+  "tests": [
+   {
+    "url": "https://www.totbarcelona.cat/feed/",
+    "items": 10,
+    "dated": 10,
+    "recent": 10,
+    "newest": "2026-12-23T19:09:53+00:00",
+    "summary": 346,
+    "sample": [
+     "Un fil de llum de 145 anys: història de l’electricitat a Barcelona",
+     "L’après-ski es consolida com un motiu de viatge per gaudir del Nadal a la muntanya",
+     "Les estacions d’Andorra reben fins a un metre de neu i arribaran a Nadal amb més de 210 quilòmetres de pistes obertes",
+     "Starlite Occident Madrid tanca l’edició amb més de 32.000 assistents i tres plens absoluts"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "El Món",
+  "tests": [
+   {
+    "url": "https://elmon.cat/feed/",
+    "items": 10,
+    "dated": 10,
+    "recent": 10,
+    "newest": "2026-12-24T07:56:22+00:00",
+    "summary": 344,
+    "sample": [
+     "El fred dona una treva per Nadal",
+     "Tot pot començar amb un ‘bon dia’",
+     "Comença al Congrés una legislatura d’alt risc per al català",
+     "La visita secreta del president"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Metrópoli Abierta",
+  "tests": [
+   {
+    "url": "https://metropoliabierta.elespanol.com/rss",
+    "final": "https://metropoliabierta.elespanol.com/rss/",
+    "items": 30,
+    "dated": 30,
+    "recent": 21,
+    "newest": "2026-12-24T06:00:00+01:00",
+    "summary": 290,
+    "sample": [
+     "Casal de Can Carol en Vallcarca / RP",
+     "Miriam, graduada en Biología Ambiental por la UAB",
+     "El concejal Xavier Marcé, en el Ayuntamiento de Barcelona, durante la entrevista con 'Metrópoli' / MA",
+     "Gemma Badia, Elena Culell y Luis Enrique durante el acto de presentación en Gavà"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Línia Barcelona",
+  "tests": [
+   {
+    "url": "https://liniaxarxa.cat/feed/",
+    "items": 5,
+    "dated": 5,
+    "recent": 5,
+    "newest": "2026-12-24T07:02:32+00:00",
+    "summary": 264,
+    "sample": [
+     "24/12/2026 · Núm. 157",
+     "24/12/2026 · Núm. 194",
+     "La cooperativa de Barcelona que ha creat una eina per detectar violències masclistes en dones grans",
+     "La botiga de fotografia més antiga de Barcelona: gairebé 100 anys d’història al carrer Tallers"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Ajuntament de Barcelona",
+  "tests": [
+   {
+    "url": "https://ajuntament.barcelona.cat/premsa/feed/",
+    "items": 20,
+    "dated": 20,
+    "recent": 9,
+    "newest": "2026-12-23T17:06:47+00:00",
+    "summary": 135,
+    "sample": [
+     "L’Ajuntament assoleix un pacte per desenvolupar les fases 3 i 4 de cobertura de la Ronda de Dalt",
+     "Barcelona impulsarà els tràmits perquè el carrer del Coronel Sanfeliu, al Clot, passi a portar el nom de Guillem Agulló",
+     "Entra en servei el primer dels autobusos elèctrics de gran capacitat de TMB",
+     "L’alcalde Jaume Collboni compareix per explicar les novetats sobre la propera fase de cobertura de la Ronda de Dalt"
+    ]
+   }
+  ]
+ },
+ {
+  "section": "L",
+  "name": "Catalunya Press",
+  "tests": [
+   {
+    "url": "https://www.catalunyapress.cat/rss",
+    "error": "HTTPError: HTTP Error 404: Not Found"
+   },
+   {
+    "url": "https://www.catalunyapress.cat/feed/all",
+    "items": 50,
+    "dated": 50,
+    "recent": 50,
+    "newest": "2026-12-24T09:00:00+01:00",
+    "summary": 163,
+    "sample": [
+     "Un jove acaba apunyalat en una baralla i detenen un noi de 18 anys per l’agressió i un robatori",
+     "Clint Eastwood i un mal començament al Congrés",
+     "Clint Eastwood i un mal començament al Congrés",
+     "Has comprat cotxe abans de final d’any? El ciberatac a la DGT et deixa sense entrega i podria costar-te diners"
+    ]
+   }
+  ],
+  "home_error": null
+ },
+ {
+  "section": "L",
+  "name": "SER Catalunya",
+  "tests": [],
+  "home_error": "HTTPError: HTTP Error 403: Forbidden"
+ }
+]
