@@ -1,0 +1,7 @@
+Listo: la sincronización del panel de noticias está en marcha. 200
+{"error":"clave"} 401
+HTTP/2 204 
+access-control-allow-origin: https://danielmerce-sys.github.io
+access-control-allow-headers: Authorization, Content-Type
+access-control-allow-methods: POST
+access-control-max-age: 86400
