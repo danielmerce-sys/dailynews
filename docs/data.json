@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T18:11:43.677895+00:00",
+ "generated": "2026-12-25T18:12:59.054506+00:00",
  "sections": {
   "front": [
    {
@@ -530,7 +530,7 @@
     "source": "Betevé",
     "link": "https://beteve.cat/esports/copa-nadal-2026-guanyadors-pujol-rodriguez/",
     "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 5,
+    "covered_by": 4,
     "date": "2026-12-25T12:39:09+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/copa-nadal-portada-aigua-1-2026-12-25.jpeg",
     "image_source": "Betevé",
@@ -539,11 +539,6 @@
       "source": "Ara",
       "title": "Guillem Pujol i Laura Rodríguez mantenen el domini a la Copa Nadal",
       "link": "https://www.ara.cat/esports/guillem-pujol-laura-rodriguez-mantenen-domini-copa-nadal_25_5953804.html"
-     },
-     {
-      "source": "El Punt Avui",
-      "title": "Guillem Pujol i Laura Rodríguez revaliden triomf en la 117a copa Nadal",
-      "link": "http://www.lesportiudecatalunya.cat/mes-esport/article/2701081-guillem-pujol-i-laura-rodriguez-revaliden-triomf-en-la-117a-copa-nadal.html"
      },
      {
       "source": "El Nacional",
@@ -557,7 +552,7 @@
      }
     ],
     "also": [],
-    "section": "mataro"
+    "section": "barcelona"
    },
    {
     "title": "Els museus i centres d’exposicions municipals han rebut gairebé 3,6 milions de visitants durant el 2026",
@@ -606,20 +601,20 @@
   ],
   "national": [
    {
-    "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso contra Begoña Gómez",
-    "summary": "El juez Carlos Valle Muñoz, que instruye el caso de Begoña Gómez, la esposa del presidente del Gobierno en funciones, ha archivado la causa contra el empresario Juan Carlos Barrabés porque \"no existen motivos\" para seguir un proceso penal por los contratos que él recibió de la administración. ]]>",
-    "source": "HuffPost",
-    "link": "https://www.huffingtonpost.es/politica/el-juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-f202612.html",
-    "why": "Elegimos HuffPost porque ofrece un resumen más completo, tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
+    "title": "El juez archiva la causa contra el empresario Barrabés tras 2 años investigando en el 'caso Begoña' por tráfico de influencias",
+    "summary": "El magistrado Carlos Valle, que sustituye a Peinado, decreta el sobreseimiento al no hallar indicios de delito en los contratos públicos adjudicados a sus empresas. Más información: Peinado abre nueva pieza en el 'caso Begoña' por un contrato a Barrabés en el que la Fiscalía Europea ve indicios de delito",
+    "source": "El Español",
+    "link": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html",
+    "why": "Elegimos El Español porque ofrece un resumen más completo, incluye datos concretos. 20minutos aporta menos detalle.",
     "covered_by": 6,
-    "date": "2026-12-25T14:11:18+01:00",
+    "date": "2026-12-25T19:02:02+01:00",
     "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/10467638.jpg?p=c:1080:607:nowe:0:68/w:1706/h:960&h=dzcVfvyW",
     "image_source": "El Español",
     "others": [
      {
-      "source": "El Español",
-      "title": "El juez archiva la causa contra el empresario Barrabés tras 2 años investigando en el 'caso Begoña' por tráfico de influencias",
-      "link": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html"
+      "source": "HuffPost",
+      "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso contra Begoña Gómez",
+      "link": "https://www.huffingtonpost.es/politica/el-juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-f202612.html"
      },
      {
       "source": "The Objective",
@@ -1812,18 +1807,6 @@
     "others": []
    },
    {
-    "title": "Viure Nadal al carrer: “Els records són molt macos i veure’t així dol”",
-    "summary": "Quan es parla de Nadal sovint es pensa en família o, si més no, en el caliu que dona una llar. Per a les persones sense sostre, però, la soledat i vulnerabilitat del dia a dia encara es poden fer més presents durant les dates nadalenques. La Roser i el Will fa gairebé un any […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/societat/viure-nadal-carrer-veure-aixi-dol/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T13:33:50+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/sensellar-nadal-251226-2026-12-25.jpg",
-    "image_source": "Betevé",
-    "others": []
-   },
-   {
     "title": "El metro de Barcelona adelanta su cierre esta Nochebuena: estos son los horarios especiales de Navidad",
     "summary": "El suburbano dejará de funcionar a las 23:00 horas y los autobuses realizarán su última salida a las diez de la noche; el servicio será ininterrumpido durante Sant Esteve y Nochevieja Otras noticias: Así será la cubierta de cristal que insonorizará la Ronda de Dalt: la alternativa del Ayuntamiento al soterramiento",
     "source": "Metrópoli Abierta",
@@ -1832,6 +1815,18 @@
     "covered_by": 1,
     "date": "2026-12-24T16:10:00+01:00",
     "image": "https://a2.elespanol.com/k/imgp/cms/asociados/460236.png?p=c:1706:960:nowe:0:140/w:1706/h:960&h=vJL7Saux",
+    "image_source": "Metrópoli Abierta",
+    "others": []
+   },
+   {
+    "title": "Un robo frustrado acaba con dos hombres heridos en la zona alta de Barcelona: detenido un joven de 18 años",
+    "summary": "Un hombre sufrió una fractura de nariz al intentar impedir el asalto mientras paseaba con sus hijos por Sarrià-Sant Gervasi. Los Mossos buscan a un segundo implicado que consiguió escapar Otras noticias: Prisión para un conocido ladrón de Barcelona con 86 antecedentes: un experto en robar ropa en comercios del centro",
+    "source": "Metrópoli Abierta",
+    "link": "https://metropoliabierta.elespanol.com/sucesos/20261224/robo-frustrado-acaba-hombres-heridos-zona-alta-barcelona-detenido-joven-anos/1003742823409_0.html",
+    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T18:25:12+01:00",
+    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/309245.jpg?p=w:1706/h:960&h=tEsJdnFt",
     "image_source": "Metrópoli Abierta",
     "others": []
    }
@@ -2115,6 +2110,7 @@
   ]
  },
  "errors": [
-  "marina360: <urlopen error timed out>"
+  "marina360: <urlopen error timed out>",
+  "El Punt Avui: not well-formed (invalid token): line 17, column 88"
  ]
 }
