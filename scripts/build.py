@@ -4,7 +4,7 @@
 Solo usa la librería estándar (coste cero). Los criterios de elección son
 explícitos para poder explicar al lector por qué se eligió cada noticia.
 """
-import gzip, json, math, re, sys, unicodedata, urllib.request
+import gzip, json, math, re, sys, time, unicodedata, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter
 from datetime import datetime, timedelta, timezone
@@ -155,10 +155,16 @@ def parse_feed(xml_bytes, source):
     return items
 
 
-def fetch(source, timeout=20):
+def fetch(source, timeout=20, retry=True):
     req = urllib.request.Request(source["url"], headers={"User-Agent": "DailyNewsPanel/1.0"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        raw = r.read()
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            raw = r.read()
+    except urllib.error.HTTPError as e:
+        if e.code != 429 or not retry:
+            raise
+        time.sleep(10)  # demasiadas peticiones seguidas: se prueba una vez más
+        return fetch(source, timeout, retry=False)
     return gzip.decompress(raw) if raw[:2] == b"\x1f\x8b" else raw
 
 

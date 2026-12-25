@@ -58,7 +58,7 @@ article{grid-column:span 2}
 .n0 h3{font-size:clamp(1.6rem,3vw,2.3rem);line-height:1.13}
 .n0 .sum{font-size:1.06rem}
 .n1.photo .sum,.n2.photo .sum{display:none}
-article:not(.photo) h3{font-size:1.4rem}article:not(.photo) .sum{-webkit-line-clamp:8}
+article:not(.photo) h3{font-size:1.4rem}.n0:not(.photo){grid-row:auto}.n0:not(.photo) .txt{flex:1;justify-content:center}.n0:not(.photo) h3{font-size:clamp(1.5rem,2.6vw,2rem)}.n0:not(.photo) .actions{margin-top:8px}article:not(.photo) .sum{-webkit-line-clamp:8}
 
 @media(max-width:900px){
  .n0{grid-column:1/-1;grid-row:auto}article{grid-column:span 3}.n0 .pic{flex:none;aspect-ratio:16/9;min-height:0}
@@ -66,7 +66,7 @@ article:not(.photo) h3{font-size:1.4rem}article:not(.photo) .sum{-webkit-line-cl
 @media(max-width:600px){
  .wrap{padding:0 16px}
  #menu{gap:6px;justify-content:space-between;padding:0 12px}#zones{gap:4px;justify-content:space-between;padding:8px 8px 7px}#zones a{padding:6px 9px}#menu a{font-size:min(.88rem,3.75vw)}
- .sheet{padding:18px}
+ .sheet{padding:18px}section>h2 small{display:block;margin:4px 0 0;line-height:1.4}
  .grid{gap:14px}article{grid-column:1/-1}.n0 .txt{padding:16px}
  .rest.photo .sum{display:none}.rest .pic{aspect-ratio:2/1}
  .actions{column-gap:8px;justify-content:space-between}

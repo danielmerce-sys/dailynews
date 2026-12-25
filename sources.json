@@ -202,22 +202,6 @@
       "zone": "viles"
     },
     {
-      "name": "Les 3 Viles (Google Noticias)",
-      "url": "https://news.google.com/rss/search?hl=es&gl=ES&ceid=ES:es&q=Llavaneres+OR+%22Sant+Vicen%C3%A7+de+Montalt%22+OR+%22Caldes+d%27Estrac%22+OR+Caldetes+when:7d",
-      "weight": 0.6,
-      "per_item_source": true,
-      "only_places": true,
-      "zone": "viles"
-    },
-    {
-      "name": "Mataró (Google Noticias)",
-      "url": "https://news.google.com/rss/search?hl=es&gl=ES&ceid=ES:es&q=Matar%C3%B3+when:2d",
-      "weight": 0.6,
-      "per_item_source": true,
-      "only_places": true,
-      "zone": "mataro"
-    },
-    {
       "name": "Ajuntament d'Arenys de Mar",
       "url": "https://www.arenysdemar.cat/a.php?fer=SINDICACIO",
       "weight": 1.0,
@@ -255,8 +239,8 @@
       "zone": "maresme"
     },
     {
-      "name": "Maresme (Google Noticias)",
-      "url": "https://news.google.com/rss/search?q=Maresme+when:1d&hl=es&gl=ES&ceid=ES:es",
+      "name": "Google Noticias Maresme",
+      "url": "https://news.google.com/rss/search?q=Maresme+OR+Matar%C3%B3+OR+Llavaneres+OR+%22Sant+Vicen%C3%A7+de+Montalt%22+OR+%22Caldes+d%27Estrac%22+when:4d&hl=es&gl=ES&ceid=ES:es",
       "weight": 0.6,
       "per_item_source": true,
       "only_places": true,

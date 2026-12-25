@@ -1,3 +1,0 @@
-AVISO: Les 3 Viles (Google Noticias): HTTP Error 429: Too Many Requests
-AVISO: Mataró (Google Noticias): HTTP Error 429: Too Many Requests
-{'front': 12, 'national': 24, 'international': 24, 'barcelona': 24, 'maresme': 14, 'mataro': 7, 'viles': 13}
