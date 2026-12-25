@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:50:24.863993+00:00",
+ "generated": "2026-12-25T17:53:56.295508+00:00",
  "sections": {
   "front": [
    {
@@ -514,7 +514,7 @@
     "source": "Betevé",
     "link": "https://beteve.cat/esports/copa-nadal-2026-guanyadors-pujol-rodriguez/",
     "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 5,
+    "covered_by": 4,
     "date": "2026-12-25T12:39:09+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/copa-nadal-portada-aigua-1-2026-12-25.jpeg",
     "image_source": "Betevé",
@@ -523,11 +523,6 @@
       "source": "Ara",
       "title": "Guillem Pujol i Laura Rodríguez mantenen el domini a la Copa Nadal",
       "link": "https://www.ara.cat/esports/guillem-pujol-laura-rodriguez-mantenen-domini-copa-nadal_25_5953804.html"
-     },
-     {
-      "source": "El Punt Avui",
-      "title": "Guillem Pujol i Laura Rodríguez revaliden triomf en la 117a copa Nadal",
-      "link": "http://www.lesportiudecatalunya.cat/mes-esport/article/2701081-guillem-pujol-i-laura-rodriguez-revaliden-triomf-en-la-117a-copa-nadal.html"
      },
      {
       "source": "El Nacional",
@@ -541,7 +536,7 @@
      }
     ],
     "also": [],
-    "section": "mataro"
+    "section": "barcelona"
    },
    {
     "title": "Els museus i centres d’exposicions municipals han rebut gairebé 3,6 milions de visitants durant el 2026",
@@ -595,21 +590,16 @@
   ],
   "national": [
    {
-    "title": "El juez que sustituye a Peinado en el caso Begoña Gómez archiva la causa contra el empresario Juan Carlos Barrabés",
-    "summary": "El contexto: Barrabés estuvo imputado por presuntos delitos de tráfico de influencias y corrupción en los negocios debido a adjudicaciones de contratos públicos que recibieron sus empresas y que, supuestamente, fueron avaladas mediante cartas de recomendación firmadas por Begoña Gómez.",
-    "source": "laSexta",
-    "link": "https://www.lasexta.com/noticias/nacional/juez-que-sustituye-peinado-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez_202612256b2e788a187d0d4959bf5c87.html",
-    "why": "Elegimos laSexta porque ofrece un resumen más completo, tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
-    "covered_by": 6,
-    "date": "2026-12-25T15:07:06+01:00",
-    "image": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/25/87FDAC67-FFCF-4DB2-81FC-FA97BCE12ADC/empresario-juan-carlos-barrabes-consul-salida-juzgados-plaza-castilla-15-junio-2026-madrid_96.jpg?crop=4556,2563,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "laSexta",
+    "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso contra Begoña Gómez",
+    "summary": "El juez Carlos Valle Muñoz, que instruye el caso de Begoña Gómez, la esposa del presidente del Gobierno en funciones, ha archivado la causa contra el empresario Juan Carlos Barrabés porque \"no existen motivos\" para seguir un proceso penal por los contratos que él recibió de la administración. ]]>",
+    "source": "HuffPost",
+    "link": "https://www.huffingtonpost.es/politica/el-juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-f202612.html",
+    "why": "Elegimos HuffPost porque ofrece un resumen más completo, tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
+    "covered_by": 5,
+    "date": "2026-12-25T14:11:18+01:00",
+    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/06/begona-cita-pasaporte-469x317.jpg",
+    "image_source": "The Objective",
     "others": [
-     {
-      "source": "HuffPost",
-      "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso contra Begoña Gómez",
-      "link": "https://www.huffingtonpost.es/politica/el-juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-f202612.html"
-     },
      {
       "source": "The Objective",
       "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del ‘caso Begoña Gómez’",
@@ -922,24 +912,6 @@
     ]
    },
    {
-    "title": "Vídeo | El discurso completo del rey Felipe VI por Navidad",
-    "summary": "El Rey ha pronunciado su decimotercer mensaje navideño, apenas 24 horas después de la constitución de las Cortes Generales y a cuatro días de iniciar la ronda de consultas con los partidos políticos.",
-    "source": "Antena 3",
-    "link": "https://www.antena3.com/noticias/espana/discurso-navidad-rey-felipe-video-directo_202612246b2d7775a7447d0a78c98f8a.html",
-    "why": "Elegimos Antena 3 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. HuffPost aporta menos detalle.",
-    "covered_by": 2,
-    "date": "2026-12-24T20:50:13+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/12/25/20C3DE63-0B3F-4891-AC42-AB3B6DE00A66/rey-felipe-pronuncia-noche-este-jueves-tradicional-discurso-nochebuena_96.jpg?crop=1920,1080,x0,y99&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "Antena 3",
-    "others": [
-     {
-      "source": "HuffPost",
-      "title": "Lee el mensaje navideño completo del rey Felipe en la Nochebuena de 2026",
-      "link": "https://www.huffingtonpost.es/politica/lee-mensaje-navideno-completo-rey-felipe-2026-f202612.html"
-     }
-    ]
-   },
-   {
     "title": "El fenómeno 'You can see everything':",
     "summary": "El desconcierto es una constante durante las tres horas de Puedes verlo todo (You can see everything) . Especialmente para los espectadores que, más allá del meme de la mirada de Elizabeth Holmes y algunas nociones sobre su gran estafa, llegan sin conocer al detalle la vida y obra de la fundadora de Theranos. Fue promesa de Silicon Valley, fue “la próxima Steve Jobs”. Fue un hype meteórico:…",
     "source": "HuffPost",
@@ -1051,6 +1023,18 @@
     "date": "2026-12-25T18:34:56+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/bomberos-noche-U20674179942huC-U401054526158D6F-1200x840@diario_abc.jpg",
     "image_source": "ABC",
+    "others": []
+   },
+   {
+    "title": "Las infecciones respiratorias suben en España, con aumentos también en gripe y VRS",
+    "summary": "La tasa de infecciones respiratorias agudas (IRAs) ha subido en España al situarse en 677,4 casos por 100.000 habitantes entre el 14 y el 20 de diciembre, de igual modo que ha crecido la positividad de la gripe y la del virus respiratorio sincitial (VRS).",
+    "source": "Europa Press",
+    "link": "https://www.infosalus.com/actualidad/noticia-infecciones-respiratorias-suben-espana-aumentos-tambien-gripe-vrs-20261225160040.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T15:00:40+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225160040_120.jpg",
+    "image_source": "Europa Press",
     "others": []
    }
   ],
@@ -1823,72 +1807,6 @@
   ],
   "maresme": [
    {
-    "title": "Ramon Cunillera rep a títol pòstum la Medalla Josep Trueta al mèrit sanitari",
-    "summary": "Ramon Cunillera, exgerent de la Corporació de Salut del Maresme i la Selva, ha estat guardonat a títol pòstum amb la Medalla Josep Trueta al mèrit sanitari 2026, una distinció que atorga el Govern de la Generalitat a professionals que han contribuït de manera destacada a la millora del sistema sanitari català. La família de […] L'entrada Ramon Cunillera rep a títol pòstum la Medalla Josep Trueta…",
-    "source": "marina360",
-    "link": "https://marina360.cat/ramon-cunillera-rep-a-titol-postum-la-medalla-josep-trueta-al-merit-sanitari/",
-    "why": "Elegimos marina360 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-24T05:00:00+00:00",
-    "image": null,
-    "image_source": null,
-    "others": [
-     {
-      "source": "Lloret Gaceta",
-      "title": "Ramon Cunillera, exgerente de la Corporació de Salut del Maresme i la Selva, recibe a título póstumo la Medalla Josep Trueta 2026",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTjJJTGI3MkJCUl9wcjFwWUswNGdTUmh1QkNydGs0ZkJBcmoyTDFaLU9QRUtTWFJKZG1pbmdlSkw3bFI1TVROcDM4d3RRTmtCbThqTGpWaUZBT1ZEMlNJSnloMGI5cnZDT19fWHlqazl4eWVfc0JiLW5xdng2UjBsMjRteHhvOFlwU1ZIZGtuZHJWbmRYWXptUk14N0ZHOUQtN0VELUt6MFQ1cHJXeHdSdk8yQmk3V1VvYldPblIyaXhQU2hpZEE5bVhHZm1TdmJrUi1ubWIwV25MZFF5TnNFTGRJUHE5Z19n?oc=5"
-     }
-    ]
-   },
-   {
-    "title": "Una escultura circular presidirà la rotonda d’accés a Palafolls",
-    "summary": "Palafolls ja ha decidit quin element decoratiu s’instal·larà a la rotonda d’accés al municipi. La proposta Mur obert ha estat la més votada en la consulta ciutadana impulsada per l’Ajuntament, en què la població ha pogut escollir entre quatre dissenys diferents. L’opció guanyadora ha aconseguit 496 vots, que representen el 60,78% del total, i s’ha […] L'entrada Una escultura circular presidirà la…",
-    "source": "marina360",
-    "link": "https://marina360.cat/una-escultura-circular-presidira-la-rotonda-dacces-a-palafolls/",
-    "why": "Elegimos marina360 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T18:00:00+00:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
-    "title": "El Maresme aprova un nou Pla de Joventut per combatre les desigualtats entre municipis",
-    "summary": "El Ple del Consell Comarcal del Maresme ha aprovat el Pla Comarcal de Joventut 2027-2031, el document que definirà les actuacions i els serveis adreçats a la població jove durant els pròxims cinc anys. El pla, que ha comptat amb l’abstenció de Vox, posa l’accent en la cooperació entre municipis i en la necessitat de […] L'entrada El Maresme aprova un nou Pla de Joventut per combatre les…",
-    "source": "marina360",
-    "link": "https://marina360.cat/el-maresme-aprova-un-nou-pla-de-joventut-per-combatre-les-desigualtats-entre-municipis/",
-    "why": "Elegimos marina360 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-23T18:00:00+00:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
-    "title": "La Policia Local i els Mossos intensifiquen els patrullatges conjunts a Tordera per Nadal",
-    "summary": "La Policia Local de Tordera ha activat un dispositiu especial de seguretat per prevenir robatoris i furts als establiments comercials del municipi durant les festes de Nadal. La iniciativa, emmarcada en la campanya Comerç Segur, compta amb la col·laboració dels Mossos d’Esquadra i busca donar resposta a l’increment de l’activitat comercial propi d’aquestes dates. El […] L'entrada La Policia Local…",
-    "source": "marina360",
-    "link": "https://marina360.cat/la-policia-local-i-els-mossos-intensifiquen-els-patrullatges-conjunts-a-tordera-per-nadal/",
-    "why": "Elegimos marina360 porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T09:00:00+00:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
-    "title": "L’ACA identifica nous trams amb risc d’inundació a la Tordera i la riera d’Arbúcies",
-    "summary": "L’Agència Catalana de l’Aigua (ACA) ha incorporat dos nous trams fluvials de la comarca de la Selva als mapes de perillositat i risc d’inundació. Es tracta del riu Tordera, en el tram comprès entre Fogars de la Selva i Sant Feliu de Buixalleu, i de la riera d’Arbúcies, dins del terme municipal d’Arbúcies. La incorporació […] L'entrada L’ACA identifica nous trams amb risc d’inundació a la Tordera…",
-    "source": "marina360",
-    "link": "https://marina360.cat/laca-identifica-nous-trams-amb-risc-dinundacio-a-la-tordera-i-la-riera-darbucies/",
-    "why": "Elegimos marina360 porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T07:00:00+00:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
     "title": "El cel del Maresme, més fosc: s'amplia la zona de màxima protecció nocturna",
     "summary": "Diverses urbanitzacions de Sant Cebrià de Vallalta i els entorns del Montnegre i el Corredor a les àrees on es limita la contaminació lumínica per preservar la foscor natural i la biodiversitat",
     "source": "Capgròs",
@@ -1935,6 +1853,18 @@
     "why": "Elegimos Ajuntament d'Argentona porque tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-24T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Ramon Cunillera, exgerente de la Corporació de Salut del Maresme i la Selva, recibe a título póstumo la Medalla Josep Trueta 2026",
+    "summary": "Ramon Cunillera, exgerente de la Corporació de Salut del Maresme i la Selva, recibe a título póstumo la Medalla Josep Trueta 2026 Lloret Gaceta",
+    "source": "Lloret Gaceta",
+    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTjJJTGI3MkJCUl9wcjFwWUswNGdTUmh1QkNydGs0ZkJBcmoyTDFaLU9QRUtTWFJKZG1pbmdlSkw3bFI1TVROcDM4d3RRTmtCbThqTGpWaUZBT1ZEMlNJSnloMGI5cnZDT19fWHlqazl4eWVfc0JiLW5xdng2UjBsMjRteHhvOFlwU1ZIZGtuZHJWbmRYWXptUk14N0ZHOUQtN0VELUt6MFQ1cHJXeHdSdk8yQmk3V1VvYldPblIyaXhQU2hpZEE5bVhHZm1TdmJrUi1ubWIwV25MZFF5TnNFTGRJUHE5Z19n?oc=5",
+    "why": "Elegimos Lloret Gaceta porque incluye datos concretos.",
+    "covered_by": 1,
+    "date": "2026-12-24T02:26:07+00:00",
     "image": null,
     "image_source": null,
     "others": []
@@ -2153,5 +2083,8 @@
    }
   ]
  },
- "errors": []
+ "errors": [
+  "marina360: <urlopen error timed out>",
+  "El Punt Avui: not well-formed (invalid token): line 17, column 88"
+ ]
 }
