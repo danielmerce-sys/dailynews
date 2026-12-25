@@ -75,6 +75,12 @@ class T(unittest.TestCase):
         self.assertEqual(len(titles), len(set(titles)))
         self.assertEqual(sum("Taser" in x for x in titles), 1)
 
+    def test_sources_by_group(self):
+        got = build.list_sources("local", [{"name": "A", "zone": "viles"}, {"name": "B"}, {"name": "C", "only_places": True}],
+                                 ["B: timed out"])
+        self.assertEqual(got, {"viles": [{"name": "A"}], "barcelona": [{"name": "B", "failed": True}], "catalonia": [{"name": "C"}]})
+        self.assertEqual(build.list_sources("national", [{"name": "A"}], []), {"national": [{"name": "A"}]})
+
     def test_zones(self):
         def z(title, summary="", link="http://x", zone=None):
             return build.zone_of({"title": title, "summary": summary, "link": link, "zone": zone})

@@ -398,14 +398,30 @@ def collect(sources, now, hours=30, zones=False):
     return items, errors
 
 
+def list_sources(section, sources, errors):
+    """Medios de cada apartado, para el botón de información; `failed` marca los que no han respondido.
+
+    Los locales van por su zona y los que cubren toda Cataluña, de los que solo se toma lo local, en «catalonia».
+    """
+    failed = {e.split(":")[0] for e in errors}
+    groups = {}
+    for s in sources:
+        group = section if section != "local" else \
+            s.get("zone") or ("catalonia" if s.get("only_places") else "barcelona")
+        groups.setdefault(group, []).append({"name": s["name"], **({"failed": True} if s["name"] in failed else {})})
+    return groups
+
+
 def main():
     cfg = json.loads((ROOT / "sources.json").read_text(encoding="utf-8"))
     now = datetime.now(timezone.utc)
-    out = {"generated": now.isoformat(), "sections": {}, "errors": []}
+    out = {"generated": now.isoformat(), "sections": {}, "sources": {}, "errors": []}
     items = {}
     for name in ("national", "international", "local"):
         items[name], errs = collect(cfg[name], now, zones=name == "local")
         out["errors"] += errs
+        for group, sources in list_sources(name, cfg[name], errs).items():
+            out["sources"][group] = sources
     items["national"], items["international"] = split_foreign(items["national"], items["international"])
     stories = {name: build_section(items[name], now) for name in items}
     stories["national"], stories["international"] = separate(stories["national"], stories["international"])
