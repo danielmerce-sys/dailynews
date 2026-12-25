@@ -1,0 +1,1 @@
+{'front': 12, 'national': 24, 'international': 24, 'barcelona': 24, 'maresme': 14, 'mataro': 9, 'viles': 14}
