@@ -21,7 +21,10 @@ nav{position:fixed;inset:auto 0 0;z-index:5;background:var(--card);border-top:1p
 nav .wrap{display:flex;justify-content:center;gap:36px}
 nav a{padding:15px 2px 13px;color:var(--mut);text-decoration:none;white-space:nowrap;border-top:3px solid transparent;margin-top:-1px}
 nav a[aria-current]{color:var(--fg);font-weight:650;border-color:var(--acc)}
-body{padding-bottom:calc(60px + env(safe-area-inset-bottom))}
+#zones{padding-top:8px;padding-bottom:7px;border-bottom:1px solid var(--line);gap:8px}#zones[hidden]{display:none}
+#zones a{padding:6px 12px;margin:0;border:1px solid var(--line);border-radius:99px;font-size:min(.86rem,3.6vw)}
+#zones a[aria-current]{background:var(--acc);border-color:var(--acc);color:var(--card)}
+body{padding-bottom:calc(106px + env(safe-area-inset-bottom))}#main>section:last-child{min-height:calc(100vh - 130px)}
 section{padding-top:22px;scroll-margin-top:0}
 section>h2{font:700 1.75rem/1.2 var(--head);margin:0 0 14px;padding-top:14px;border-top:3px solid var(--fg)}
 section>h2 small{font:400 .95rem system-ui,sans-serif;color:var(--mut);margin-left:10px}
@@ -62,7 +65,7 @@ article:not(.photo) h3{font-size:1.4rem}article:not(.photo) .sum{-webkit-line-cl
 }
 @media(max-width:600px){
  .wrap{padding:0 16px}
- nav .wrap{gap:6px;justify-content:space-between;padding:0 12px}nav a{font-size:min(.88rem,3.75vw)}
+ #menu{gap:6px;justify-content:space-between;padding:0 12px}#zones{gap:4px;justify-content:space-between;padding:8px 8px 7px}#zones a{padding:6px 9px}#menu a{font-size:min(.88rem,3.75vw)}
  .sheet{padding:18px}
  .grid{gap:14px}article{grid-column:1/-1}.n0 .txt{padding:16px}
  .rest.photo .sum{display:none}.rest .pic{aspect-ratio:2/1}
@@ -76,7 +79,7 @@ article.gone{transition:transform .22s ease-in,opacity .22s;opacity:0}
 @media(hover:none){.done:not(:focus-visible){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0!important}}
 @media(hover:hover){.hint{display:none}}
 #toast{position:fixed;left:50%;bottom:calc(68px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:6;display:flex;gap:18px;align-items:center;white-space:nowrap;background:var(--fg);color:var(--bg);border-radius:8px;padding:4px 8px 4px 18px;visibility:hidden;opacity:0;transition:opacity .15s}
-#toast.on{visibility:visible;opacity:1}
+#toast.up{bottom:calc(120px + env(safe-area-inset-bottom))}#toast.on{visibility:visible;opacity:1}
 #toast button{border:0;background:none;font-weight:650;text-decoration:underline;padding:10px}
 .sheet li .lnk{font-size:.86rem}.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}#toast button[hidden]{display:none}#toast span{padding:10px 10px 10px 0}
 @media(prefers-reduced-motion:reduce){article.back,article.gone{transition:none}}
@@ -107,15 +110,18 @@ dialog::backdrop{background:#0008}
 </header>
 <div class="wrap"><main id="main"></main><div class="err" id="err"></div></div>
 <div id="toast" role="status"><span>Marcada como leída</span><button>Deshacer</button></div>
-<nav aria-label="Apartados"><div class="wrap">
-  <a href="#front" aria-current="true">Portada</a><a href="#international">Internacionales</a><a href="#national">Nacionales</a><a href="#local">Locales</a>
+<nav aria-label="Apartados"><div class="wrap" id="zones" hidden>
+  <a href="#barcelona">Barcelona</a><a href="#maresme">Maresme</a><a href="#mataro">Mataró</a><a href="#viles">Les 3 Viles</a>
+</div><div class="wrap" id="menu">
+  <a href="#front" aria-current="true">Portada</a><a href="#international">Internacionales</a><a href="#national">Nacionales</a><a href="#barcelona">Locales</a>
 </div></nav>
 <dialog id="dlg" aria-labelledby="dt"><div class="sheet"><h3 id="dt"></h3><div id="db"></div><button class="close">Cerrar</button></div></dialog>
 <script>
 const $ = id => document.getElementById(id), main = $('main'), dlg = $('dlg');
-const TITLES = [['front', 'Portada'], ['international', 'Internacionales'], ['national', 'Nacionales'], ['local', 'Locales', 'Maresme y Barcelona']];
+const TITLES = [['front', 'Portada'], ['international', 'Internacionales'], ['national', 'Nacionales'], ['barcelona', 'Barcelona'], ['maresme', 'Maresme'],
+  ['mataro', 'Mataró'], ['viles', 'Les 3 Viles', 'Llavaneres, Sant Vicenç de Montalt y Caldes d’Estrac']];
 const FIRST = 9; // noticias a la vista en cada apartado; el resto, con «Ver más»
-const SECTION = {international: 'Internacional', national: 'Nacional', local: 'Local'};
+const SECTION = {international: 'Internacional', national: 'Nacional', barcelona: 'Barcelona', maresme: 'Maresme', mataro: 'Mataró', viles: 'Les 3 Viles'};
 let data;
 function el(tag, props = {}, ...kids) {
   const e = document.createElement(tag);
@@ -354,17 +360,22 @@ function refresh(fixed) {
   mark();
 }
 // El menú del pie marca el apartado que se está leyendo.
-const menu = [...document.querySelectorAll('nav a')];
+const menu = [...document.querySelectorAll('#menu a')], zones = [...document.querySelectorAll('#zones a')];
 function mark() {
   const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
   const seen = [...main.children].filter(s => s.getBoundingClientRect().top < innerHeight * .4);
   const now = (end ? main.lastElementChild : seen.pop() || main.firstElementChild)?.id;
-  menu.forEach(a => a.hash === '#' + now ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+  const inZone = zones.some(a => a.hash === '#' + now);
+  $('zones').hidden = !inZone; $('toast').classList.toggle('up', inZone);
+  const current = (a, on) => on ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current');
+  menu.forEach((a, i) => current(a, a.hash === '#' + now || inZone && i === 3));
+  zones.forEach(a => current(a, a.hash === '#' + now));
 }
 // Los saltos del menú no crean historial: si no, un gesto de «atrás» al deslizar devolvía al principio.
-menu.forEach((a, i) => a.addEventListener('click', e => {
-  e.preventDefault(); history.replaceState(null, '', i ? a.hash : location.pathname);
-  i ? $(a.hash.slice(1))?.scrollIntoView() : scrollTo({top: 0});
+[...menu, ...zones].forEach(a => a.addEventListener('click', e => {
+  const top = a === menu[0];
+  e.preventDefault(); history.replaceState(null, '', top ? location.pathname : a.hash);
+  !top ? $(a.hash.slice(1))?.scrollIntoView() : scrollTo({top: 0});
 }));
 addEventListener('scroll', mark, {passive: true}); addEventListener('resize', mark);
 function render() {
