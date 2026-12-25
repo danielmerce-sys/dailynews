@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T19:28:06.187823+00:00",
+ "generated": "2026-12-25T20:09:02.113559+00:00",
  "sections": {
   "front": [
    {
@@ -8,7 +8,7 @@
     "source": "ABC",
     "link": "https://www.abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
-    "covered_by": 18,
+    "covered_by": 17,
     "date": "2026-12-25T19:27:51+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/25/misil-rusia-finlandia-RtvQF3GJijaVlmxgSs1zpAP-1200x840@diario_abc.jpg",
     "image_source": "ABC",
@@ -42,11 +42,6 @@
       "source": "El País",
       "title": "Finlandia afirma que el objeto que derribó el miércoles en su espacio aéreo era un misil ruso",
       "link": "https://elpais.com/internacional/2026-12-25/finlandia-afirma-que-el-objeto-que-derribo-el-miercoles-en-su-espacio-aereo-era-un-misil-ruso.html"
-     },
-     {
-      "source": "Antena 3",
-      "title": "Finlandia asegura \"muy probablemente\" que el objeto derribado el pasado miércoles era un misil ruso",
-      "link": "https://www.antena3.com/noticias/mundo/finlandia-asegura-muy-probablemente-que-objeto-derribado-pasado-miercoles-era-misil-ruso_202612256b2e6547182d56027db879e4.html"
      },
      {
       "source": "El Mundo",
@@ -101,7 +96,7 @@
     ],
     "also": [
      "https://www.europapress.es/internacional/noticia-finlandia-ue-condena-incursion-presunto-misil-ruso-finlandia-nueva-temeridad-moscu-20261225134421.html",
-     "https://www.infobae.com/america/mundo/2026/12/25/la-ue-y-la-otan-condenaron-la-incursion-del-misil-ruso-en-finlandia-y-lo-calificaron-como-una-nueva-temeridad-de-moscu/"
+     "https://www.infobae.com/america/mundo/2026/12/25/reino-unido-y-francia-expresan-su-solidaridad-con-finlandia-tras-el-derribo-de-un-misil-ruso/"
     ],
     "section": "international"
    },
@@ -364,16 +359,6 @@
       "link": "https://www.elespanol.com/espana/politica/20261225/puigdemont-carga-cayetana-alvarez-toledo-plantar-cara-nuevos-duques-alba/1003744507323_0.html"
      },
      {
-      "source": "Libertad Digital",
-      "title": "Puigdemont y Junqueras arremeten contra Álvarez de Toledo: \"Hay que plantar cara a los duques de Alba\"",
-      "link": "https://www.libertaddigital.com/espana/2026-12-25/puigdemont-y-junqueras-arremeten-contra-alvarez-de-toledo-hay-que-plantar-cara-a-los-duques-de-alba-7509744/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Puigdemont llama al \"espíritu combativo\" de Macià y pide \"confrontar\" y \"plantar cara a los herederos de los duques de Alba\" en el Congreso",
-      "link": "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html"
-     },
-     {
       "source": "Antena 3",
       "title": "Puigdemont destaca el \"espíritu combativo de confrontación\" de Macià y llama a ser \"dignos de Cataluña\"",
       "link": "https://www.antena3.com/noticias/espana/puigdemont-destaca-espiritu-combativo-confrontacion-macia-llama-ser-dignos-cataluna_202612256b2e3779a7447d0a78c9d0f3.html"
@@ -387,9 +372,18 @@
       "source": "El Confidencial",
       "title": "Puigdemont invoca el \"espíritu de confrontación\" de Macià y Junqueras carga contra Álvarez de Toledo por \"la persecución del catalán\"",
       "link": "https://www.elconfidencial.com/espana/cataluna/2026-12-25/puigdemont-espiritu-combativo-cataluna-1tna-1tps_4493936/"
+     },
+     {
+      "source": "Libertad Digital",
+      "title": "Puigdemont y Junqueras arremeten contra Álvarez de Toledo: \"Hay que plantar cara a los duques de Alba\"",
+      "link": "https://www.libertaddigital.com/espana/2026-12-25/puigdemont-y-junqueras-arremeten-contra-alvarez-de-toledo-hay-que-plantar-cara-a-los-duques-de-alba-7509744/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Puigdemont llama al \"espíritu combativo\" de Macià y pide \"confrontar\" y \"plantar cara a los herederos de los duques de Alba\" en el Congreso",
+      "link": "https://www.elmundo.es/cataluna/2026/12/25/6b2e30a721efa061558b456f.html"
      }
     ],
-    "also": [],
     "section": "national"
    },
    {
@@ -758,26 +752,26 @@
     "also": []
    },
    {
-    "title": "La libertad de prensa en 2026: España cae seis puestos y se sitúa en el 29 del ranking de RSF",
-    "summary": "2026 ha sido un mal año para España en materia de libertad de prensa al haber descendido seis puestos, hasta el 29, en la Clasificación Mundial de la Libertad de Prensa de 2026 de Reporteros Sin Fronteras (RSF) por el \"deterioro generalizado\" de las condiciones para ejercer el periodismo.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/sociedad/noticia-libertad-prensa-2026-espana-cae-seis-puestos-situa-29-ranking-rsf-20261225111451.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Morante de la Puebla toreará seis tardes en la Real Maestranza de Sevilla en 2027",
+    "summary": "Morante de la Puebla encabezará el cartel del Domingo de Resurrección de 2027 en la Real Maestranza de Sevilla y tiene previsto torear un total de seis tardes en el coso del Baratillo durante la próxima temporada, según el acuerdo cerrado entre el diestro y el empresario de Lances de Futuro, José María Garzón . De este modo, el cigarrero volverá a ser, un año más, la base del abono sevillano,…",
+    "source": "ABC",
+    "link": "https://www.abc.es/cultura/toros/sevilla/morante-puebla-torerara-seis-tardes-real-maestranza-20261225194955-nts.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-25T10:14:51+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225111451_120_v2.jpg",
-    "image_source": "Europa Press",
+    "date": "2026-12-25T21:00:15+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/25/morante-plaza-kQED-U401058354156y5E-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
     "others": [
      {
-      "source": "20minutos",
-      "title": "La libertad de prensa en España cae seis puestos y se sitúa en el 29 del ranking de Reporteros Sin Fronteras",
-      "link": "https://www.20minutos.es/comunicacion/libertad-prensa-espana-cae-seis-puestos-2026-se-situa-29-ranking-reporteros-sin-fronteras_7077740_0.html"
+      "source": "El Mundo",
+      "title": "Morante de la Puebla suma una sexta tarde en el abono de Sevilla 2027 como regalo de Navidad",
+      "link": "https://www.elmundo.es/cultura/toros/2026/12/25/6b2eb7d5e85ece001d8b4587.html"
      }
     ]
    },
    {
     "title": "Quevedo actuará en el carnaval de Las Palmas de Gran Canaria y en el de Santa Cruz de Tenerife",
-    "summary": "El artista canario asegura que estará \"tenso\" pero quiere disfrutar de esa actuación ya que el carnaval \"es el momento de hermandad de todo el mundo, de pasárselo bien y disfrutar\" Quevedo y el valor de cuidar la tierra y a su gente Quevedo actuará en los carnavales de Las Palmas de Gran Canaria y en el de Santa Cruz de Tenerife . Los conciertos serán los días 22 y 27 de febrero de 2027…",
+    "summary": "El artista canario asegura que estará \"tenso\" pero quiere disfrutar de esa actuación ya que el carnaval \"es el momento de hermandad de todo el mundo, de pasárselo bien y disfrutar\" Quevedo y el valor de cuidar la tierra y a su gente Quevedo actuará en los carnavales de Santa Cruz de Tenerife y en Las Palmas de Gran Canaria . Los conciertos serán los días 22 y 27 de febrero de 2027…",
     "source": "elDiario.es",
     "link": "https://www.eldiario.es/canariasahora/cultura/quevedo-actuara-carnaval-palmas-gran-canaria-santa-cruz-tenerife_1_13759372.html",
     "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
@@ -790,6 +784,29 @@
       "source": "El Mundo",
       "title": "Quevedo anuncia que actuará en los carnavales de Santa Cruz de Tenerife y Las Palmas 2027",
       "link": "https://www.elmundo.es/cultura/2026/12/25/6b2ea907fc6c83f7108b45a2.html"
+     }
+    ]
+   },
+   {
+    "title": "Muere una niña de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+    "summary": "Fue rescatada inconsciente por las personas que se encontraban en el lugar. Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/andalucia/2026/12/25/6b2ec9ef21efa021148b4582.html",
+    "why": "Elegimos El Mundo porque tiene un titular claro y sobrio. El País aporta menos detalle.",
+    "covered_by": 3,
+    "date": "2026-12-25T20:57:03+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982285761495.jpg",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "El País",
+      "title": "Muere una bebé de un año tras caer en una piscina en Cádiz",
+      "link": "https://elpais.com/espana/2026-12-25/muere-una-bebe-de-un-ano-tras-caer-en-una-piscina-en-cadiz.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Muere una bebé de un año después de caer a una piscina en una vivienda de Medina Sidonia",
+      "link": "https://www.20minutos.es/andalucia/cadiz/muere-una-bebe-un-ano-tras-caer-una-piscina-una-vivienda-medina-sidonia_7077787_0.html"
      }
     ]
    },
@@ -889,24 +906,6 @@
     ]
    },
    {
-    "title": "Nuevo choque educativo en Madrid: Ayuso obliga ahora a los docentes en huelga a poner las notas antes del 12 de enero",
-    "summary": "Los detalles El profesorado en huelga denuncia que vulnera su derecho constitucional a no trabajar durante los paros: \"Es obligarme a trabajar\".",
-    "source": "laSexta",
-    "link": "https://www.lasexta.com/noticias/nacional/nuevo-choque-educativo-madrid-ayuso-obliga-ahora-docentes-huelga-poner-notas-antes-12-enero_202612256b2ebf90187d0d4959bf774a.html",
-    "why": "Elegimos laSexta porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-25T20:10:08+01:00",
-    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/11/27/4F2B70CD-8C8A-4339-B12A-D30F5AF4E454/imagen-archivo-protesta-profesores-madrilenos_96.jpg?crop=4858,2733,x0,y419&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "laSexta",
-    "others": [
-     {
-      "source": "El País",
-      "title": "Nuevo jarro de agua fría para los profesores en huelga de Madrid: Ayuso les obliga a poner las notas antes del 12 de enero",
-      "link": "https://elpais.com/espana/madrid/2026-12-25/nuevo-jarro-de-agua-fria-para-los-profesores-en-huelga-de-madrid-ayuso-les-obliga-a-poner-las-notas-antes-del-12-de-enero.html"
-     }
-    ]
-   },
-   {
     "title": "La Policía reduce con táser a un hombre de 78 años en Astillero, Cantabria",
     "summary": "Unas vecinas alertaron de las molestias y amenazas que venían recibiendo por parte del hombre por unas supuestas filtraciones de agua.",
     "source": "Antena 3",
@@ -979,15 +978,15 @@
     ]
    },
    {
-    "title": "Detenido por herir de bala a un joven de 18 años tras una discusión por ruido de petardos en Sevilla",
-    "summary": "El presunto autor del disparo fue detenido en el mismo lugar de los hechos, y permanece custodiado a la espera de pasar a disposición judicial Leer",
-    "source": "El Mundo",
-    "link": "https://www.elmundo.es/andalucia/2026/12/25/6b2e71f2e4d4d8d0148b458a.html",
-    "why": "Elegimos El Mundo porque incluye datos concretos, tiene un titular claro y sobrio. La Razón aporta menos detalle.",
+    "title": "Detenido en Sevilla por herir de bala a un joven de 18 años tras una discusión por el ruido de petardos",
+    "summary": "La disputa comenzó por el ruido de unos petardos y terminó con una persona arrestada; la víctima permanece ingresada y evoluciona favorablemente",
+    "source": "El Confidencial",
+    "link": "https://www.elconfidencial.com/espana/andalucia/2026-12-25/policia-detiene-hombre-disparo-sevilla-1tna-1tps_4494023/",
+    "why": "Elegimos El Confidencial porque incluye datos concretos, tiene un titular claro y sobrio. La Razón aporta menos detalle.",
     "covered_by": 2,
-    "date": "2026-12-25T14:39:00+01:00",
-    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/11/28/17958599519632.jpg",
-    "image_source": "El Mundo",
+    "date": "2026-12-25T14:57:00+01:00",
+    "image": "https://images.ecestaticos.com/2fAZFwjx__kg-rPNNyovPtgSSQo=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F456%2F19d%2F962%2F45619d962e26cdb4f4d9aa075ac048e4.jpg",
+    "image_source": "El Confidencial",
     "others": [
      {
       "source": "La Razón",
@@ -1015,6 +1014,18 @@
     ]
    },
    {
+    "title": "La venganza de Wembanyama llegó el día de Navidad",
+    "summary": "Entre las infinitas luces y adornos navideños de la ciudad de Nueva York, el Madison Square Garden se vistió de gala para acoger una reedición de la última final de la NBA que protagonizaron los Knicks y los San Antonio Spurs y que se llevaron los locales en cinco partidos para conquistar el tercer anillo de su historia y poner fin a una sequía de nada menos que 53 años.El primer choque de una…",
+    "source": "ABC",
+    "link": "https://www.abc.es/deportes/baloncesto/venganza-wembanyama-llego-dia-navidad-20261225205348-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T20:53:49+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/25/wembanyama-RC1PMQkIjhEsg1tiWp6eDgJ-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": []
+   },
+   {
     "title": "El año 2026 deja más de 1.000 fallecidos en las carreteras",
     "summary": "El año 2026 ha registrado al menos 1.015 fallecidos en vías interurbanas a fecha 16 de diciembre, cuando en el mismo periodo de hace justo un año (del 1 de enero al 16 de diciembre de 2025) el número de muertos en las carreteras se situaba en un total de 1.089 muertes, lo que supone un 7% menos que en la misma fecha de 2025.",
     "source": "Europa Press",
@@ -1039,31 +1050,48 @@
     "others": []
    },
    {
-    "title": "Jysk ordena la retirada de unos duendes decorativos por riesgo de explosión",
-    "summary": "La cadena danesa especializada en venta de artículos para el hogar Jysk ha informado de que ha procedido a la retirada de uno de sus productos de decoración estrella de cara a estas navidades. Se trata de los duendes decorativos Larvikit .El motivo de la retirada, de la que se ha hecho eco Facua y que se produjo el pasado 30 de noviembre , es que estos artículos contenían amianto blanco…",
-    "source": "ABC",
-    "link": "https://www.abc.es/sociedad/jysk-ordena-retirada-duendes-decorativos-tras-detectar-20261225181107-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "La libertad de prensa en 2026: España cae seis puestos y se sitúa en el 29 del ranking de RSF",
+    "summary": "2026 ha sido un mal año para España en materia de libertad de prensa al haber descendido seis puestos, hasta el 29, en la Clasificación Mundial de la Libertad de Prensa de 2026 de Reporteros Sin Fronteras (RSF) por el \"deterioro generalizado\" de las condiciones para ejercer el periodismo.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/sociedad/noticia-libertad-prensa-2026-espana-cae-seis-puestos-situa-29-ranking-rsf-20261225111451.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
-    "date": "2026-12-25T18:42:10+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/sociedad/2026/12/25/jysk-duende-RFzF2Jsc2JWVceAESLYDjYI-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "Lorena Orduna: \"2026 ha sido el año de los hitos para Huesca\"",
-    "summary": "La alcaldesa de Huesca, Lorena Orduna, ha pasado por los micrófonos de Radio Huesca SER para hacer repaso de lo que ha sido el año 2026. Un año que, hasta la fecha, “ha estado marcado por los hitos” a juicio de la primer edil. Orduna ponía el foco en los Grados universitarios que amplían la oferta de la ciudad, la expansión de Harineras, y el crecimiento poblacional que está teniendo la ciudad.…",
-    "source": "Cadena SER",
-    "link": "https://cadenaser.com/aragon/2026/12/25/lorena-orduna-2026-ha-sido-el-ano-de-los-hitos-para-huesca-radio-huesca/",
-    "why": "Elegimos Cadena SER porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T17:38:52+00:00",
-    "image": "https://cadenaser.com/resizer/v2/INZKQNIRDRG65HAKH4JOC7CFQQ.jpeg?auth=9b07fdfa775a7a7c55b765d1acf1a8b3c97b413f65647093d74e81db2d037d80&width=1600&height=1200&smart=true",
-    "image_source": "Cadena SER",
+    "date": "2026-12-25T10:14:51+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225111451_120_v2.jpg",
+    "image_source": "Europa Press",
     "others": []
    }
   ],
   "international": [
+   {
+    "title": "Miles de vuelos retrasados y cancelados en EE.UU. por una tormenta invernal en plena Navidad",
+    "summary": "Una fuerte tormenta invernal está causando miles de retrasos y cancelaciones de vuelos, además de accidentes, en plenas festividades navideñas en Estados Unidos .Fuertes lluvias, nevadas y vientos huracanados están trastocando los planes de viaje de millones de personas durante la que se perfilaba como la temporada navideña de mayor actividad aérea en Estados Unidos en los últimos 20 años, con…",
+    "source": "ABC",
+    "link": "https://www.abc.es/internacional/miles-vuelos-retrasados-cancelados-eeuu-tormenta-invernal-20261225183922-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-25T18:39:23+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/25/1522046636-kkD-U401057410290Z7C-1200x840@diario_abc.JPG",
+    "image_source": "ABC",
+    "others": [
+     {
+      "source": "El Mundo",
+      "title": "Miles de vuelos retrasados y cancelados en EEUU por una tormenta invernal en plena Navidad",
+      "link": "https://www.elmundo.es/internacional/2026/12/25/6b2ea72ae85ecef6258b457d.html"
+     },
+     {
+      "source": "La Razón",
+      "title": "Una tormenta invernal provoca el caos aéreo en EE UU en plenas fiestas navideñas",
+      "link": "https://www.larazon.es/internacional/tormenta-invernal-provoca-caos-aereo-plenas-fiestas-navidenas_202612256b2ec5a1182d56027db89dc6.html"
+     },
+     {
+      "source": "DW Español",
+      "title": "Tormenta invernal causa caos aéreo en EE.UU. en Navidad",
+      "link": "https://www.dw.com/es/tormenta-invernal-causa-caos-aéreo-en-ee-uu-en-navidad/a-80296278?maca=spa-rss-sp-top-547-rdf"
+     }
+    ],
+    "also": []
+   },
    {
     "title": "Eisenkot convoca una reunión del Consejo de Seguridad Nacional ante la violencia antiárabe",
     "summary": "\"Debemos adoptar una posición clara, firme e inequívoca contra el racismo y la violencia dirigidos contra cualquier sector de la sociedad israelí\", ha dicho",
@@ -1099,7 +1127,7 @@
     "link": "https://www.lasexta.com/noticias/internacional/guerra-rusia-ucrania-directo-rusia-ucrania-celebran-navidad-acusaciones-cruzadas-incumplir-alto-fuego-ataques-drones-fuego-artilleria_202612256b2e2204ca3ee244ee0b68cb.html",
     "why": "Elegimos laSexta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 3,
-    "date": "2026-12-25T20:00:16+01:00",
+    "date": "2026-12-25T21:00:15+01:00",
     "image": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/24/0BF2D73D-DBD6-4B2C-94FF-E2E9A7BAE8AD/dron-evacuacion-heridos-eleva-estrella-belen-iluminada-plaza-sofiyska-nochebuena-kyiv-ucrania-este-jueves_96.jpg?crop=7926,4458,x0,y363&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
     "image_source": "laSexta",
     "others": [
@@ -1112,29 +1140,6 @@
       "source": "El Mundo",
       "title": "Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
       "link": "https://www.elmundo.es/internacional/2026/12/25/6b2e329021efa03f038b4582.html"
-     }
-    ]
-   },
-   {
-    "title": "Miles de vuelos retrasados y cancelados en EE.UU. por una tormenta invernal en plena Navidad",
-    "summary": "Una fuerte tormenta invernal está causando miles de retrasos y cancelaciones de vuelos, además de accidentes, en plenas festividades navideñas en Estados Unidos .Fuertes lluvias, nevadas y vientos huracanados están trastocando los planes de viaje de millones de personas durante la que se perfilaba como la temporada navideña de mayor actividad aérea en Estados Unidos en los últimos 20 años, con…",
-    "source": "ABC",
-    "link": "https://www.abc.es/internacional/miles-vuelos-retrasados-cancelados-eeuu-tormenta-invernal-20261225183922-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 3,
-    "date": "2026-12-25T18:39:23+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/25/1522046636-kkD-U401057410290Z7C-1200x840@diario_abc.JPG",
-    "image_source": "ABC",
-    "others": [
-     {
-      "source": "Euronews",
-      "title": "Una gran tormenta invernal complica los viajes navideños en EE.UU. y cancela cientos de vuelos",
-      "link": "https://es.euronews.com/2026/12/25/una-gran-tormenta-invernal-complica-los-viajes-navidenos-en-eeuu-y-cancela-cientos-de-vuel"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Miles de vuelos retrasados y cancelados en EEUU por una tormenta invernal en plena Navidad",
-      "link": "https://www.elmundo.es/internacional/2026/12/25/6b2ea72ae85ecef6258b457d.html"
      }
     ]
    },
@@ -1185,20 +1190,20 @@
     ]
    },
    {
-    "title": "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte",
-    "summary": "La depuesta primera ministra Sheikh Hasina planearía regresar a Bangladesh este 26 de diciembre, tras más de dos años en India, adonde huyó en 2024 en medio de protestas masivas. El posible retorno de la exmandataria, condenada a muerte por crímenes de lesa humanidad, ha elevado las tensiones políticas en un país donde al menos 26 personas han muerto en enfrentamientos desde noviembre. Un asesor…",
-    "source": "France 24",
-    "link": "https://www.france24.com/es/video/20261225-bangladesh-sheikh-hasina-planea-volver-del-exilio-pese-a-estar-condenada-a-muerte",
-    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "La ex primera ministra Sheij Hasina regresará a Bangladesh el 28 de diciembre tras dos años de exilio en India",
+    "summary": "La ex primera ministra de Bangladesh, Sheij Hasina, regresará finalmente el próximo 28 de diciembre a su país tras más de dos años de exilio en India y a sabiendas de que pesa sobre ella una condena a muerte por su rol en la brutal represión de las protestas de 2024 que desencadenaron su caída en desgracia.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/internacional/noticia-ex-primera-ministra-sheij-hasina-regresara-bangladesh-28-diciembre-dos-anos-exilio-india-20261225145115.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-25T01:23:55+00:00",
-    "image": "https://s.france24.com/media/display/d29b970c-ffff-11f1-ba9e-dda51d11c6f2/w:1024/p:16x9/ES-20261224-190501-190653-CS.jpg",
-    "image_source": "France 24",
+    "date": "2026-12-25T13:51:15+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225145115_120.jpg",
+    "image_source": "Europa Press",
     "others": [
      {
-      "source": "Europa Press",
-      "title": "La ex primera ministra Sheij Hasina regresará a Bangladesh el 28 de diciembre tras dos años de exilio en India",
-      "link": "https://www.europapress.es/internacional/noticia-ex-primera-ministra-sheij-hasina-regresara-bangladesh-28-diciembre-dos-anos-exilio-india-20261225145115.html"
+      "source": "France 24",
+      "title": "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte",
+      "link": "https://www.france24.com/es/video/20261225-bangladesh-sheikh-hasina-planea-volver-del-exilio-pese-a-estar-condenada-a-muerte"
      }
     ],
     "also": [
@@ -1474,18 +1479,6 @@
     ]
    },
    {
-    "title": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
-    "summary": "Papá Noel, los árboles de Navidad, y los gorros rojos y blancos han ido apareciendo en lugares inesperados de todo en medio de la celebración. En Grecia, Santa cambió su trineo por una tabla de paddle surf; en San Petersburgo disparó el tradicional cañón del mediodía en una fortaleza; y en México nadó en el acuario de un zoológico. France 24 repasa algunas de las imágenes más llamativas de la…",
-    "source": "France 24",
-    "link": "https://www.france24.com/es/cultura/20261225-en-im%C3%A1genes-la-vuelta-de-la-navidad-y-sus-tradiciones-por-el-mundo",
-    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T17:40:45+00:00",
-    "image": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
-    "image_source": "France 24",
-    "others": []
-   },
-   {
     "title": "Un ataque explosivo contra un taxi en Damasco deja al menos 3 muertos y varios heridos en vísperas de Navidad",
     "summary": "La explosión se produce en la víspera de Navidad y, hasta el momento, ningún grupo u organización ha reivindicado la autoría del atentado.",
     "source": "Euronews",
@@ -1502,6 +1495,18 @@
       "link": "https://www.elmundo.es/internacional/2026/12/24/6b2d463121efa071208b4592.html"
      }
     ]
+   },
+   {
+    "title": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
+    "summary": "Papá Noel, los árboles de Navidad, y los gorros rojos y blancos han ido apareciendo en lugares inesperados de todo en medio de la celebración. En Grecia, Santa cambió su trineo por una tabla de paddle surf; en San Petersburgo disparó el tradicional cañón del mediodía en una fortaleza; y en México nadó en el acuario de un zoológico. France 24 repasa algunas de las imágenes más llamativas de la…",
+    "source": "France 24",
+    "link": "https://www.france24.com/es/cultura/20261225-en-im%C3%A1genes-la-vuelta-de-la-navidad-y-sus-tradiciones-por-el-mundo",
+    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T17:40:45+00:00",
+    "image": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
+    "image_source": "France 24",
+    "others": []
    },
    {
     "title": "Rosalía lanza en Amazon Music la película de su gira mundial 'LUX' por Navidad",
@@ -1596,6 +1601,48 @@
       "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-25/6145403-mor-persona-lincendi-duna-caravana-cardedeu"
      }
     ]
+   },
+   {
+    "title": "La Justicia admite la querella contra Albiol por presunta discriminación hacia las personas migrantes",
+    "summary": "El escrito presentado ante la Justicia señala especialmente a las personas migrantes de origen magrebí y subsahariano y a quienes se encuentran en situación de exclusión residencial Otras noticias: CCOO tomará \"medidas legales\" contra el decreto Albiol para reforzar los servicios de limpieza de Badalona: \"Está vulnerando el derecho a huelga\"",
+    "source": "Metrópoli Abierta",
+    "link": "https://metropoliabierta.elespanol.com/gran-barcelona/20261224/justicia-admite-querella-albiol-presunta-discriminacion-personas-migrantes/1003742823389_0.html",
+    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-24T15:40:00+01:00",
+    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/492492.jpg?p=w:1706/h:960&h=DUPlMAJ7",
+    "image_source": "Metrópoli Abierta",
+    "others": [
+     {
+      "source": "20minutos Barcelona",
+      "title": "Un juez de Badalona admite una querella contra Xavier García Albiol por presunta discriminación a inmigrantes",
+      "link": "https://www.20minutos.es/cataluna/barcelona/un-juez-badalona-admite-una-querella-contra-xavier-garcia-albiol-por-presunta-discriminacion-inmigrantes_7077613_0.html"
+     }
+    ]
+   },
+   {
+    "title": "Barcelona va tenir dues estacions de metro separades per només 145 metres i una va acabar desapareixent",
+    "summary": "La xarxa de metro de Barcelona ha experimentat nombroses transformacions d'ençà que va entrar en funcionament el 1924. Algunes estacions han canviat de nom, d'altres han estat traslladades i unes quantes han desaparegut definitivament dels mapes del transport públic. Entre aquestes últimes en trobem una que va protagonitzar una de les situacions més curioses de la història del suburbà barceloní:…",
+    "source": "El Nacional",
+    "link": "https://www.elnacional.cat/ca/estil-vida/barcelona-va-tenir-dues-estacions-metro-separades-nomes-145-metres-va-acabar-desapareixent_1745229_102.html",
+    "why": "Elegimos El Nacional porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T21:05:00+01:00",
+    "image": "https://www.elnacional.cat/uploads/s1/56/51/66/33/nou-contracte-de-neteja-al-metro-de-barcelona-tasques-de-neteja20.jpeg",
+    "image_source": "El Nacional",
+    "others": []
+   },
+   {
+    "title": "L’espera llarga i polèmica per adjudicar un contracte milionari per construir 35 nous trens per a TMB",
+    "summary": "L’adjudicació d’un dels grans contractes del metro de Barcelona acumula una espera llarga i polèmica. Ara, però, podria trobar-se en la seva recta final si l’oferta pública no s’acaba declarant deserta, com va passar fa un any amb la primera licitació per una oferta “inadequada” de la multinacional francesa Alstom. Fonts de Transports Metropolitans de … Continued",
+    "source": "Tot Barcelona",
+    "link": "https://www.totbarcelona.cat/mobilitat/espera-llarga-polemica-contracte-milionari-tmb-762251/",
+    "why": "Elegimos Tot Barcelona porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T19:57:23+00:00",
+    "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2026/10/metro-diagonal-l5_opt.jpg",
+    "image_source": "Tot Barcelona",
+    "others": []
    },
    {
     "title": "Sant Esteve suau, però amb una màxima no tan desorbitada",
@@ -1694,6 +1741,18 @@
     "others": []
    },
    {
+    "title": "El petit racó de Londres amagat a l'Eixample de Barcelona on un porter controla qui entra",
+    "summary": "Al mig de les grans avingudes, els edificis modernistes i les característiques illes de l'Eixample de Barcelona s'amaga un petit carrer que sembla tret d'un barri residencial de Londres. Els seus habitatges unifamiliars, els seus jardins i la tranquil·litat que contrasta amb la fressa dels carrers que l'envolten converteixen aquest espai en una de les grans singularitats urbanístiques de la…",
+    "source": "El Nacional",
+    "link": "https://www.elnacional.cat/ca/estil-vida/petit-raco-londres-amagat-eixample-barcelona-on-porter-controla-qui-entra_1745217_102.html",
+    "why": "Elegimos El Nacional porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T20:50:00+01:00",
+    "image": "https://www.elnacional.cat/uploads/s1/52/60/79/68/londres-poblacio-5.jpeg",
+    "image_source": "El Nacional",
+    "others": []
+   },
+   {
     "title": "Els dinars de Nadal poden provocar tensió i angoixa a les persones amb trastorns alimentaris",
     "summary": "(ACN) Els àpats de Nadal poden convertir-se en un moment especialment difícil per a les persones que pateixen un trastorn de la conducta alimentària (TCA). Les trobades familiars, les taules abundants i els comentaris sobre el menjar o el cos poden generar angoixa, por i malestar en unes dates que socialment s’associen a la celebració. […]",
     "source": "Betevé",
@@ -1772,18 +1831,6 @@
     "others": []
    },
    {
-    "title": "Un motorista va morir aquest dijous en una sortida de via en la C-155 a Palau-solità (Barcelona)",
-    "summary": "Un motorista va morir aquest dijous en una sortida de via en la carretera C-155 a Palau-solità i Plegamans (Barcelona), ha informat el Servei Català de Trànsit en un comunicat aquest divendres.",
-    "source": "Europa Press Catalunya",
-    "link": "https://www.aldia.cat/gent/noticia-motorista-va-morir-aquest-dijous-sortida-via-155-palau-solita-barcelona-20261225133616.html",
-    "why": "Elegimos Europa Press Catalunya porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T12:36:16+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225133616_120.jpg",
-    "image_source": "Europa Press Catalunya",
-    "others": []
-   },
-   {
     "title": "El metro de Barcelona adelanta su cierre esta Nochebuena: estos son los horarios especiales de Navidad",
     "summary": "El suburbano dejará de funcionar a las 23:00 horas y los autobuses realizarán su última salida a las diez de la noche; el servicio será ininterrumpido durante Sant Esteve y Nochevieja Otras noticias: Así será la cubierta de cristal que insonorizará la Ronda de Dalt: la alternativa del Ayuntamiento al soterramiento",
     "source": "Metrópoli Abierta",
@@ -1805,42 +1852,6 @@
     "date": "2026-12-24T18:25:12+01:00",
     "image": "https://a2.elespanol.com/k/imgp/cms/asociados/309245.jpg?p=w:1706/h:960&h=tEsJdnFt",
     "image_source": "Metrópoli Abierta",
-    "others": []
-   },
-   {
-    "title": "Les obres de la superilla de l'Eixample van deixar al descobert les petjades d'un bombardeig del 1714",
-    "summary": "Sota els carrers de l'Eixample de Barcelona s'amaguen nombrosos vestigis d'una ciutat que poc tenia a veure amb la que coneixem actualment. Molt abans que Ildefons Cerdà dissenyés la seva característica quadrícula urbanística, aquells terrenys estaven ocupats per camps de conreu, masies i diferents construccions religioses. El 2023, les obres de transformació d'un dels seus carrers van permetre…",
-    "source": "El Nacional",
-    "link": "https://www.elnacional.cat/ca/estil-vida/obres-superilla-eixample-van-deixar-descobert-petjades-bombardeig-1714_1745016_102.html",
-    "why": "Elegimos El Nacional porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T15:40:00+01:00",
-    "image": "https://www.elnacional.cat/uploads/s1/60/26/53/06/barcelona-eixample-ciutat-habitatge-edificis-economia-lloguer-venda.jpeg",
-    "image_source": "El Nacional",
-    "others": []
-   },
-   {
-    "title": "Colau, sobre el discurso del Rey: \"Mi enhorabuena a Spielberg por la dirección. El actor un poco forzado\"",
-    "summary": "La portavoz de Frente Amplio en el Congreso califica de \"forzados\" la interpretación de Felipe VI y el guion de su mensaje navideño y acusa al monarca de no representar la diversidad de España Relacionada: Colau bajará a la arena política en la campaña de las municipales para ‘vender’ su etapa",
-    "source": "Metrópoli Abierta",
-    "link": "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261225/colau-discurso-rey-enhorabuena-spielberg-direccion-actor-forzado/1003742823456_0.html",
-    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T13:04:38+01:00",
-    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/574077.jpg?p=w:1706/h:960&h=IJ3uK6AK",
-    "image_source": "Metrópoli Abierta",
-    "others": []
-   },
-   {
-    "title": "L’avinguda Pasqual Maragall, al peu de Montjuïc",
-    "summary": "«La millor opció, sens dubte, «Jo, ja li he dit a l’alcalde», «Molta gent ho vol». Són frases que vam poder escoltar fa alguns dies en algunes de les converses durant l’aperitiu de Nadal que compartíem periodistes i representants municipals al Saló de Cent. La idea de donar el nom de Pasqual Maragall a un … Continued",
-    "source": "Tot Barcelona",
-    "link": "https://www.totbarcelona.cat/opinio/lavinguda-pasqual-maragall-al-peu-de-montjuic-763470/",
-    "why": "Elegimos Tot Barcelona porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T10:27:07+00:00",
-    "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2026/12/didac-boza-768x768-post-1798194392.png",
-    "image_source": "Tot Barcelona",
     "others": []
    }
   ],
@@ -1913,6 +1924,18 @@
     "also": [
      "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcTdmY0Vrd1IyZlU0RFd2SThIbFBIUGtQSTdRVjZSX25DX0dabzRkRkVJMzAzU21EWThxakhsNjlMRzcwTDZyZTRSTk5lOWpfZl9RYXFhSTNHXzZPV0RGZ0Z0QVJRM3h4X3VCQnFRUDZhVWhuR1RRckJ3SFd6eGUyRVYtN21EbFVHRGM5Q1dzVHM5dlBNemlPYWhXRXgtNDZYajZIeUd5OW9tb18tbjJQaW5ibkI1M05VamMzcllGZk5Td9IBxwFBVV95cUxOZzk2VVo1YkZSY3ZoaldiRHZMcDN6Qy1hZTNWbkFIQ3FtdXNoMFkwVGVxdGhQOTM0ekt4MjVwMGVJWEgwWm81RGZzdzlpaHljbnBjNW1Bak1JN0lPS0g4WE1GWEwzNkR2dWZJa1VIRVlRMlhIRHloSjNEY1VHZnJoMjZVbkNDMGVTYWp1TjJRRXM0aTBMcDZrS1lSMEpfUnRmcjMwd3pIZlp1Y0hJSms2S1Y2Ukt1b1NwNGtaZzZJdlNad1RQTTdN?oc=5"
     ]
+   },
+   {
+    "title": "Gran concert i ballada de Swing",
+    "summary": "Nadal 2026 - Lloc: Ateneu Arenyenc",
+    "source": "Ajuntament d'Arenys de Mar",
+    "link": "http://arenysdemar.cat/document.php?id=50874",
+    "why": "Elegimos Ajuntament d'Arenys de Mar porque incluye datos concretos.",
+    "covered_by": 1,
+    "date": "2026-12-25T22:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
    },
    {
     "title": "Cuina honesta i plats extraordinaris: el gran descobriment gastronòmic de Sant Pol de Mar",
@@ -2164,5 +2187,7 @@
    }
   ]
  },
- "errors": []
+ "errors": [
+  "VilaWeb: la fuente responde pero no publica noticias recientes"
+ ]
 }
