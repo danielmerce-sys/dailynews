@@ -15,7 +15,7 @@ a{color:var(--acc)}button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 header h1{font:700 clamp(1.7rem,4vw,2.5rem)/1.1 var(--head);margin:28px 0 6px}
 .sub{color:var(--mut);font-size:.9rem}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overscroll-behavior-x:none}body{overscroll-behavior-x:none}#main{overflow-anchor:none;overflow-x:clip}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 nav{position:fixed;inset:auto 0 0;z-index:5;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 nav .wrap{display:flex;justify-content:center;gap:36px}
@@ -188,7 +188,7 @@ async function sync() {
     const key = l => l.map(e => e.id).sort().join();
     const changed = key(next) !== key(read);
     read = next; saveRead(); syncState = 'ok';
-    if (changed && data && !document.querySelector('article.drag,article.gone')) render();
+    if (changed && data && !document.querySelector('article.drag,article.gone')) refresh();
     if (justLinked) { justLinked = false; note('Este dispositivo ya está sincronizado'); }
   } catch (e) {
     syncState = e === 401 ? 'clave' : 'red';
@@ -218,7 +218,7 @@ function unread(entry) {
   const links = new Set(entry.links);
   const out = read.filter(r => r.id === entry.id || r.links.some(u => links.has(u)));
   read = read.filter(r => !out.includes(r));
-  out.forEach(r => queue(r.id, null)); saveRead(); render();
+  out.forEach(r => queue(r.id, null)); saveRead(); refresh(true);
 }
 function markRead(s, art, side = 1) {
   if (art.dataset.gone) return;
@@ -227,7 +227,10 @@ function markRead(s, art, side = 1) {
   read.unshift(entry); queue(entry.id, entry); saveRead();
   art.classList.remove('drag'); art.classList.add('gone');
   art.style.transform = `translateX(${side * 110}%)`;
-  setTimeout(() => { fill(art.closest('section')); toast(entry); }, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 230);
+  setTimeout(() => {
+    const y = scrollY;
+    fill(art.closest('section')); scrollTo({top: y, behavior: 'instant'}); toast(entry);
+  }, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 230);
 }
 function swipe(art, s) {
   let x0, y0, dx = 0, id = null, moving = false;
@@ -339,6 +342,17 @@ function fill(sec) {
     sec.append(more);
   }
 }
+// Aplica los cambios de leídas sin mover lo que se está leyendo.
+function refresh(fixed) {
+  if (!data) return;
+  const visible = [...main.querySelectorAll('article')].filter(a => a.getBoundingClientRect().bottom > 0).slice(0, 40)
+    .map(a => [a, a.getBoundingClientRect().top]);
+  const y = scrollY;
+  [...main.children].forEach(fill);
+  const kept = visible.find(([a]) => a.isConnected);
+  scrollTo({top: y && kept && !fixed ? scrollY + kept[0].getBoundingClientRect().top - kept[1] : y, behavior: 'instant'});
+  mark();
+}
 // El menú del pie marca el apartado que se está leyendo.
 const menu = [...document.querySelectorAll('nav a')];
 function mark() {
@@ -347,7 +361,11 @@ function mark() {
   const now = (end ? main.lastElementChild : seen.pop() || main.firstElementChild)?.id;
   menu.forEach(a => a.hash === '#' + now ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
 }
-menu[0].addEventListener('click', e => { e.preventDefault(); history.replaceState(null, '', location.pathname); scrollTo({top: 0}); });
+// Los saltos del menú no crean historial: si no, un gesto de «atrás» al deslizar devolvía al principio.
+menu.forEach((a, i) => a.addEventListener('click', e => {
+  e.preventDefault(); history.replaceState(null, '', i ? a.hash : location.pathname);
+  i ? $(a.hash.slice(1))?.scrollIntoView() : scrollTo({top: 0});
+}));
 addEventListener('scroll', mark, {passive: true}); addEventListener('resize', mark);
 function render() {
   if (!data) return;
