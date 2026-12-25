@@ -1,7 +1,27 @@
-Listo: la sincronización del panel de noticias está en marcha. 200
-{"error":"clave"} 401
-HTTP/2 204 
-access-control-allow-origin: https://danielmerce-sys.github.io
-access-control-allow-headers: Authorization, Content-Type
-access-control-allow-methods: POST
-access-control-max-age: 86400
+1280 inicio Portada sub:false ancho:1280 alto:13256 nav:1280
+390 inicio Portada sub:false ancho:390 alto:23707 nav:390
+333 inicio Portada sub:false ancho:333 alto:23148 nav:333
+390 Locales Barcelona+Locales sub:true ancho:390 alto:23697 nav:390
+333 Locales Barcelona+Locales sub:true ancho:333 alto:23195 nav:333
+1280 Locales Barcelona+Locales sub:true ancho:1280 alto:13256 nav:1280
+390 maresme Maresme+Locales sub:true ancho:390 alto:23697 nav:390
+333 maresme Maresme+Locales sub:true ancho:333 alto:23195 nav:333
+390 maresme -0
+333 maresme 0
+1280 maresme Maresme+Locales sub:true ancho:1280 alto:13256 nav:1280
+1280 maresme 0
+333 mataro Mataró+Locales sub:true ancho:333 alto:23195 nav:333
+333 mataro 0
+390 mataro Mataró+Locales sub:true ancho:390 alto:23697 nav:390
+390 mataro -0
+1280 mataro Mataró+Locales sub:true ancho:1280 alto:13256 nav:1280
+1280 mataro 0
+333 viles Les 3 Viles+Locales sub:true ancho:333 alto:23195 nav:333
+333 viles 0
+390 viles Les 3 Viles+Locales sub:true ancho:390 alto:23697 nav:390
+390 viles 0
+1280 viles Les 3 Viles+Locales sub:true ancho:1280 alto:13256 nav:1280
+1280 viles 0
+333 Nacionales Nacionales sub:false ancho:333 alto:23358 nav:333
+390 Nacionales Nacionales sub:false ancho:390 alto:23861 nav:390
+1280 Nacionales Nacionales sub:false ancho:1280 alto:13219 nav:1280
