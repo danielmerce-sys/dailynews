@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T07:34:26.899588+00:00",
+ "generated": "2026-12-25T08:09:29.657821+00:00",
  "sections": {
   "front": [
    {
@@ -29,6 +29,11 @@
       "link": "https://www.elindependiente.com/internacional/2026/12/24/trump-descarta-de-momento-una-intervencion-militar-en-cuba-no-tiene-petroleo/"
      },
      {
+      "source": "El País",
+      "title": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
+      "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html"
+     },
+     {
       "source": "20minutos",
       "title": "Trump rebaja las expectativas sobre una intervención militar en Cuba: \"No tiene petróleo\"",
       "link": "https://www.20minutos.es/internacional/trump-rebaja-las-expectativas-sobre-una-intervencion-militar-cuba-no-tiene-petroleo_7077650_0.html"
@@ -47,11 +52,6 @@
       "source": "El Confidencial",
       "title": "Trump decidirá \"en las próximas semanas\" si es necesaria una intervención militar en Cuba",
       "link": "https://www.elconfidencial.com/mundo/2026-12-24/trump-evalua-intervencion-militar-cuba-1tps_4493825/"
-     },
-     {
-      "source": "El País",
-      "title": "Rubio rebaja las expectativas sobre una operación inminente en Cuba y Trump asegura: “No tiene petróleo”",
-      "link": "https://elpais.com/us/2026-12-24/rubio-rebaja-las-expectativas-sobre-una-operacion-inminente-en-cuba-y-trump-asegura-no-tiene-petroleo.html"
      }
     ],
     "also": [],
@@ -100,53 +100,6 @@
      }
     ],
     "also": [],
-    "section": "national"
-   },
-   {
-    "title": "Vídeo | El discurso completo del rey Felipe VI por Navidad",
-    "summary": "El Rey ha pronunciado su decimotercer mensaje navideño, apenas 24 horas después de la constitución de las Cortes Generales y a cuatro días de iniciar la ronda de consultas con los partidos políticos.",
-    "source": "Antena 3",
-    "link": "https://www.antena3.com/noticias/espana/discurso-navidad-rey-felipe-video-directo_202612246b2d7775a7447d0a78c98f8a.html",
-    "why": "Elegimos Antena 3 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. HuffPost, El País, La Vanguardia aportan menos detalle.",
-    "covered_by": 7,
-    "date": "2026-12-24T20:50:13+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/12/24/EB9EB95C-D535-4EAC-9E08-DD5FEB1B6216/felipe_96.jpg?crop=1600,900,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "Antena 3",
-    "others": [
-     {
-      "source": "HuffPost",
-      "title": "Lee el mensaje navideño completo del rey Felipe en la Nochebuena de 2026",
-      "link": "https://www.huffingtonpost.es/politica/lee-mensaje-navideno-completo-rey-felipe-2026-f202612.html"
-     },
-     {
-      "source": "El País",
-      "title": "Lea aquí el discurso íntegro de Navidad de Felipe VI",
-      "link": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Lee aquí el discurso íntegro de Nochebuena de Felipe VI",
-      "link": "https://www.lavanguardia.com/politica/20261224/11716753/lee-discurso-integro-nochebuena-felipe-vi.html"
-     },
-     {
-      "source": "El Debate",
-      "title": "Lea íntegro el discurso de Navidad del Rey Felipe VI",
-      "link": "https://www.eldebate.com/espana/casa-real/20261224/lea-integro-discurso-navidad-rey-felipe-vi_494773.html"
-     },
-     {
-      "source": "laSexta",
-      "title": "Última hora política, en directo | Feijóo respalda el \"lúcido y reconfortante\" discurso de Felipe VI: \"Seamos parte de ese gran abrazo\"",
-      "link": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html"
-     },
-     {
-      "source": "El Independiente",
-      "title": "Feijóo, sobre el discurso del rey: \"Ha sido un diagnóstico certero, lúcido y reconfortante\"",
-      "link": "https://www.elindependiente.com/espana/2026/12/25/feijoo-sobre-el-discurso-del-rey-ha-sido-un-diagnostico-certero-lucido-y-reconfortante/"
-     }
-    ],
-    "also": [
-     "https://www.eldebate.com/espana/20261225/partido-popular-califica-lucido-reconfortante-mensaje-navidad-felipe-vi_495228.html"
-    ],
     "section": "national"
    },
    {
@@ -251,14 +204,14 @@
       "link": "https://www.elmundo.es/espana/2026/12/24/6b2cde10fc6c83a11b8b45f7.html"
      },
      {
-      "source": "Europa Press",
-      "title": "Sánchez se despide de las tropas militares en el extranjero en su último mensaje navideño: \"Ha sido un inmenso honor\"",
-      "link": "https://www.europapress.es/seguridad-y-defensa/noticia-sanchez-despide-tropas-militares-extranjero-ultimo-mensaje-navideno-sido-inmenso-honor-20261224101731.html"
-     },
-     {
       "source": "20minutos",
       "title": "Sánchez se despide de las tropas españolas en el exterior en su último mensaje navideño: \"Ha sido un honor\"",
       "link": "https://www.20minutos.es/nacional/sanchez-se-despide-las-tropas-espanolas-exterior-su-ultimo-mensaje-navideno-ha-sido-un-inmenso-honor_7077472_0.html"
+     },
+     {
+      "source": "Europa Press",
+      "title": "Sánchez se despide de las tropas militares en el extranjero en su último mensaje navideño: \"Ha sido un inmenso honor\"",
+      "link": "https://www.europapress.es/seguridad-y-defensa/noticia-sanchez-despide-tropas-militares-extranjero-ultimo-mensaje-navideno-sido-inmenso-honor-20261224101731.html"
      },
      {
       "source": "El Independiente",
@@ -308,6 +261,41 @@
     "section": "international"
    },
    {
+    "title": "Se va Clint Eastwood, llega Cayetana",
+    "summary": "Aunque España sea ahora mismo solo un pequeño apéndice de Europa, que, por si fuera poco, ya no es lo que era, podemos darnos el gusto […]",
+    "source": "The Objective",
+    "link": "https://theobjective.com/elsubjetivo/opinion/2026-12-25/clint-eastwood-cayetana-articulo-gonzalez-quiros/",
+    "why": "Elegimos The Objective porque fue la versión mejor valorada según nuestros criterios. La Vanguardia aporta menos detalle.",
+    "covered_by": 5,
+    "date": "2026-12-25T04:25:00+00:00",
+    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/tezanos_sanchez_1012-469x317.jpg",
+    "image_source": "The Objective",
+    "others": [
+     {
+      "source": "Libertad Digital",
+      "title": "La España de Clint Eastwood: ruta por los escenarios de sus películas más míticas",
+      "link": "https://www.libertaddigital.com/cultura/cine/2026-12-24/la-espana-de-clint-eastwood-ruta-por-los-escenarios-de-western-donde-rodo-sus-peliculas-7509348/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Las lecciones de Clint Eastwood",
+      "link": "https://www.lavanguardia.com/deportes/20261225/11716479/lecciones-clint-eastwood.html"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Confirman la causa de la muerte de Clint Eastwood a los 96 años en su rancho de California",
+      "link": "https://www.antena3.com/noticias/cultura/confirman-causa-muerte-clint-eastwood-96-anos-rancho-california_202612246b2d51cea7447d0a78c9807a.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Se revelan las causas de la muerte de Clint Eastwood a los 96 años",
+      "link": "https://www.20minutos.es/gente/se-revelan-las-causas-muerte-clint-eastwood-los-96-anos_7077422_0.html"
+     }
+    ],
+    "also": [],
+    "section": "national"
+   },
+   {
     "title": "Estados Unidos y China prorrogan su tregua arancelaria hasta julio de 2027",
     "summary": "Estados Unidos y China acordaron prorrogar por seis meses, hasta el 10 de julio de 2027, la congelación de los aranceles surgidos de la guerra comercial iniciada por Donald Trump. Este acuerdo va de la mano del fortalecimiento de las relaciones entre los dos países, según anunció el mandatario estadounidense.",
     "source": "France 24",
@@ -342,51 +330,86 @@
     "section": "international"
    },
    {
-    "title": "Bolivia confirma el rescate de 26 mineros de un yacimiento de oro inundado a raíz de El Niño",
-    "summary": "Luego de estar durante más de dos días atrapados por una inundación en un yacimiento de extracción de oro en el departamento de la Paz, en el occidente de Bolivia, 26 mineros fueron rescatados con vida por los servicios de emergencia. El Gobierno del presidente Rodrigo Paz también informó que durante la emergencia falleció un trabajador y aseguró que las fuertes lluvias en la zona se deben al…",
-    "source": "France 24",
-    "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-bolivia-confirma-el-rescate-de-26-mineros-de-un-yacimiento-de-oro-inundado-a-ra%C3%ADz-de-el-ni%C3%B1o",
-    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-24T21:28:13+00:00",
-    "image": "https://s.france24.com/media/display/9223c268-ffe0-11f1-93bc-93f4f5b28d02/w:1024/p:16x9/73b2c2cfc61fb373525235d081fbffa0962773d8.jpg",
-    "image_source": "France 24",
+    "title": "Ucrania y Rusia se acusan mutuamente de violar la tregua de Navidad",
+    "summary": "La Fuerza Aérea ucraniana denuncia la entrada de un dron ruso, horas después de que Moscú acusara a Kiev de más de 300 violaciones del alto el fuego Entra en vigor la primera de las tres treguas navideñas entre Rusia y Ucrania Rusia ha denunciado este jueves 346 presuntas violaciones del alto el fuego por parte del Ejército ucraniano en el primer día de la tregua navideña , según el Ministerio de…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/internacional/ucrania-rusia-acusan-mutuamente-violar-tregua-navidad_1_13758322.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 5,
+    "date": "2026-12-24T13:04:20+00:00",
+    "image": "https://static.eldiario.es/clip/d46cc724-4ddd-4322-88cf-d0552d036c4e_16-9-discover-aspect-ratio_default_1158656.jpg",
+    "image_source": "elDiario.es",
     "others": [
      {
-      "source": "La Vanguardia",
-      "title": "Rescatados con vida 26 mineros en un yacimiento inundado en Bolivia",
-      "link": "https://www.lavanguardia.com/internacional/20261224/11716261/rescatados-vida-26-mineros-yacimiento-inundado-bolivia.html"
+      "source": "Euronews",
+      "title": "Rusia y Ucrania se acusan de violar el alto el fuego navideño en su primer día",
+      "link": "https://es.euronews.com/2026/12/25/rusia-y-ucrania-se-acusan-de-violar-el-alto-el-fuego-navideno-en-su-primer-dia"
      },
      {
       "source": "Antena 3",
-      "title": "Rescatan con vida a 25 mineros en Bolivia y a otro fallecido tras casi dos días atrapados",
-      "link": "https://www.antena3.com/noticias/mundo/rescatan-vida-25-mineros-bolivia-otro-fallecido-casi-dos-dias-atrapados_202612246b2cbb62a7447d0a78c93673.html"
+      "title": "Entra en vigor la primera de las treguas navideñas entre Ucrania y Rusia mientras se acusan de violar lo pactado",
+      "link": "https://www.antena3.com/noticias/mundo/entra-vigor-primer-tres-treguas-navidenas-pactadas-ucrania-rusia_202612246b2cb399e379b114e4e39548.html"
      },
      {
-      "source": "El País",
-      "title": "Rescatados con vida 26 mineros que quedaron atrapados bajo tierra por una riada en Bolivia",
-      "link": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html"
+      "source": "laSexta",
+      "title": "Guerra Rusia - Ucrania, en directo | Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
+      "link": "https://www.lasexta.com/noticias/internacional/guerra-rusia-ucrania-directo-rusia-ucrania-celebran-navidad-acusaciones-cruzadas-incumplir-alto-fuego-ataques-drones-fuego-artilleria_202612256b2e2204ca3ee244ee0b68cb.html"
+     },
+     {
+      "source": "France 24",
+      "title": "Rusia y Ucrania se acusan de ataques, pero mantienen la tregua por la Navidad católica",
+      "link": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica"
      }
     ],
     "also": [],
     "section": "international"
    },
    {
-    "title": "Muere un motorista de 26 años en un accidente con un turismo en Les Corts",
-    "summary": "Con esta víctima, ya son 18 las personas fallecidas en siniestros de tráfico en Barcelona en lo que va de año Más noticias sobre Accidentes",
-    "source": "Metrópoli Abierta",
-    "link": "https://metropoliabierta.elespanol.com/les-corts/20261224/muere-motorista-anos-accidente-turismo-corts/1003742823326_0.html",
-    "why": "Elegimos Metrópoli Abierta porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-24T12:32:05+01:00",
-    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/438246.png?p=c:1710:960:nowe:210:118/w:1706/h:960&h=paxbXI85",
-    "image_source": "Metrópoli Abierta",
+    "title": "Prisión provisional para un ladrón con 86 antecedentes detenido en Barcelona",
+    "summary": "El juez aprecia un riesgo elevado de reiteración y atiende la petición del Ayuntamiento, que ejerce la acusación y suma seis encarcelamientos por esta vía",
+    "source": "El País Cataluña",
+    "link": "https://elpais.com/espana/catalunya/2026-12-24/prision-provisional-para-un-ladron-con-86-antecedentes-detenido-en-barcelona.html",
+    "why": "Elegimos El País Cataluña porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 5,
+    "date": "2026-12-24T10:05:10+00:00",
+    "image": "https://imagenes.elpais.com/resizer/v2/QPASKF7QTZACFABRAXYPGC7IVA.jpg?auth=1fee6de3eeedf6a36668beda63e63208416d6b4f3d7e329f20b79de69a343d6b",
+    "image_source": "El País Cataluña",
     "others": [
      {
-      "source": "La Vanguardia Barcelona",
-      "title": "Un motorista de 26 años muere al colisionar con un turismo en la Diagonal",
-      "link": "https://www.lavanguardia.com/local/barcelona/20261224/11716530/motorista-26-anos-muere-colisionar-turismo-diagonal.html"
+      "source": "20minutos Barcelona",
+      "title": "Prisión provisional para un multirreincidente con 86 antecedentes",
+      "link": "https://www.20minutos.es/cataluna/barcelona/prision-provisional-para-un-multirreincidente-con-86-antecedentes_7077530_0.html"
      },
+     {
+      "source": "Ajuntament de Barcelona",
+      "title": "Presó provisional per a un multireincident amb 86 antecedents policials",
+      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/24/preso-provisional-per-a-un-multireincident-amb-86-antecedents-policials/"
+     },
+     {
+      "source": "Catalunya Press",
+      "title": "A presó un multirreincidente amb 86 antecedents per un presumpte furt a Barcelona",
+      "link": "https://www.catalunyapress.cat/article/barcelona/2026-12-24/6145234-preso-multirreincidente-amb-86-antecedents-per-presumpte-furt-barcelona"
+     },
+     {
+      "source": "Metrópoli Abierta",
+      "title": "Prisión para un conocido ladrón de Barcelona con 86 antecedentes: un experto en robar ropa en comercios del centro",
+      "link": "https://metropoliabierta.elespanol.com/sucesos/20261224/prision-conocido-ladron-barcelona-antecedentes-experto-robar-ropa-comercios-centro/1003742823284_0.html"
+     }
+    ],
+    "also": [],
+    "section": "barcelona"
+   },
+   {
+    "title": "Un jove de 26 anys mor en un accident de moto a la Diagonal de Barcelona",
+    "summary": "La capital catalana suma 18 víctimes mortals en accidents de trànsit enguany",
+    "source": "Catalunya Press",
+    "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-24/6145207-jove-26-anys-mor-accident-moto-diagonal-barcelona",
+    "why": "Elegimos Catalunya Press porque incluye datos concretos, tiene un titular claro y sobrio. Nació Digital, Ajuntament de Barcelona aportan menos detalle.",
+    "covered_by": 5,
+    "date": "2026-12-24T17:55:56+01:00",
+    "image": "https://www.catalunyapress.cat/images/showid/8286839",
+    "image_source": "Catalunya Press",
+    "others": [
      {
       "source": "Nació Digital",
       "title": "Mor un motorista de 26 anys en un accident a la Diagonal de Barcelona",
@@ -396,10 +419,20 @@
       "source": "Ajuntament de Barcelona",
       "title": "Mor un motorista en un sinistre de trànsit a Les Corts",
       "link": "https://ajuntament.barcelona.cat/premsa/2026/12/24/mor-un-motorista-en-un-sinistre-de-transit-a-les-corts-3/"
+     },
+     {
+      "source": "Metrópoli Abierta",
+      "title": "Muere un motorista de 26 años en un accidente con un turismo en Les Corts",
+      "link": "https://metropoliabierta.elespanol.com/les-corts/20261224/muere-motorista-anos-accidente-turismo-corts/1003742823326_0.html"
+     },
+     {
+      "source": "La Vanguardia Barcelona",
+      "title": "Un motorista de 26 años muere al colisionar con un turismo en la Diagonal",
+      "link": "https://www.lavanguardia.com/local/barcelona/20261224/11716530/motorista-26-anos-muere-colisionar-turismo-diagonal.html"
      }
     ],
     "also": [],
-    "section": "local"
+    "section": "barcelona"
    },
    {
     "title": "Desconvocada la vaga del servei de neteja a Badalona després d'arribar a un acord amb l'empresa",
@@ -407,7 +440,7 @@
     "source": "Nació Digital",
     "link": "https://naciodigital.cat/societat/desconvocada-la-vaga-del-servei-de-neteja-a-badalona-despres-darribar-a-un-acord-amb-lempresa.html",
     "why": "Elegimos Nació Digital porque tiene un titular claro y sobrio.",
-    "covered_by": 4,
+    "covered_by": 5,
     "date": "2026-12-24T20:44:39+01:00",
     "image": "https://naciodigital.cat/jpg-media/articulos-817934-social.jpg",
     "image_source": "Nació Digital",
@@ -426,70 +459,52 @@
       "source": "El Nacional",
       "title": "Desconvocada la vaga del servei de neteja a Badalona després de l'acord entre treballadors i FCC",
       "link": "https://www.elnacional.cat/ca/societat/vaga-escombraries-badalona-aquest-nadal-malestar-veinal-carrers-plens-brossa_1745049_102.html"
-     }
-    ],
-    "section": "local"
-   },
-   {
-    "title": "Els museus i centres d’exposicions municipals han rebut gairebé 3,6 milions de visitants durant el 2026",
-    "summary": "El Museu d’Història de Barcelona, el Museu Picas.so, el Castell de Montjuïc i el Museu de Ciències Naturals de Barcelona lideren les visites.",
-    "source": "Ajuntament de Barcelona",
-    "link": "https://ajuntament.barcelona.cat/premsa/2026/12/24/els-museus-i-centres-dexposicions-municipals-han-rebut-gairebe-36-milions-de-visitants-durant-el-2026/",
-    "why": "Elegimos Ajuntament de Barcelona porque incluye datos concretos, tiene un titular claro y sobrio. El Nacional aporta menos detalle.",
-    "covered_by": 3,
-    "date": "2026-12-24T15:55:57+00:00",
-    "image": "https://www.elnacional.cat/uploads/s1/40/94/23/41/exposicio-picasso-en-foto-museu-barcelona.jpeg",
-    "image_source": "El Nacional",
-    "others": [
-     {
-      "source": "El Nacional",
-      "title": "Aquests han estat els museus municipals de Barcelona més visitats el 2026",
-      "link": "https://www.elnacional.cat/ca/barcelona/aquests-han-estat-museus-municipals-barcelona-mes-visitats-2026_1745007_102.html"
      },
      {
-      "source": "Betevé",
-      "title": "El MUHBA desbanca el Picasso com el museu municipal més visitat de la ciutat el 2026",
-      "link": "https://beteve.cat/cultura/muhba-desbanca-picasso-museu-mes-visitat-barcelona-2026/"
+      "source": "Catalunya Press",
+      "title": "CCOO anuncia accions legals contra Albiol per la vaga de neteja a Badalona",
+      "link": "https://www.catalunyapress.cat/article/badalona/2026-12-24/6145111-ccoo-anuncia-accions-legals-contra-albiol-per-vaga-neteja-badalona"
      }
     ],
-    "also": [],
-    "section": "local"
+    "also": [
+     "https://www.vilaweb.cat/noticies/ccoo-accions-legals-albiol-dret-vaga-badalona/"
+    ],
+    "section": "barcelona"
    }
   ],
   "national": [
    {
-    "title": "Se va Clint Eastwood, llega Cayetana",
-    "summary": "Aunque España sea ahora mismo solo un pequeño apéndice de Europa, que, por si fuera poco, ya no es lo que era, podemos darnos el gusto […]",
-    "source": "The Objective",
-    "link": "https://theobjective.com/elsubjetivo/opinion/2026-12-25/clint-eastwood-cayetana-articulo-gonzalez-quiros/",
-    "why": "Elegimos The Objective porque fue la versión mejor valorada según nuestros criterios. La Vanguardia aporta menos detalle.",
+    "title": "Lee el mensaje navideño completo del rey Felipe en la Nochebuena de 2026",
+    "summary": "Buenas noches. ]]>",
+    "source": "HuffPost",
+    "link": "https://www.huffingtonpost.es/politica/lee-mensaje-navideno-completo-rey-felipe-2026-f202612.html",
+    "why": "Elegimos HuffPost porque incluye datos concretos, tiene un titular claro y sobrio. El País, La Vanguardia, El Debate aportan menos detalle.",
     "covered_by": 5,
-    "date": "2026-12-25T04:25:00+00:00",
-    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/tezanos_sanchez_1012-469x317.jpg",
-    "image_source": "The Objective",
+    "date": "2026-12-24T21:11:05+01:00",
+    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/24/6b2d7daf4880d2-12524252.jpeg",
+    "image_source": "20minutos",
     "others": [
      {
-      "source": "Libertad Digital",
-      "title": "La España de Clint Eastwood: ruta por los escenarios de sus películas más míticas",
-      "link": "https://www.libertaddigital.com/cultura/cine/2026-12-24/la-espana-de-clint-eastwood-ruta-por-los-escenarios-de-western-donde-rodo-sus-peliculas-7509348/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+      "source": "20minutos",
+      "title": "El recuerdo de Adamuz y Urda, la crisis de la vivienda y una llamada a la concordia: lee íntegro el discurso de Navidad de Felipe VI",
+      "link": "https://www.20minutos.es/nacional/recuerdo-adamuz-urda-crisis-vivienda-una-llamada-concordia-lee-integro-discurso-navidad-felipe-vi_7077596_0.html"
+     },
+     {
+      "source": "El País",
+      "title": "Lea aquí el discurso íntegro de Navidad de Felipe VI",
+      "link": "https://elpais.com/espana/2026-12-24/lea-aqui-el-discurso-integro-de-navidad-de-felipe-vi.html"
      },
      {
       "source": "La Vanguardia",
-      "title": "Las lecciones de Clint Eastwood",
-      "link": "https://www.lavanguardia.com/deportes/20261225/11716479/lecciones-clint-eastwood.html"
+      "title": "Lee aquí el discurso íntegro de Nochebuena de Felipe VI",
+      "link": "https://www.lavanguardia.com/politica/20261224/11716753/lee-discurso-integro-nochebuena-felipe-vi.html"
      },
      {
-      "source": "Antena 3",
-      "title": "Confirman la causa de la muerte de Clint Eastwood a los 96 años en su rancho de California",
-      "link": "https://www.antena3.com/noticias/cultura/confirman-causa-muerte-clint-eastwood-96-anos-rancho-california_202612246b2d51cea7447d0a78c9807a.html"
-     },
-     {
-      "source": "20minutos",
-      "title": "Se revelan las causas de la muerte de Clint Eastwood a los 96 años",
-      "link": "https://www.20minutos.es/gente/se-revelan-las-causas-muerte-clint-eastwood-los-96-anos_7077422_0.html"
+      "source": "El Debate",
+      "title": "Lea íntegro el discurso de Navidad del Rey Felipe VI",
+      "link": "https://www.eldebate.com/espana/casa-real/20261224/lea-integro-discurso-navidad-rey-felipe-vi_494773.html"
      }
-    ],
-    "also": []
+    ]
    },
    {
     "title": "El Gobierno de Ayuso aprueba otros 426 millones de euros para Quirón y Ribera Salud",
@@ -543,34 +558,6 @@
     ]
    },
    {
-    "title": "El Rey llama a no normalizar \"el clima de división\" y pide respeto en \"la contienda política\" en la nueva Legislatura",
-    "summary": "Defiende \"profundidad y sosiego\" en el debate sobre la inmigración y reconoce la inquietud por la vivienda entre los españoles",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/nacional/noticia-rey-llama-no-normalizar-clima-division-pide-respeto-contienda-politica-nueva-legislatura-20261224211042.html",
-    "why": "Elegimos Europa Press porque tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-24T20:10:42+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261224211042_120.jpg",
-    "image_source": "Europa Press",
-    "others": [
-     {
-      "source": "La Razón",
-      "title": "El Rey llama a la \"concordia\" y al \"respeto\" a las puertas de la nueva etapa política",
-      "link": "https://www.larazon.es/espana/rey-llama-concordia-respeto-puertas-nueva-etapa-politica_202612246b2d7af3182d56027db82865.html"
-     },
-     {
-      "source": "Cadena SER",
-      "title": "Felipe VI llama al \"abrazo\" entre españoles y pide que la nueva legislatura tenga \"respeto y concordia\" y no normalice \"el clima de enfrentamiento y división\"",
-      "link": "https://cadenaser.com/nacional/2026/12/24/felipe-vi-llama-al-abrazo-entre-espanoles-y-pide-que-la-nueva-legislatura-tenga-respeto-y-concordia-y-no-normalice-el-clima-de-enfrentamiento-y-division-cadena-ser/"
-     },
-     {
-      "source": "El País",
-      "title": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
-      "link": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
-     }
-    ]
-   },
-   {
     "title": "Supermercados abiertos hoy, 25 de diciembre: horarios de Mercadona, Carrefour, Lidl, Aldi y Dia en Navidad",
     "summary": "La mayoría de las grandes cadenas de alimentación permanecerán cerradas este viernes, aunque algunos establecimientos abrirán sus puertas con horarios especiales",
     "source": "La Razón",
@@ -594,6 +581,70 @@
     ]
    },
    {
+    "title": "Última hora política, en directo | Feijóo respalda el \"lúcido y reconfortante\" discurso de Felipe VI: \"Seamos parte de ese gran abrazo\"",
+    "summary": "El presidente del PP, Alberto Núñez Feijóo, ha respaldado el \"lúcido y reconfortante\" discurso de Navidad del Rey Felipe VI, del que ha destacado su diagnóstico \"certero\" acerca de las preocupaciones de los españoles.",
+    "source": "laSexta",
+    "link": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html",
+    "why": "Elegimos laSexta porque ofrece un resumen más completo. El Debate aporta menos detalle.",
+    "covered_by": 3,
+    "date": "2026-12-25T09:03:54+01:00",
+    "image": "https://fotografias.lasexta.com/clipping/cmsimages01/2026/03/17/EB51C144-AF9E-452D-A6DD-948010AD260A/feijoo-felipe-saludan-acto-palacio-real_96.jpg?crop=1600,900,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "laSexta",
+    "others": [
+     {
+      "source": "El Independiente",
+      "title": "Feijóo, sobre el discurso del rey: \"Ha sido un diagnóstico certero, lúcido y reconfortante\"",
+      "link": "https://www.elindependiente.com/espana/2026/12/25/feijoo-sobre-el-discurso-del-rey-ha-sido-un-diagnostico-certero-lucido-y-reconfortante/"
+     },
+     {
+      "source": "El Debate",
+      "title": "El Partido Popular califica de «lúcido y reconfortante» el mensaje de Navidad de Felipe VI",
+      "link": "https://www.eldebate.com/espana/20261225/partido-popular-califica-lucido-reconfortante-mensaje-navidad-felipe-vi_495228.html"
+     }
+    ]
+   },
+   {
+    "title": "El Rey llama a no normalizar \"el clima de división\" y pide respeto en \"la contienda política\" en la nueva Legislatura",
+    "summary": "Defiende \"profundidad y sosiego\" en el debate sobre la inmigración y reconoce la inquietud por la vivienda entre los españoles",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/nacional/noticia-rey-llama-no-normalizar-clima-division-pide-respeto-contienda-politica-nueva-legislatura-20261224211042.html",
+    "why": "Elegimos Europa Press porque tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-24T20:10:42+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261224211042_120.jpg",
+    "image_source": "Europa Press",
+    "others": [
+     {
+      "source": "Cadena SER",
+      "title": "Felipe VI llama al \"abrazo\" entre españoles y pide que la nueva legislatura tenga \"respeto y concordia\" y no normalice \"el clima de enfrentamiento y división\"",
+      "link": "https://cadenaser.com/nacional/2026/12/24/felipe-vi-llama-al-abrazo-entre-espanoles-y-pide-que-la-nueva-legislatura-tenga-respeto-y-concordia-y-no-normalice-el-clima-de-enfrentamiento-y-division-cadena-ser/"
+     },
+     {
+      "source": "El País",
+      "title": "El Rey insta en su mensaje de Navidad a superar el clima de división en la nueva etapa política",
+      "link": "https://elpais.com/espana/2026-12-24/el-rey-insta-en-su-mensaje-de-navidad-a-superar-el-clima-de-division-en-la-nueva-etapa-politica.html"
+     }
+    ]
+   },
+   {
+    "title": "El Rey alerta sobre el «deterioro del Estado de bienestar y algunos servicios públicos»",
+    "summary": "Al previsible llamamiento a la concordia y a la convivencia entre españoles, el Rey ha añadido en su mensaje de Navidad un componente socioeconómico de calado al advertir -sin ambages ni medias tintas- sobre la «preocupante sensación de deterioro del Estado de bienestar» , «la degradación de algunos servicios públicos» o la «pérdida de poder adquisitivo». Todo ello en un contexto en el que «los…",
+    "source": "ABC",
+    "link": "https://www.abc.es/espana/casa-real/rey-alerta-sobre-deterioro-estado-bienestar-servicios-20261224211005-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-25T08:58:06+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/24/007_JST_0448-k3kF-RugG4mSkzAJjHcfxRyi4rKJ-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": [
+     {
+      "source": "laSexta",
+      "title": "Felipe VI advierte sobre la \"preocupante sensación de deterioro\" del Estado del bienestar en la ciudadanía",
+      "link": "https://www.lasexta.com/noticias/nacional/felipe-advierte-preocupante-sensacion-deterioro-estado-bienestar-ciudadania_202612256b2e1ff4e379b114e4e420ec.html"
+     }
+    ]
+   },
+   {
     "title": "Nissan se dispara un 12,7% en la bolsa de Tokio ante sus posibles alianzas con Toyota y Honda",
     "summary": "Medios japoneses han informado sobre la posibilidad de que la empresa, en pleno proceso de reestructuración, firme alianzas con sus rivales Honda y Toyota Honda y Nissan se alían en software y exploran “oportunidades de colaboración” tras la fusión fallida El fabricante japonés de vehículos Nissan se disparó este jueves un 12,7% en la Bolsa de Tokio, tras las informaciones en medios japoneses…",
     "source": "elDiario.es",
@@ -608,24 +659,6 @@
       "source": "La Vanguardia",
       "title": "Toyota, Nissan y Honda valoran alianzas para enfrentarse a la competencia de China",
       "link": "https://www.lavanguardia.com/economia/20261224/11716513/toyota-nissan-honda-valoran-alianzas-enfrentarse-competencia-china.html"
-     }
-    ]
-   },
-   {
-    "title": "Álvarez de Toledo traslada su apoyo al presidente del Parlamento de Ucrania y asegura que viajará al país cuanto antes",
-    "summary": "La nueva presidenta del Congreso, Cayetana Álvarez de Toledo, ha mantenido este jueves una conversación telefónica con el presidente del Parlamento de Ucrania, Ruslán Stefanchuk, a quien ha expresado su apoyo al pueblo ucraniano ante la invasión rusa, y se ha comprometido a visitar cuanto antes el país.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/nacional/noticia-alvarez-toledo-traslada-apoyo-presidente-parlamento-ucrania-asegura-viajara-pais-cuanto-antes-20261224131808.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-24T12:18:08+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261224131808_120.jpg",
-    "image_source": "Europa Press",
-    "others": [
-     {
-      "source": "20minutos",
-      "title": "Álvarez de Toledo viajará a Ucrania para trasladar el apoyo de España tras hablar con el presidente de su Parlamento",
-      "link": "https://www.20minutos.es/nacional/alvarez-toledo-viajara-ucrania-para-trasladar-apoyo-espana-tras-hablar-con-presidente-su-parlamento_7077571_0.html"
      }
     ]
    },
@@ -862,43 +895,37 @@
     "image": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/22/1521649536-RRxEazVfEFFUdLg4nVGbLQL-1200x840@diario_abc.jpg",
     "image_source": "ABC",
     "others": []
-   },
-   {
-    "title": "El insólito milagro de Nochebuena que hizo olvidar la guerra a nazis y estadounidenses",
-    "summary": "Los milagros existen. Y más todavía en fechas navideñas. En medio del fragor de una Europa que ardía durante la Segunda Guerra Mundial, la Nochebuena de 1944 abrió una grieta luminosa en la oscuridad. Mientras aliados y alemanes se debatían entre el frío y la barbarie, el espíritu de la Navidad logró colarse entre los árboles de los bosques belgas, y propició un prodigio que pocas veces se ha…",
-    "source": "ABC",
-    "link": "https://www.abc.es/podcast/estamos-en-la-historia/insolito-milagro-nochebuena-hizo-olvidar-guerra-nazis-20261225024500-aud.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T07:52:38+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/podcast/2026/12/25/batalla_1080x1080-RuCMmsJ1U7M1pEjY1Fzud4L-1200x1200@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
    }
   ],
   "international": [
    {
-    "title": "Rusia y Ucrania se acusan de ataques, pero mantienen la tregua por la Navidad católica",
-    "summary": "Rusia y Ucrania se acusaron este jueves 24 de diciembre de sendas violaciones durante la primera de las tres treguas para las fiestas navideñas, que entró en vigor la pasada medianoche, pero constataron que en términos generales el acuerdo se está cumpliendo pese a las infracciones.",
+    "title": "Bolivia confirma el rescate de 26 mineros de un yacimiento de oro inundado a raíz de El Niño",
+    "summary": "Luego de estar durante más de dos días atrapados por una inundación en un yacimiento de extracción de oro en el departamento de la Paz, en el occidente de Bolivia, 26 mineros fueron rescatados con vida por los servicios de emergencia. El Gobierno del presidente Rodrigo Paz también informó que durante la emergencia falleció un trabajador y aseguró que las fuertes lluvias en la zona se deben al…",
     "source": "France 24",
-    "link": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica",
+    "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-bolivia-confirma-el-rescate-de-26-mineros-de-un-yacimiento-de-oro-inundado-a-ra%C3%ADz-de-el-ni%C3%B1o",
     "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 3,
-    "date": "2026-12-25T01:12:21+00:00",
-    "image": "https://s.france24.com/media/display/c2f4b854-fffc-11f1-bc58-c96e65c7c051/w:1024/p:16x9/2026-12-24T171348Z-648457342-RC2GEPA14FIJ-RTRMADP-3-CHRISTMAS-SEASON-UKRAINE.jpg",
+    "covered_by": 4,
+    "date": "2026-12-24T21:28:13+00:00",
+    "image": "https://s.france24.com/media/display/9223c268-ffe0-11f1-93bc-93f4f5b28d02/w:1024/p:16x9/73b2c2cfc61fb373525235d081fbffa0962773d8.jpg",
     "image_source": "France 24",
     "others": [
      {
-      "source": "elDiario.es",
-      "title": "Ucrania y Rusia se acusan mutuamente de violar la tregua de Navidad",
-      "link": "https://www.eldiario.es/internacional/ucrania-rusia-acusan-mutuamente-violar-tregua-navidad_1_13758322.html"
+      "source": "La Vanguardia",
+      "title": "Rescatados con vida 26 mineros en un yacimiento inundado en Bolivia",
+      "link": "https://www.lavanguardia.com/internacional/20261224/11716261/rescatados-vida-26-mineros-yacimiento-inundado-bolivia.html"
      },
      {
       "source": "Antena 3",
-      "title": "Entra en vigor la primera de las treguas navideñas entre Ucrania y Rusia mientras se acusan de violar lo pactado",
-      "link": "https://www.antena3.com/noticias/mundo/entra-vigor-primer-tres-treguas-navidenas-pactadas-ucrania-rusia_202612246b2cb399e379b114e4e39548.html"
+      "title": "Rescatan con vida a 25 mineros en Bolivia y a otro fallecido tras casi dos días atrapados",
+      "link": "https://www.antena3.com/noticias/mundo/rescatan-vida-25-mineros-bolivia-otro-fallecido-casi-dos-dias-atrapados_202612246b2cbb62a7447d0a78c93673.html"
+     },
+     {
+      "source": "El País",
+      "title": "Rescatados con vida 26 mineros que quedaron atrapados bajo tierra por una riada en Bolivia",
+      "link": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html"
      }
-    ]
+    ],
+    "also": []
    },
    {
     "title": "Rusia prohíbe la entrada a 150 representantes europeos en respuesta a las últimas sanciones de la UE",
@@ -944,29 +971,6 @@
       "source": "Libertad Digital",
       "title": "León XIV recupera la solemnidad de la liturgia tradicional para celebrar su segunda Navidad como Papa",
       "link": "https://www.libertaddigital.com/internacional/europa/2026-12-24/leon-xiv-recupera-la-solemnidad-de-la-liturgia-tradicional-para-celebrar-su-segunda-navidad-como-papa-7509493/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     }
-    ]
-   },
-   {
-    "title": "ONU: La Asamblea General designa a la guyanesa Catherine Pollard como secretaria general interina",
-    "summary": "La guyanesa Catherine Pollard fue nombrada este miércoles por la Asamblea General de la ONU, de 193 miembros, como secretaria general interina del organismo tras el fin del mandato de António Guterres, quien aseguró que, aunque para un mandato temporal, ella rompe \"el techo de cristal más alto de la diplomacia global\".",
-    "source": "RFI Español",
-    "link": "https://www.rfi.fr/es/am%C3%A9ricas/20261224-onu-la-asamblea-general-designa-a-la-guyanesa-catherine-pollard-como-secretaria-general-interina",
-    "why": "Elegimos RFI Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 3,
-    "date": "2026-12-24T08:53:10+00:00",
-    "image": "https://s.rfi.fr/media/display/f5f49684-ff75-11f1-9a46-93f4f5b28d02/w:1024/p:16x9/AP26357752691089.jpg",
-    "image_source": "RFI Español",
-    "others": [
-     {
-      "source": "Euronews",
-      "title": "La ONU nombra a Catherine Pollard secretaria general interina por 2 meses",
-      "link": "https://es.euronews.com/2026/12/24/la-onu-nombra-a-catherine-pollard-secretaria-general-interina-por-2-meses"
-     },
-     {
-      "source": "El Mundo",
-      "title": "La ONU nombra a la diplomática guyanesa Catherine Pollard como jefa interina ante el bloqueo para elegir un nuevo secretario",
-      "link": "https://www.elmundo.es/internacional/2026/12/24/6b2ce0d4e9cf4a250b8b4575.html"
      }
     ]
    },
@@ -1291,6 +1295,18 @@
     "others": []
    },
    {
+    "title": "“Reconocen que fue un absurdo”: el escritor mexicano cuya novela fue vinculada con un feminicidio",
+    "summary": "La Fiscalía de Jalisco solicitó este miércoles 23 de diciembre poner fin al proceso penal contra Sergio Jesús Rodríguez, un escritor mexicano acusado de apología del delito porque una novela de terror que publicó en 2013 supuestamente habría inspirado un feminicidio. La rectificación, precedida por el rechazo de autoridades, escritores, juristas y organizaciones de derechos humanos, abre una…",
+    "source": "France 24",
+    "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-reconocen-que-fue-un-absurdo-el-escritor-mexicano-cuya-novela-fue-vinculada-con-un-feminicidio",
+    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T20:25:22+00:00",
+    "image": "https://s.france24.com/media/display/63c47f1c-ff44-11f1-88e1-dda51d11c6f2/w:1024/p:16x9/escritor-con-libro-en-M%C3%A9xico.jpg",
+    "image_source": "France 24",
+    "others": []
+   },
+   {
     "title": "La CIDH alerta de la ola de violencia en Colombia: 142 líderes asesinados, 114 masacres y más de 300 ataques",
     "summary": "La Comisión Interamericana de Derechos Humanos (CIDH) ha expresado su preocupación por la escalada de violencia asociada al conflicto armado en Colombia, así como por los graves impactos que tiene sobre la población civil, después de que se hayan registrado este último año más de 300 ataques con drones y 114 masacres que han dejado 434 muertos, además de otros 142 líderes sociales asesinados.",
     "source": "Europa Press",
@@ -1303,7 +1319,60 @@
     "others": []
    }
   ],
-  "local": [
+  "barcelona": [
+   {
+    "title": "Els museus de Barcelona freguen 3,6 milions de visites",
+    "summary": "Els museus i centres expositius municipals de Barcelona han rebut 3.594.600 visitants el 2026, segons estimacions de l’Institut de Cultura de Barcelona pendents del tancament definitiu de novembre i desembre.",
+    "source": "Catalunya Press",
+    "link": "https://www.catalunyapress.cat/article/successos/2026-12-24/6145078-els-museus-barcelona-freguen-36-milions-visites",
+    "why": "Elegimos Catalunya Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Nacional aporta menos detalle.",
+    "covered_by": 4,
+    "date": "2026-12-24T14:48:27+01:00",
+    "image": "https://www.catalunyapress.cat/images/showid/8286691",
+    "image_source": "Catalunya Press",
+    "others": [
+     {
+      "source": "Ajuntament de Barcelona",
+      "title": "Els museus i centres d’exposicions municipals han rebut gairebé 3,6 milions de visitants durant el 2026",
+      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/24/els-museus-i-centres-dexposicions-municipals-han-rebut-gairebe-36-milions-de-visitants-durant-el-2026/"
+     },
+     {
+      "source": "El Nacional",
+      "title": "Aquests han estat els museus municipals de Barcelona més visitats el 2026",
+      "link": "https://www.elnacional.cat/ca/barcelona/aquests-han-estat-museus-municipals-barcelona-mes-visitats-2026_1745007_102.html"
+     },
+     {
+      "source": "Betevé",
+      "title": "El MUHBA desbanca el Picasso com el museu municipal més visitat de la ciutat el 2026",
+      "link": "https://beteve.cat/cultura/muhba-desbanca-picasso-museu-mes-visitat-barcelona-2026/"
+     }
+    ],
+    "also": []
+   },
+   {
+    "title": "El transport públic de Barcelona, amb horaris especials durant les festes de Nadal",
+    "summary": "El transport públic de Barcelona i l’àrea metropolitana té horaris especials durant les festes de Nadal. En aquest article es recullen alguns dels canvis més significatius, però es recomana consultar amb cada servei per qualsevol modificació d’última hora que hi pugui haver. El metro, el transport més utilitzat a la ciutat, té horaris molt diferents … Continued",
+    "source": "Tot Barcelona",
+    "link": "https://www.totbarcelona.cat/mobilitat/transport-public-barcelona-horaris-especials-nadal-763394/",
+    "why": "Elegimos Tot Barcelona porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-24T15:02:15+00:00",
+    "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2026/10/metro-diagonal-l5_opt.jpg",
+    "image_source": "Tot Barcelona",
+    "others": [
+     {
+      "source": "VilaWeb",
+      "title": "Horaris del transport públic a Barcelona i València per Nadal: a quina hora tanquen el metro i els autobusos?",
+      "link": "https://www.vilaweb.cat/noticies/horaris-metro-autobus-transport-public-barcelona-valencia-nadal-2026/"
+     },
+     {
+      "source": "Ajuntament de Sant Vicenç de Montalt",
+      "title": "Horari de l'Ajuntament durant les festes de Nadal i Reis",
+      "link": "http://www.svmontalt.cat/document.php?id=24743"
+     }
+    ],
+    "also": []
+   },
    {
     "title": "El ‘Cant de la Sibil·la’ torna a anunciar l’Apocalipsi a la Catedral amb la revisió de Ramon Humet",
     "summary": "(ACN/Redacció) Com cada 24 de desembre, el Cant de la Sibil·la torna a sonar entre les parets de la Catedral de Barcelona amb el Cor Francesc Valls i sota la direcció de Pere Lluís Biosca. Un any més, la mezzosoprano Mariona Llobera interpreta el paper de la Sibil·la, un personatge femení que, vestida amb riques […]",
@@ -1341,58 +1410,23 @@
     ]
    },
    {
-    "title": "El transport públic de Barcelona, amb horaris especials durant les festes de Nadal",
-    "summary": "El transport públic de Barcelona i l’àrea metropolitana té horaris especials durant les festes de Nadal. En aquest article es recullen alguns dels canvis més significatius, però es recomana consultar amb cada servei per qualsevol modificació d’última hora que hi pugui haver. El metro, el transport més utilitzat a la ciutat, té horaris molt diferents … Continued",
-    "source": "Tot Barcelona",
-    "link": "https://www.totbarcelona.cat/mobilitat/transport-public-barcelona-horaris-especials-nadal-763394/",
-    "why": "Elegimos Tot Barcelona porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "title": "Vius en una nova zona inundable? Catalunya suma 11 trams de risc real",
+    "summary": "L'Agència Catalana de l'Aigua (ACA) actualitza els seus mapes amb eines bidimensionals més precises i eleva a 90 els trams crítics de rius i rieres. Barcelona, l'Hospitalet de Llobregat i Tarragona lideren les noves hectàrees en risc",
+    "source": "Catalunya Press",
+    "link": "https://www.catalunyapress.cat/article/societat/2026-12-24/6144863-vius-nova-zona-inundable-catalunya-suma-11-trams-risc-real",
+    "why": "Elegimos Catalunya Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-24T15:02:15+00:00",
-    "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2026/10/metro-diagonal-l5_opt.jpg",
-    "image_source": "Tot Barcelona",
+    "date": "2026-12-24T13:00:00+01:00",
+    "image": "https://www.catalunyapress.cat/images/showid/8286449",
+    "image_source": "Catalunya Press",
     "others": [
      {
-      "source": "VilaWeb",
-      "title": "Horaris del transport públic a Barcelona i València per Nadal: a quina hora tanquen el metro i els autobusos?",
-      "link": "https://www.vilaweb.cat/noticies/horaris-metro-autobus-transport-public-barcelona-valencia-nadal-2026/"
+      "source": "marina360",
+      "title": "L’ACA identifica nous trams amb risc d’inundació a la Tordera i la riera d’Arbúcies",
+      "link": "https://marina360.cat/laca-identifica-nous-trams-amb-risc-dinundacio-a-la-tordera-i-la-riera-darbucies/"
      }
-    ]
-   },
-   {
-    "title": "Albiol signa un decret d'emergència a Badalona (Barcelona) pel risc sanitari de les escombraries",
-    "summary": "L'alcalde de Badalona (Barcelona), Xavier Garcia Albiol, ha anunciat que ha signat un decret d'emergència davant el risc per a la salut pública i la seguretat veïnal causat per l'acumulació d'escombraries i \"l'incompliment parcial\" dels serveis mínims durant la vaga dels treballadors de neteja de la ciutat.",
-    "source": "Europa Press Catalunya",
-    "link": "https://www.aldia.cat/catalunya/noticia-albiol-signa-decret-demergencia-badalona-barcelona-pel-risc-sanitari-les-escombraries-20261224154132.html",
-    "why": "Elegimos Europa Press Catalunya porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-24T14:41:32+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261224154132_120.jpg",
-    "image_source": "Europa Press Catalunya",
-    "others": [
-     {
-      "source": "Nació Digital",
-      "title": "Albiol signa un decret d'emergència per reforçar les escombraries durant la vaga",
-      "link": "https://naciodigital.cat/societat/albiol-signa-un-decret-demergencia-per-reforcar-les-escombraries-durant-la-vaga.html"
-     }
-    ]
-   },
-   {
-    "title": "Prisión provisional para un ladrón con 86 antecedentes detenido en Barcelona",
-    "summary": "El juez aprecia un riesgo elevado de reiteración y atiende la petición del Ayuntamiento, que ejerce la acusación y suma seis encarcelamientos por esta vía",
-    "source": "El País Cataluña",
-    "link": "https://elpais.com/espana/catalunya/2026-12-24/prision-provisional-para-un-ladron-con-86-antecedentes-detenido-en-barcelona.html",
-    "why": "Elegimos El País Cataluña porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-24T10:05:10+00:00",
-    "image": "https://imagenes.elpais.com/resizer/v2/QPASKF7QTZACFABRAXYPGC7IVA.jpg?auth=1fee6de3eeedf6a36668beda63e63208416d6b4f3d7e329f20b79de69a343d6b",
-    "image_source": "El País Cataluña",
-    "others": [
-     {
-      "source": "20minutos Barcelona",
-      "title": "Prisión provisional para un multirreincidente con 86 antecedentes",
-      "link": "https://www.20minutos.es/cataluna/barcelona/prision-provisional-para-un-multirreincidente-con-86-antecedentes_7077530_0.html"
-     }
-    ]
+    ],
+    "also": []
    },
    {
     "title": "La nova vida de Carmen Gil, la dona de les tres cares",
@@ -1440,18 +1474,6 @@
     "date": "2026-12-24T19:46:54+00:00",
     "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2026/12/09122026plata_10-scaled.jpg",
     "image_source": "Tot Barcelona",
-    "others": []
-   },
-   {
-    "title": "Una escultura circular presidirà la rotonda d’accés a Palafolls",
-    "summary": "Palafolls ja ha decidit quin element decoratiu s’instal·larà a la rotonda d’accés al municipi. La proposta Mur obert ha estat la més votada en la consulta ciutadana impulsada per l’Ajuntament, en què la població ha pogut escollir entre quatre dissenys diferents. L’opció guanyadora ha aconseguit 496 vots, que representen el 60,78% del total, i s’ha […] L'entrada Una escultura circular presidirà la…",
-    "source": "marina360",
-    "link": "https://marina360.cat/una-escultura-circular-presidira-la-rotonda-dacces-a-palafolls/",
-    "why": "Elegimos marina360 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T18:00:00+00:00",
-    "image": null,
-    "image_source": null,
     "others": []
    },
    {
@@ -1515,18 +1537,6 @@
     "others": []
    },
    {
-    "title": "Mataró amplia a sis escoles l'oferta de grups singulars per combatre la segregació escolar",
-    "summary": "De cara a la preinscripció del curs 2027-2028 es duplica el nombre de centres proposats per acollir aquesta fórmula que permet a diverses famílies demanar plaça conjuntament i tenir-la garantida si s'aprova la petició",
-    "source": "Capgròs",
-    "link": "https://capgros.elnacional.cat/ca/mataro/mataro-amplia-sis-escoles-oferta-grups-singulars-combatre-segregacio-escolar_820243_102.html",
-    "why": "Elegimos Capgròs porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T19:23:29+01:00",
-    "image": "https://capgros.elnacional.cat/uploads/s1/15/61/70/4/la-escuela-angela-bransuela-de-mataro_2_311x311.jpeg",
-    "image_source": "Capgròs",
-    "others": []
-   },
-   {
     "title": "Trencar amb el Nadal: “Abans érem 30 persones i no ens ho passàvem bé”",
     "summary": "“A mi sempre m’han semblat bastant superficials les trobades amb tota la família per Nadal. Per la nostra manera d’entendre les relacions i la família, no ens fa falta. De fet, pensar que ho hem evitat m’alleuja moltíssim”, explica la Maria Riau, que fa nou anys que va renunciar a les grans trobades familiars per Nadal. Malgrat que Nadal continua sent una celebració eminentment familiar –així ho…",
     "source": "Ara",
@@ -1587,30 +1597,6 @@
     "others": []
    },
    {
-    "title": "Ramon Cunillera rep a títol pòstum la Medalla Josep Trueta al mèrit sanitari",
-    "summary": "Ramon Cunillera, exgerent de la Corporació de Salut del Maresme i la Selva, ha estat guardonat a títol pòstum amb la Medalla Josep Trueta al mèrit sanitari 2026, una distinció que atorga el Govern de la Generalitat a professionals que han contribuït de manera destacada a la millora del sistema sanitari català. La família de […] L'entrada Ramon Cunillera rep a títol pòstum la Medalla Josep Trueta…",
-    "source": "marina360",
-    "link": "https://marina360.cat/ramon-cunillera-rep-a-titol-postum-la-medalla-josep-trueta-al-merit-sanitari/",
-    "why": "Elegimos marina360 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T05:00:00+00:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
-    "title": "Prisión para un conocido ladrón de Barcelona con 86 antecedentes: un experto en robar ropa en comercios del centro",
-    "summary": "El pasado 16 de diciembre, la Guardia Urbana le vio entrar en un comercio y salir poco después con una bolsa llena de ropa y calzado robados valorados en 609 euros Otros sucesos: Cuatro encapuchados asaltan una joyería del centro comercial La Maquinista a plena luz del día",
-    "source": "Metrópoli Abierta",
-    "link": "https://metropoliabierta.elespanol.com/sucesos/20261224/prision-conocido-ladron-barcelona-antecedentes-experto-robar-ropa-comercios-centro/1003742823284_0.html",
-    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T11:18:04+01:00",
-    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/354533.jpg?p=w:1706/h:960&h=jcnQ-pdL",
-    "image_source": "Metrópoli Abierta",
-    "others": []
-   },
-   {
     "title": "Sopa de Cabra, The Tyets, Els Catarres i Buhos omplen el Palau Sant Jordi per acomiadar el 2026",
     "summary": "Milers de persones han acomiadat el 2026 al ritme de la música en català al Palau Sant Jordi de Barcelona. L’Última Gran Festa de l’Any ha aplegat aquest dimecres 16.585 espectadors en una jornada de més de sis hores amb Sopa de Cabra, The Tyets, Els Catarres i Buhos com a protagonistes.",
     "source": "Ara",
@@ -1621,10 +1607,541 @@
     "image": "https://static1.ara.cat/clip/cf482783-a3c1-4bde-8017-0c59701a8ab3_source-aspect-ratio_default_0.jpg",
     "image_source": "Ara",
     "others": []
+   },
+   {
+    "title": "Toma forma en L'Hospitalet el gigante que custodiará más de mil obras de arte contemporáneo",
+    "summary": "El futuro espacio del Distrito Cultural avanza según el calendario previsto y encara una transformación que convertirá un antiguo almacén en un centro de referencia para la conservación y la investigación del arte contemporáneo",
+    "source": "La Vanguardia Barcelona",
+    "link": "https://www.lavanguardia.com/elllobregat/vida-cultura/20261225/11709870/toma-forma-l-hospitalet-gigante-custodiara-mas-mil-obras-arte-contemporaneo.html",
+    "why": "Elegimos La Vanguardia Barcelona porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T07:40:47+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/23/6b2b970fd0725.jpeg",
+    "image_source": "La Vanguardia Barcelona",
+    "others": []
+   },
+   {
+    "title": "Quins plats no falten mai a la taula de Nadal de grans xefs com Ruscalleda, Vilà i Claver",
+    "summary": "Quins records tenen els xefs catalans de la cuina que es feia a casa seva per Nadal? Com paren taula a casa per aquestes festes? Quin consell ens donen per triomfar en els àpats de Nadal? Hem preguntat a cinc xefs catalans destacats per la seva relació amb la gastronomia nadalenca: Carme Ruscalleda, Carlota Claver, […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/estils-de-vida/plats-trien-per-nadal-xefs-ruscalleda-vila-claver/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T18:40:25+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/1_w645on72-2026-12-24.jpg",
+    "image_source": "Betevé",
+    "others": []
+   },
+   {
+    "title": "Hogueras, barbacoa y compañerismo: la otra cara de la huelga de basuras de Badalona en Navidad",
+    "summary": "Lejos de la tensión, los trabajadores de limpieza compartieron frío, barbacoa y un compañerismo inédito en Pomar antes de ratificar el acuerdo que les ha permitido pasar la Nochebuena en casa Más: Badalona acumula basura en sus calles mientras la huelga de limpieza sigue sin desbloquearse",
+    "source": "Metrópoli Abierta",
+    "link": "https://metropoliabierta.elespanol.com/gran-barcelona/20261224/hogueras-barbacoa-companerismo-cara-huelga-basuras-badalona-navidad/1003742823293_0.html",
+    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T21:00:00+01:00",
+    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/583718.jpg?p=w:1706/h:960&h=ByHD87Cr",
+    "image_source": "Metrópoli Abierta",
+    "others": [],
+    "also": [
+     "https://metropoliabierta.elespanol.com/gran-barcelona/20261224/fin-huelga-basuras-badalona-plena-nochebuena-ganado-euro/1003742823327_0.html"
+    ]
+   },
+   {
+    "title": "Així reforcen els Mossos la seguretat al metro i al bus amb el pla Nadal",
+    "summary": "Els Mossos d’Esquadra reforcen aquests dies, coincidint amb les festes, la seva presència en el transport públic de Barcelona. Ho fan en el marc del pla Nadal, centrat en la vigilància i prevenció sobretot de robatoris, furts i altres delictes, en aquest cas, al metro i l’autobús. És a les parades i a les estacions […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/societat/aixi-reforcen-mossos-seguretat-metro-bus-pla-nadal/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T17:58:26+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/mossos-metro-camera-vigilancia-221226-2026-12-22.jpg",
+    "image_source": "Betevé",
+    "others": []
+   }
+  ],
+  "maresme": [
+   {
+    "title": "Ramon Cunillera rep a títol pòstum la Medalla Josep Trueta al mèrit sanitari",
+    "summary": "Ramon Cunillera, exgerent de la Corporació de Salut del Maresme i la Selva, ha estat guardonat a títol pòstum amb la Medalla Josep Trueta al mèrit sanitari 2026, una distinció que atorga el Govern de la Generalitat a professionals que han contribuït de manera destacada a la millora del sistema sanitari català. La família de […] L'entrada Ramon Cunillera rep a títol pòstum la Medalla Josep Trueta…",
+    "source": "marina360",
+    "link": "https://marina360.cat/ramon-cunillera-rep-a-titol-postum-la-medalla-josep-trueta-al-merit-sanitari/",
+    "why": "Elegimos marina360 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-24T05:00:00+00:00",
+    "image": null,
+    "image_source": null,
+    "others": [
+     {
+      "source": "Lloret Gaceta",
+      "title": "Ramon Cunillera, exgerente de la Corporació de Salut del Maresme i la Selva, recibe a título póstumo la Medalla Josep Trueta 2026",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTjJJTGI3MkJCUl9wcjFwWUswNGdTUmh1QkNydGs0ZkJBcmoyTDFaLU9QRUtTWFJKZG1pbmdlSkw3bFI1TVROcDM4d3RRTmtCbThqTGpWaUZBT1ZEMlNJSnloMGI5cnZDT19fWHlqazl4eWVfc0JiLW5xdng2UjBsMjRteHhvOFlwU1ZIZGtuZHJWbmRYWXptUk14N0ZHOUQtN0VELUt6MFQ1cHJXeHdSdk8yQmk3V1VvYldPblIyaXhQU2hpZEE5bVhHZm1TdmJrUi1ubWIwV25MZFF5TnNFTGRJUHE5Z19n?oc=5"
+     }
+    ]
+   },
+   {
+    "title": "Sant Cebrià de Vallalta amplía la protección del cielo nocturno en dos urbanizaciones",
+    "summary": "La Generalitat aprueba incorporar diversas zonas del municipio a la máxima protección contra la contaminación lumínica, a petición del Ayuntamiento, para preservar el entorno del Montnegre i el Corredor",
+    "source": "La Vanguardia Maresme",
+    "link": "https://www.lavanguardia.com/local/maresme/20261223/11715980/sant-cebria-vallalta-amplia-proteccion-cielo-nocturno-dos-urbanizaciones.html",
+    "why": "Elegimos La Vanguardia Maresme porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-23T18:00:09+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/11/10/6af31d7c0971c.r_d.774-758-0.jpeg",
+    "image_source": "La Vanguardia Maresme",
+    "others": [
+     {
+      "source": "Capgròs",
+      "title": "El cel del Maresme, més fosc: s'amplia la zona de màxima protecció nocturna",
+      "link": "https://capgros.elnacional.cat/ca/maresme/cel-maresme-mes-fosc-amplia-zona-maxima-proteccio-nocturna_820250_102.html"
+     }
+    ],
+    "also": []
+   },
+   {
+    "title": "Arenys de Mar permetrà enterrar les cendres de les mascotes amb els seus propietaris",
+    "summary": "El nou reglament del cementiri de Sinera també autoritza, en casos excepcionals i amb petició prèvia, l'accés dels animals de companyia a les sales de vetlla",
+    "source": "Capgròs",
+    "link": "https://capgros.elnacional.cat/ca/maresme/arenys-mar-permetra-enterrar-cendres-mascotes-seus-propietaris_820245_102.html",
+    "why": "Elegimos Capgròs porque tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-23T10:50:25+01:00",
+    "image": "https://capgros.elnacional.cat/uploads/s1/12/37/29/0/cementiri-sinera-3_2_311x311.jpeg",
+    "image_source": "Capgròs",
+    "others": [
+     {
+      "source": "La Vanguardia Maresme",
+      "title": "El Cementiri de Sinera permitirá enterrar las cenizas de las mascotas con las de sus propietarios",
+      "link": "https://www.lavanguardia.com/local/maresme/20261223/11715972/cementiri-sinera-permitira-enterrar-cenizas-mascotas-propietarios.html"
+     }
+    ],
+    "also": []
+   },
+   {
+    "title": "Una escultura circular presidirà la rotonda d’accés a Palafolls",
+    "summary": "Palafolls ja ha decidit quin element decoratiu s’instal·larà a la rotonda d’accés al municipi. La proposta Mur obert ha estat la més votada en la consulta ciutadana impulsada per l’Ajuntament, en què la població ha pogut escollir entre quatre dissenys diferents. L’opció guanyadora ha aconseguit 496 vots, que representen el 60,78% del total, i s’ha […] L'entrada Una escultura circular presidirà la…",
+    "source": "marina360",
+    "link": "https://marina360.cat/una-escultura-circular-presidira-la-rotonda-dacces-a-palafolls/",
+    "why": "Elegimos marina360 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T18:00:00+00:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "El Maresme aprova un nou Pla de Joventut per combatre les desigualtats entre municipis",
+    "summary": "El Ple del Consell Comarcal del Maresme ha aprovat el Pla Comarcal de Joventut 2027-2031, el document que definirà les actuacions i els serveis adreçats a la població jove durant els pròxims cinc anys. El pla, que ha comptat amb l’abstenció de Vox, posa l’accent en la cooperació entre municipis i en la necessitat de […] L'entrada El Maresme aprova un nou Pla de Joventut per combatre les…",
+    "source": "marina360",
+    "link": "https://marina360.cat/el-maresme-aprova-un-nou-pla-de-joventut-per-combatre-les-desigualtats-entre-municipis/",
+    "why": "Elegimos marina360 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-23T18:00:00+00:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "La Generalitat finança amb 1,5 milions d'euros la futura biblioteca de Les Clarisses d'Arenys de Mar",
+    "summary": "L'ajut del Departament de Cultura contribuirà a rehabilitar l'antic convent i convertir-lo en el nou equipament bibliotecari del municipi, que també permetrà recuperar els jardins de l'entorn",
+    "source": "Capgròs",
+    "link": "https://capgros.elnacional.cat/ca/maresme/generalitat-financa-15-milions-euros-futura-biblioteca-clarisses-arenys-mar_820247_102.html",
+    "why": "Elegimos Capgròs porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-23T15:54:44+01:00",
+    "image": "https://capgros.elnacional.cat/uploads/s1/11/68/26/4/clarisses-interior_2_311x311.jpeg",
+    "image_source": "Capgròs",
+    "others": []
+   },
+   {
+    "title": "La Policia Local i els Mossos intensifiquen els patrullatges conjunts a Tordera per Nadal",
+    "summary": "La Policia Local de Tordera ha activat un dispositiu especial de seguretat per prevenir robatoris i furts als establiments comercials del municipi durant les festes de Nadal. La iniciativa, emmarcada en la campanya Comerç Segur, compta amb la col·laboració dels Mossos d’Esquadra i busca donar resposta a l’increment de l’activitat comercial propi d’aquestes dates. El […] L'entrada La Policia Local…",
+    "source": "marina360",
+    "link": "https://marina360.cat/la-policia-local-i-els-mossos-intensifiquen-els-patrullatges-conjunts-a-tordera-per-nadal/",
+    "why": "Elegimos marina360 porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T09:00:00+00:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Laia Soto transforma les inquietuds d’una generació en cançons",
+    "summary": "Estimar una ciutat i, alhora, haver-ne de marxar perquè econòmicament és insostenible viure-hi. Aquesta contradicció és un dels fils conductors de Barnacore, el nou treball discogràfic de Laia Soto. L’artista emergent de Santa Susanna ha passat pels micròfons del programa Kilòmetre Zero Cap de Setmana de Ràdio Marina per presentar un EP de sis […] L'entrada Laia Soto transforma les inquietuds…",
+    "source": "marina360",
+    "link": "https://marina360.cat/laia-soto-transforma-les-inquietuds-duna-generacio-en-cancons/",
+    "why": "Elegimos marina360 porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-23T13:00:00+00:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Una empresa de Montgat se hace con los servicios auxiliares y de control de accesos de la Cabalgata de Reyes de Barcelona",
+    "summary": "El consistorio barcelonés ha adjudicado a la mercantil In Out Control el servicio que cuenta con un presupuesto base de 72.000 euros Relacionada: Barcelona pone a punto la Cabalgata de Reyes de 2027: el Ayuntamiento ultima los últimos contratos para el desfile navideño",
+    "source": "Metrópoli Abierta",
+    "link": "https://metropoliabierta.elespanol.com/informacion-municipal/20261223/empresa-montgat-hace-servicios-auxiliares-control-accesos-cabalgata-reyes-barcelona/1003742822626_0.html",
+    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos.",
+    "covered_by": 1,
+    "date": "2026-12-23T13:31:00+01:00",
+    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/580524.jpg?p=w:1706/h:960&h=zwka11_W",
+    "image_source": "Metrópoli Abierta",
+    "others": []
+   },
+   {
+    "title": "CreuBlanca crece un 15% por el Hospital del Maresme",
+    "summary": "CreuBlanca crece un 15% por el Hospital del Maresme La Vanguardia",
+    "source": "La Vanguardia",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOF9zMGNkcmt6NEt2LTc5WVVZbFBaOGl6aGpfa1FFTzNzZHBIc2V1cXlpNER5OC0wVF8wRW4yNGlEU2VCUk5KZU5SMnZYaFN3TTUxeGpBbm9QRDBVZjNjQlRua3AxWEhIVkxELXVFSTVMdzl4T1RJSGtfS0R6X3FPbTZuczJoLWdKZldheVVzUmxCRjd3S01ZcjlfVdIBoAFBVV95cUxNWVE3Ylg5MVdOMzVCTF9CLWdGRk5kWmt4cTdXS3A5djRnLTltMDBhZlIzT0pJeE5wemdqZGg4aVhkMHBjSlFTaG9NYWxJNzRlMVNuVWxEQkJoNGxUd0p4NWRlS0ZtS3JHZW1RY3JxNUlZWjBQWC1MbjZQRHBkSjNJN0pPTUVVb1BwZjZKd0E3bnRYM2VMTGdtZ3QwTmNORXlJ?oc=5",
+    "why": "Elegimos La Vanguardia porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T05:00:00+00:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Cuina honesta i plats extraordinaris: el gran descobriment gastronòmic de Sant Pol de Mar",
+    "summary": "Casafina és un restaurant als afores del poble on l'Albert i la Nathalie cuinen amb passió, bon producte i molta personalitat",
+    "source": "El Nacional",
+    "link": "https://www.elnacional.cat/ca/gourmeteria/kilometre-0/cuina-honesta-plats-extraordinaris-gran-descobriment-gastronomic-sant-pol-mar_1738182_102.html",
+    "why": "Elegimos El Nacional porque tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T05:30:00+01:00",
+    "image": "https://www.elnacional.cat/uploads/s1/60/99/13/92/img-20261208-144350.jpeg",
+    "image_source": "El Nacional",
+    "others": []
+   },
+   {
+    "title": "Canvis en la recollida de la brossa les nits de Nadal i Cap d'Any",
+    "summary": "Els canvis afectaran el nucli urbà, Madà i el Cros.",
+    "source": "Ajuntament d'Argentona",
+    "link": "http://argentona.cat/document.php?id=64931",
+    "why": "Elegimos Ajuntament d'Argentona porque tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "L'Oficina d'Informació al Consumidor informa: Llei de serveis d'atenció a la clientela",
+    "summary": "",
+    "source": "Ajuntament d'Arenys de Mar",
+    "link": "http://arenysdemar.cat/document.php?id=51472",
+    "why": "Elegimos Ajuntament d'Arenys de Mar porque tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   }
+  ],
+  "mataro": [
+   {
+    "title": "Más de 109 millones para ampliar el hospital de Calella y construir un sociosanitario en Mataró",
+    "summary": "Infraestructures.cat incluye ambos proyectos entre las principales licitaciones previstas para 2027, un año en el que la empresa pública calcula movilizar más de 1.025 millones de euros en obras y servicios",
+    "source": "La Vanguardia Maresme",
+    "link": "https://www.lavanguardia.com/local/maresme/20261223/11715826/mas-109-millones-ampliar-hospital-calella-construir-sociosanitario-mataro.html",
+    "why": "Elegimos La Vanguardia Maresme porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-23T14:54:27+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/05/13/6a042336cf975.jpeg",
+    "image_source": "La Vanguardia Maresme",
+    "others": [
+     {
+      "source": "Capgròs",
+      "title": "110 millones de euros para el nuevo sociosanitario de Mataró y la ampliación del Hospital de Calella",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQV2Jka01OZ2o3VENLZG15OEEyZWkwZ0h5dFRfRVU4eW03aHlXaHRpaUNQN0dPWVlSOVZNZGVHSThKN05VSnJYbEZaZGdYUWNXVlJIZzFWU1dWTFk2RDFFeDRhc050QnF2RXFTNERjb3dwRlZrWFUyekFHVTM2RTRZcjVzTzZVdUFVUXlMTWFPMDU1NmE1MHJiS3pkMy1yNTJLQzgtS2J0TEt6TFhfZUZvdWphV1Q2Y0dnaXAtd2NZbWpLMDhvNlZpcjNLbzl5TjJEUVkzVNIB2gFBVV95cUxNTkIyZGVyZFVwbkVramt5ZTNCNEdQZzkxSkpfTmpWaXNmVnlpMk5WbkRkdjB1QlBYbThTS3dYUkpBUFdSMmNDR2Nlc0hiRU1UbmR5RDlLd2R6YmgycFdMeUhkbTBHbmU2eVUtS3BwbXdTYjFRN3R1MzJhVmhWVDV2empZRENLVVFvajc0QXJLOEppX0llZHVHSVpVMVZXM3BsTlNIWTJpZHY4Q0kzczNpQTA3eTJ3UjNyZFZKaXVLZDBjUTN6UV9xVkVaXzE5TzZBMFI1NWhLNnJKZw?oc=5"
+     }
+    ],
+    "also": [
+     "https://capgros.elnacional.cat/ca/healthy/salut/110-milions-euros-nou-sociosanitari-mataro-ampliacio-hospital-calella_820242_102.html"
+    ]
+   },
+   {
+    "title": "Les obres de renovació de les xarxes d’aigua i clavegueram i de reurbanització d’un tram del carrer de Sant Cugat començaran després de Nadal",
+    "summary": "Es preveu que les obres comencin l’11 de gener. Consisteixen en la renovació a càrrec d’Aigües de Mataró de les xarxes d’abastament d’aigua potable i clavegueram del carrer de Sant Cugat, entre els carrers de Cuba i d’Iluro, i en la reurbanització del tram afectat que hi durà a terme l’Ajuntament en el marc del Pla de millora de paviments.",
+    "source": "Ajuntament de Mataró",
+    "link": "https://www.mataro.cat/ca/actualitat/noticies/2026/les-obres-de-renovacio-de-les-xarxes-d2019aigua-i-clavegueram-i-de-reurbanitzacio-d2019un-tram-del-carrer-de-sant-cugat-comencaran-despres-de-nadal",
+    "why": "Elegimos Ajuntament de Mataró porque ofrece un resumen más completo, incluye datos concretos.",
+    "covered_by": 2,
+    "date": "2026-12-23T12:27:06+00:00",
+    "image": "https://capgros.elnacional.cat/uploads/s1/16/18/90/1/sant-cugat_2_311x311.jpeg",
+    "image_source": "Capgròs",
+    "others": [
+     {
+      "source": "Capgròs",
+      "title": "Mataró ampliarà les voreres del tram més cèntric del carrer Sant Cugat",
+      "link": "https://capgros.elnacional.cat/ca/mataro/mataro-ampliara-voreres-tram-mes-centric-carrer-sant-cugat_820246_102.html"
+     }
+    ]
+   },
+   {
+    "title": "Mataró amplia a sis escoles l'oferta de grups singulars per combatre la segregació escolar",
+    "summary": "De cara a la preinscripció del curs 2027-2028 es duplica el nombre de centres proposats per acollir aquesta fórmula que permet a diverses famílies demanar plaça conjuntament i tenir-la garantida si s'aprova la petició",
+    "source": "Capgròs",
+    "link": "https://capgros.elnacional.cat/ca/mataro/mataro-amplia-sis-escoles-oferta-grups-singulars-combatre-segregacio-escolar_820243_102.html",
+    "why": "Elegimos Capgròs porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T19:23:29+01:00",
+    "image": "https://capgros.elnacional.cat/uploads/s1/15/61/70/4/la-escuela-angela-bransuela-de-mataro_2_311x311.jpeg",
+    "image_source": "Capgròs",
+    "others": [],
+    "also": [
+     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTBvWXkyOEZEbXppNlVwR09sX3Y2ZV9wV0ZnbjI4ZFlLQmF5SXg0ejhFRFhUMGVmVS1sTkVkYzVMazdnWVJTbXMwdE1PMk5GQVdRQmZndU9ONmt3TUlyYUx1WV9UOS1ueURDUlVlc3lYMFJ6RVpXQWdjYVNVazRua0pUV1Z0c3NOTXZFV2JKQWxIUDNzM0FnZmR1ZHJ5a2Y1a0RDMlByV1VnNVI5c3p0WWR3YWJzcjNIcWU0QkRrQzRCdG1nclBhZnYzN25DQ1M1Z0dIUtIB2gFBVV95cUxPalJuWnJONm83ZFQ5cGhQTTFadnZDMlg0ZWhickt3aHpDM25JOVdTaUd4cU1kZWFvNWprSl9CVjlmZXoxdG95RGViTDVLdXc3dTR4OEZUMndkLTQ0aTN0OVFJbk8wR1NRMVVFWmtGUlhvdGNmR0NWMUllODNsY0U4bjVoWHhWRjY0U1AtZm5kYUtSLVBPS0RlN25Xa3AyMzhpWHBxNmJMQzlQSHlsZUdNaW9weXdiUGxVRktMSGFla0U4SE84dUhMWkl3RjZwNEhXSTB3U0pFZ3A5Zw?oc=5"
+    ]
+   },
+   {
+    "title": "La saga de Jumanji torna a Kinépolis amb 'Jumanji: Mundo abierto'",
+    "summary": "La multisala mataronina també estrena el documental i thriller psicològic 'Puedes verlo todo', l'anime 'El detectiu Conan: El cas especial núm. 30' i el thriller històric 'Año cero: el nacimiento de Cristo'",
+    "source": "Capgròs",
+    "link": "https://capgros.elnacional.cat/ca/enjoy/que-fem/saga-jumanji-torna-kinepolis-jumanji-mundo-abierto_820244_102.html",
+    "why": "Elegimos Capgròs porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-23T18:42:04+01:00",
+    "image": "https://capgros.elnacional.cat/uploads/s1/16/18/86/8/jumanji-mundo-abierto_2_311x311.jpeg",
+    "image_source": "Capgròs",
+    "others": []
+   },
+   {
+    "title": "Preinscripció escolar a Mataró: mateixos grups i un criteri establert per tancar línies públiques",
+    "summary": "Amb el nombre d'infants a la baixa queda clar que caldrà retallar segons les primeres opcions escollides: de moment s'acorda que la ràtio d'alumnes per aula a la pública baixa a 17",
+    "source": "Capgròs",
+    "link": "https://capgros.elnacional.cat/ca/mataro/preinscripcio-escolar-mataro-mateixos-grups-criteri-establert-tancar-linies-publiques_820248_102.html",
+    "why": "Elegimos Capgròs porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T09:31:07+01:00",
+    "image": "https://capgros.elnacional.cat/uploads/s1/15/44/95/5/edificio-infantil-joan-coromines_2_311x311.jpeg",
+    "image_source": "Capgròs",
+    "others": [],
+    "also": [
+     "https://news.google.com/rss/articles/CBMivgFBVV95cUxPNWdNYTZMc3c0eWxZOUVDZjQ2anFra3lfdG8zcXNJNEl2VFdvalFnT2w5cHlLaWI3Nk12TGJyUWwxWUhPNnlNN2NCSkhEaEROMTk4UmQ3b1BNeDdfWmNpRk05ZExyc0ppeG9sYjFZQ0gzaFY4Nkxib3lTcVY2VC1mb01MMnhvY2Nyc2dFTjZIOXgzMEY2VEJPOWVpRGZtZ0pNU2NRNkxkLXdma1JFQ2trY0RFd2pDT3BqTldwWmJB0gHDAUFVX3lxTE1lc28xdDBNd042STlHWW5aR1JvQWt5ak9kdHZfbzRtSTRfNy1OaWpvWjdESnRVLTUwcm0tVnpTYUhDcGFBZ24zbzlWSklXeTAybEVFdF9RQmQ0bWEzTm9vYl9CclNpQ19NQ0JSOGJzb2NEc2ktcFJMOTJzUmxMNVIzNzFWRGRSWjlkZnl1dWJ4YWc0aGlsTjJNUFo5WHNLU0pPTUdLbllBWWV2S2ZwLXBOWWZPSFl1MUM3dUp1NmNJcHI2VQ?oc=5"
+    ]
+   },
+   {
+    "title": "Arrenca una campanya per impulsar el reciclatge d'envasos de vidre entre els bars i restaurants de Mataró",
+    "summary": "La iniciativa, que l'Ajuntament realitza en col·laboració amb l'entitat Ecovidrio, consistirà en la realització de visites a establiments que no estan dins de la recollida comercial porta a porta per conèixer els hàbits de reciclatge de vidre. També es lliuraran cubells amb rodes per portar el vidre fins als contenidors als hostalers que ho sol·licitin.",
+    "source": "Ajuntament de Mataró",
+    "link": "https://www.mataro.cat/ca/actualitat/noticies/2026/arrenca-una-campanya-per-impulsar-el-reciclatge-denvasos-de-vidre-entre-els-bars-i-restaurants-de-mataro",
+    "why": "Elegimos Ajuntament de Mataró porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-23T13:49:20+00:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Jaume Creixell i Mataró: cinquanta anys d'una història d'amor",
+    "summary": "Es compleixen cinquanta anys de l'arribada de Jaume Creixell a la banqueta del Mataró, l'inici d'una història d'amor entre el mític \"Tigre\" i el club groc-i-negre marcada per les anades i tornades, les salvacions i una Copa Federació inoblidable.",
+    "source": "Capgròs",
+    "link": "https://capgros.elnacional.cat/ca/esports/jaume-creixell-mataro-cinquanta-anys-historia-amor_820241_102.html",
+    "why": "Elegimos Capgròs porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-23T09:27:26+01:00",
+    "image": "https://capgros.elnacional.cat/uploads/s1/16/18/76/4/015102-01_2_311x311.jpeg",
+    "image_source": "Capgròs",
+    "others": []
+   },
+   {
+    "title": "Aida Soriano, impulsora de la 1ª Mitja de Mataró contra el Abuso Sexual Infantil 2027: \"Soy superviviente de abuso sexual infantil y a través del 'running' es como he podido empezar a reconectar con mi cuerpo\"",
+    "summary": "Aida Soriano, impulsora de la 1ª Mitja de Mataró contra el Abuso Sexual Infantil 2027: \"Soy superviviente de abuso sexual infantil y a través del 'running' es como he podido empezar a reconectar con mi cuerpo\" Mundo Deportivo",
+    "source": "Mundo Deportivo",
+    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdnk5YWZLVnBXVUtkc2pzSVk3YTJvVlBlaThPVkg1RDlEWHFLZ1N6Nm5vZ1pMR3dmMktFcVl6U0g4MXBjY09RWGZJdTFHcG9mTXY5amVSaV9FcWlZMEJ1X0JxU05KM2VfWmZ6UE41VjVIT3luWVdSd0U2X1NnTHBUNWhBby13eTgtR2ZmVExnVldRT3d0NFZYcm5yRDZnbFdHZUhYbFY4Q09YMzk2bmNlcVA0cGtJak9IUU10bWFjZFJFYlNielBXLU1lYlo2SGdSS1RVdkpWTdIB5AFBVV95cUxQNHZsRnA2UnVYWXFOUWsxU2cwTF9TbXVwSFU3ZTAzS2loZUplNUszVHh5RjNGdWpIOExEY1JONUx5cndibXdOaHJDdElRajdobkRPbkFGSGVrTWFjQ1ZmVHhVZzc4aW5rUEpqY0VUNHVKWGF4Mm9nSVV2Sl9WakdVeFBZaFdRM09wZW1QRGk2dzR6SDViMG1ma2h4VmhUVFlTWW1DQ0FkcFpmWVZXUnZTQ0doUzFRREd3WXlTVGVGdURjM3BlS0N5bnNlOFg0bmFpMXJQbFFqSW9DdEwtR1RYeHVxbGI?oc=5",
+    "why": "Elegimos Mundo Deportivo porque ofrece un resumen más completo, incluye datos concretos.",
+    "covered_by": 1,
+    "date": "2026-12-24T09:55:54+00:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Mataró ampliará las aceras del tramo más céntrico de la calle Sant Cugat",
+    "summary": "Mataró ampliará las aceras del tramo más céntrico de la calle Sant Cugat Capgròs",
+    "source": "Capgròs",
+    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlpEWTNYb1kyN24wcnZabE85TVBCc2tnTjA1OTJ5dGRiZHp4YzBkT0M4MTdlR0hvVGNIb3hXYmZzc2VxcUNrYmh0OTU3N0RzMWhiWTBHVDhZdWFESHZzeVFZd1gxZElhQVR4ZDVFZHZXXzA2ajdFNWt2elMyRE1HQ3otbFNPR2thR2ZBLWE3M3BHVmNMQjNUalcwOWtNeldQcEdnSERqNDNnemxKZ3NlSVd4WlktQdIBuwFBVV95cUxONko0SXhRZ2pBTU1NeDM2UUhQdEx3R2U1LUdUNzhWZ0EwRk9lTGdWbnhMR2tGOF9oT3BzZnExSkVwSFUtNnM1SE1MY0dOVGtVS2g4RkloT2ZmX0xlbHl4YzZqWEtvakgtam42cDNVdUU1RmZ4QjNqQ1otZkRicDRaMFJnd09rVm9pUGNtMUpMYUVNM1BqcXVNLUdtRXlPQ01HVUt0RGxmNnZqR1M5M3VHTHNFNW1LVXotbjdB?oc=5",
+    "why": "Elegimos Capgròs porque tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-23T14:45:00+00:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   }
+  ],
+  "viles": [
+   {
+    "title": "Sant Vicenç donarà la benvinguda al 2027 amb revetlla i focs artificials",
+    "summary": "",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24748",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-20T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "La pausada salida del sol en Caldes d'Estrac",
+    "summary": "“La playa parece detenida en el tiempo en el momento del amanecer en un cielo de tonos anaranjados”",
+    "source": "La Vanguardia Maresme",
+    "link": "https://www.lavanguardia.com/participacion/las-fotos-de-los-lectores/20261218/11711762/pausada-salida-sol-caldes-d-estrac.html",
+    "why": "Elegimos La Vanguardia Maresme porque tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-18T09:53:57+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/18/6b24f440772d3.r_d.1526-2552-1649.jpeg",
+    "image_source": "La Vanguardia Maresme",
+    "others": []
+   },
+   {
+    "title": "Sant Andreu de Llavaneres busca 3 agentes de Policía Local",
+    "summary": "Sant Andreu de Llavaneres busca 3 agentes de Policía Local boletinbien.com",
+    "source": "boletinbien.com",
+    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaEVfRTlHbVN5LUhtV3d1RUxZYVNXMWVlNW84LXBZT3JBY09rS1l2aEpZT2hxbGFadDBPejU5b25SUEhUYkNJWFAyNENocXl0Ty0yLW5LU0RGckZxZ3hFMVlyNVM5NVotdEdHRENPNVRlQUY5YUd1cm41VjhVNW0xMkd0NU0tOHZLQWk4TnJCdHc5Nng2SkR2MTNYa2haWUZOMjVwS1pZOWtyU3RlS3dVbmN5UzdJZ28?oc=5",
+    "why": "Elegimos boletinbien.com porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-24T09:55:59+00:00",
+    "image": null,
+    "image_source": null,
+    "others": [],
+    "also": [
+     "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOTBkTno1eGE0V0hKeW9qcFdBS0RYd2h2OTNEVERZeVE4UnJkOURWLU0teHJmcS02eE5CWWhLNS1kVlQ0V3gzY09BNE1DTk8zNTZQRm1yUW8zSjBfWHJ3b19hY2Nmdk91aU9LZzJKdHpqWC13U2F3ZmdtbVJDb0hnRUNBWEhGODZnV0kxbXhOb3c?oc=5"
+    ]
+   },
+   {
+    "title": "Els Reis d'Orient ompliran de màgia i il·lusió els carrers de Sant Vicenç",
+    "summary": "",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24747",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-20T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Tot a punt per viure la màgia del Campament Reial",
+    "summary": "",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24746",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-20T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "On s'amaguen els tions? Una gimcana familiar per descobrir-los pels carrers de Sant Vicenç",
+    "summary": "",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24752",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-22T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Consulta els dies de mercat durant les festes de Nadal",
+    "summary": "",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24755",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-22T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "El Tió de Nadal",
+    "summary": "Lloc: Centre Cívic El Gorg",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24635",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque fue la versión mejor valorada según nuestros criterios.",
+    "covered_by": 1,
+    "date": "2026-12-23T17:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Caldes d'Estrac recupera la memòria d'Antonio Miró Teixidó, supervivent d'un camp de concentració nazi, amb una llamborda \"Stolpersteine\"",
+    "summary": "",
+    "source": "Ajuntament de Caldes d'Estrac",
+    "link": "http://caldetes.cat/document.php?id=11400",
+    "why": "Elegimos Ajuntament de Caldes d'Estrac porque fue la versión mejor valorada según nuestros criterios.",
+    "covered_by": 1,
+    "date": "2026-12-20T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Esquiada per a infants i joves al març",
+    "summary": "",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24750",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque fue la versión mejor valorada según nuestros criterios.",
+    "covered_by": 1,
+    "date": "2026-12-21T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Les persones estrangeres residents a Sant Vicenç de Montalt ja poden fer els tràmits per votar a les eleccions municipals",
+    "summary": "",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24751",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque fue la versión mejor valorada según nuestros criterios.",
+    "covered_by": 1,
+    "date": "2026-12-22T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "L'Ajuntament us felicita el Nadal",
+    "summary": "",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24738",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque fue la versión mejor valorada según nuestros criterios.",
+    "covered_by": 1,
+    "date": "2026-12-21T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Prepara el teu equip i apunta't al Làser Tag de la Festa Major!",
+    "summary": "",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24754",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque fue la versión mejor valorada según nuestros criterios.",
+    "covered_by": 1,
+    "date": "2026-12-22T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Ja tenim aquí el Calendari SVM 2027!",
+    "summary": "",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24739",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque incluye datos concretos.",
+    "covered_by": 1,
+    "date": "2026-12-19T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
    }
   ]
  },
- "errors": [
-  "Catalunya Press: <urlopen error [Errno 111] Connection refused>"
- ]
+ "errors": []
 }

@@ -192,35 +192,59 @@
     {
       "name": "Ajuntament de Caldes d'Estrac",
       "url": "http://caldetes.cat/a.php?fer=SINDICACIO",
-      "weight": 1.1
+      "weight": 1.1,
+      "zone": "viles"
+    },
+    {
+      "name": "Ajuntament de Sant Vicenç de Montalt",
+      "url": "https://www.svmontalt.cat/a.php?fer=SINDICACIO",
+      "weight": 1.1,
+      "zone": "viles"
+    },
+    {
+      "name": "Ajuntament d'Arenys de Mar",
+      "url": "https://www.arenysdemar.cat/a.php?fer=SINDICACIO",
+      "weight": 1.0,
+      "zone": "maresme"
+    },
+    {
+      "name": "Ajuntament d'Argentona",
+      "url": "http://argentona.cat/a.php?fer=SINDICACIO",
+      "weight": 1.0,
+      "zone": "maresme"
     },
     {
       "name": "Capgròs",
       "url": "https://capgros.elnacional.cat/uploads/feeds/feed_ca.xml",
-      "weight": 1.1
+      "weight": 1.1,
+      "zone": "mataro"
     },
     {
       "name": "La Vanguardia Maresme",
       "url": "https://www.lavanguardia.com/rss/local/maresme.xml",
-      "weight": 1.1
+      "weight": 1.1,
+      "zone": "maresme"
     },
     {
       "name": "Ajuntament de Mataró",
       "url": "https://www.mataro.cat/ca/actualitat/noticies/noticies/RSS",
-      "weight": 1.0
+      "weight": 1.0,
+      "zone": "mataro"
     },
     {
       "name": "marina360",
       "url": "https://marina360.cat/feed/",
       "weight": 1.0,
-      "only_places": true
+      "only_places": true,
+      "zone": "maresme"
     },
     {
-      "name": "Maresme (Google Noticias)",
-      "url": "https://news.google.com/rss/search?q=Maresme+when:1d&hl=es&gl=ES&ceid=ES:es",
+      "name": "Google Noticias Maresme",
+      "url": "https://news.google.com/rss/search?q=Maresme+OR+Matar%C3%B3+OR+Llavaneres+OR+%22Sant+Vicen%C3%A7+de+Montalt%22+OR+%22Caldes+d%27Estrac%22+when:4d&hl=es&gl=ES&ceid=ES:es",
       "weight": 0.6,
       "per_item_source": true,
-      "only_places": true
+      "only_places": true,
+      "zone": "maresme"
     },
     {
       "name": "Betevé",

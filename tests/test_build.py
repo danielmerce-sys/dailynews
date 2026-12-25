@@ -75,6 +75,30 @@ class T(unittest.TestCase):
         self.assertEqual(len(titles), len(set(titles)))
         self.assertEqual(sum("Taser" in x for x in titles), 1)
 
+    def test_zones(self):
+        def z(title, summary="", link="http://x", zone=None):
+            return build.zone_of({"title": title, "summary": summary, "link": link, "zone": zone})
+        self.assertEqual(z("Incendi a Sant Vicenç de Montalt, prop de Mataró"), "viles")
+        self.assertEqual(z("Detenido en Mataró (Barcelona)"), "mataro")
+        self.assertEqual(z("Obres a Arenys de Mar", "Els veïns de Mataró"), "maresme")
+        self.assertEqual(z("Nova línia de bus", zone="viles"), "viles")
+        self.assertEqual(z("Vaga a Badalona", zone="maresme"), "barcelona")
+        self.assertEqual(z("La reforma del port"), "barcelona")
+
+    def test_small_places_keep_older_news(self):
+        def feed(title):
+            return rss([(title, "http://a/1", "x")])  # del 24 de diciembre
+        now = datetime(2026, 12, 28, tzinfo=timezone.utc)
+        for title, n in (("Festa a Llavaneres", 1), ("Festa a Barcelona", 0)):
+            with mock.patch.object(build, "fetch", return_value=feed(title)):
+                self.assertEqual(len(build.collect([{"name": "A", "url": ""}], now, zones=True)[0]), n)
+
+    def test_front_takes_three_from_all_zones(self):
+        s = lambda t: {"title": t, "covered_by": 1, "rank": 3}
+        front, rest = build.take_front({"barcelona": [s("a"), s("b")], "viles": [s("c"), s("d")]})
+        self.assertEqual(len(front), 3)
+        self.assertEqual(sum(map(len, rest.values())), 1)
+
     def test_separate_keeps_story_where_more_covered(self):
         def s(title, n, src):
             return {"title": title, "summary": "", "source": src, "link": "", "covered_by": n, "rank": n * 3,
