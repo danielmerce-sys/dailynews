@@ -13,7 +13,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,"Seg
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
 a{color:var(--acc)}button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
-header h1{font:700 clamp(1.7rem,4vw,2.5rem)/1.1 var(--head);margin:28px 0 6px}
+header{padding-top:24px!important}header h1{font:700 clamp(1.7rem,4vw,2.5rem)/1.1 var(--head);margin:0 0 6px}
 .sub{color:var(--mut);font-size:.9rem}
 html{scroll-behavior:smooth;overscroll-behavior-x:none}body{overscroll-behavior-x:none}#main{overflow-anchor:none;overflow-x:clip}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -29,9 +29,15 @@ section{padding-top:22px;scroll-margin-top:0}
 section>h2{font:700 1.75rem/1.2 var(--head);margin:0 0 14px;padding-top:14px;border-top:3px solid var(--fg)}
 section>h2 small{font:400 .95rem system-ui,sans-serif;color:var(--mut);margin-left:10px}
 .more{display:block;margin:18px auto 0;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:10px 20px}
-#keyform{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}#keyform[hidden]{display:none}#keyform p{margin:0;flex-basis:100%;font-size:.9rem;color:var(--mut)}
+.ic{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.top{display:flex;align-items:center;gap:10px}.top>:first-child{flex:1;min-width:0}
+.round{width:44px;height:44px;padding:0;border:1px solid var(--line);border-radius:50%;background:var(--card);color:var(--acc);display:grid;place-items:center;flex:none}
+.round:disabled .ic{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(1turn)}}
+.tile{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);white-space:nowrap}.tile .ic{color:var(--acc)}.tile b{font-weight:600;color:var(--mut)}.tile b:empty{display:none}
+.bar{display:flex;gap:10px;margin-top:14px}.bar .find{flex:1;margin:0;max-width:none}.lists{display:flex;gap:10px}
+#keyform{display:flex;gap:8px;flex-wrap:wrap}#keyform[hidden]{display:none}@media(prefers-reduced-motion:reduce){.round .ic{animation:none!important}}#keyform p{margin:0;flex-basis:100%;font-size:.9rem;color:var(--mut)}
 .lnk{border:0;background:none;padding:6px 0;color:var(--acc);text-decoration:underline}.lnk:disabled{opacity:.55;cursor:default}#msg{font-size:.92rem}#msg:not(:empty){margin-top:4px}
-#keyform input{flex:1;min-width:12rem;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
+#keymsg{font-weight:650;color:var(--fg)!important}#keymsg:empty{display:none}#keyform input{flex:1;min-width:12rem;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
 #keyform button{padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
 
 article{display:flex;flex-direction:column;min-width:0;background:var(--card);border-radius:8px;overflow:hidden;position:relative}
@@ -51,7 +57,7 @@ h3 a{color:inherit;text-decoration:none}h3 a:hover{text-decoration:underline;tex
 .actions button{border:0;background:none;color:var(--acc);padding:6px 0;font-size:.86rem;text-align:left}
 .actions button:hover{text-decoration:underline}
 .grid{display:grid;gap:20px}#main{padding-bottom:28px}
-.err{color:var(--mut);font-size:.85rem;padding-bottom:40px}
+.err{color:var(--mut);font-size:.85rem;padding-bottom:12px}.key{display:inline-flex;align-items:center;gap:8px;margin-bottom:28px;font-size:.9rem;color:var(--mut)}.key .ic{width:18px;height:18px}
 
 /* Una noticia principal, dos secundarias y el resto en columnas */
 .grid{grid-template-columns:repeat(6,minmax(0,1fr))}
@@ -70,6 +76,7 @@ article:not(.photo) h3{font-size:1.4rem}.n0:not(.photo){grid-row:auto}.n0:not(.p
 @media(max-width:600px){
  .wrap{padding:0 16px}
  #menu{gap:6px;justify-content:space-between;padding:0 12px}#zones{gap:4px;justify-content:space-between;padding:8px 8px 7px}#zones a{padding:6px 9px}#menu a{font-size:min(.88rem,3.75vw)}
+ .bar{flex-direction:column-reverse}.lists{gap:8px}.lists .tile{flex:1 1 auto;min-width:0;padding:0 6px;gap:6px;font-size:.95rem}
  .sheet{padding:18px}section>h2 small{display:block;margin:4px 0 0;line-height:1.4}
  .grid{gap:14px}article{grid-column:1/-1}.n0 .txt{padding:16px}
  .rest.photo .sum{display:none}.rest .pic{aspect-ratio:2/1}
@@ -98,25 +105,24 @@ dialog::backdrop{background:#0008}
 </head>
 <body>
 <header class="wrap">
-  <h1>Panel de noticias</h1>
-  <div class="sub"><span id="fecha">Cargando…</span> ·
-    <button id="upd" class="lnk">Actualizar ahora</button> ·
-    <button id="cfg" class="lnk" aria-expanded="false" aria-controls="keyform">Clave</button> ·
-    <button id="readbtn" class="lnk">Leídas</button> ·
-    <button id="favbtn" class="lnk">Guardadas</button></div>
-  <input id="find" class="find" type="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar en las noticias" aria-label="Buscar en las noticias">
+  <div class="top"><div><h1>Panel de noticias</h1><div class="sub" id="fecha">Cargando…</div></div>
+    <button id="upd" class="round" aria-label="Actualizar las noticias" title="Actualizar las noticias"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v5h-5M19.4 10A8 8 0 1 0 20 14"/></svg></button></div>
+  <div class="bar"><input id="find" class="find" type="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar en las noticias" aria-label="Buscar en las noticias">
+    <div class="lists"><button id="readbtn" class="tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.8l5 5L19.5 7"/></svg><span>Leídas</span><b></b></button><button id="favbtn" class="tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg><span>Guardadas</span><b></b></button></div></div>
   <div id="msg" role="status"></div>
-  <form id="keyform" hidden>
-    <p>Para actualizar desde aquí hace falta tu clave de GitHub. Solo hay que pegarla una vez en cada dispositivo o navegador.
-      <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Crear una clave</a>
-      (repositorio <b>dailynews</b>, permiso <b>Actions</b>: lectura y escritura).</p>
-    <input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Pega aquí tu clave" aria-label="Clave de GitHub">
-    <button type="submit">Guardar y actualizar</button>
-    <button type="button" id="del">Borrar clave</button>
-    <p>Se guarda solo en este navegador y solo se envía a GitHub.</p>
-  </form>
 </header>
-<div class="wrap"><section id="results" hidden></section><main id="main"></main><div class="err" id="err"></div></div>
+<div class="wrap"><section id="results" hidden></section><main id="main"></main><div class="err" id="err"></div><button id="cfg" class="lnk key"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 10a5 5 0 1 0-1.8 3.8L14 15.5h2.5V18H19v2.5h2.5V17l-7.8-5.2M7.5 9.6v.1"/></svg> Clave para actualizar</button></div>
+<form id="keyform" hidden>
+<p id="keymsg" role="alert"></p>
+  <p>Para actualizar desde aquí hace falta tu clave de GitHub. Solo hay que pegarla una vez en cada dispositivo o navegador.
+    <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Crear una clave</a>
+    (repositorio <b>dailynews</b>, permiso <b>Actions</b>: lectura y escritura).</p>
+  <input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Pega aquí tu clave" aria-label="Clave de GitHub">
+  <button type="submit">Guardar y actualizar</button>
+  <button type="button" id="del">Borrar clave</button>
+  <p>Se guarda solo en este navegador y solo se envía a GitHub.</p>
+</form>
+
 <div id="toast" role="status"><span>Marcada como leída</span><button>Deshacer</button></div>
 <nav aria-label="Apartados"><div class="wrap" id="zones" hidden>
   <a href="#barcelona">Barcelona</a><a href="#maresme">Maresme</a><a href="#mataro">Mataró</a><a href="#viles">Les 3 Viles</a>
@@ -157,7 +163,7 @@ let seen;
 function saveRead() {
   seen = new Set(read.flatMap(r => [...r.links, plain(r.title)]));
   try { localStorage.setItem(READ, JSON.stringify(read)); } catch {}
-  $('readbtn').textContent = read.length ? `Leídas (${read.length})` : 'Leídas';
+  $('readbtn').lastElementChild.textContent = read.length || '';
 }
 // Noticias guardadas: no caducan. Viajan por la misma lista común que las leídas, con «fav-» en el identificador
 // y una fecha muy lejana, porque el servicio borra lo que tiene más de 30 días.
@@ -168,7 +174,7 @@ let favSeen;
 function saveFavs() {
   favSeen = new Set(favs.flatMap(f => f.links));
   try { localStorage.setItem(FAV, JSON.stringify(favs)); } catch {}
-  $('favbtn').textContent = favs.length ? `Guardadas (${favs.length})` : 'Guardadas';
+  $('favbtn').lastElementChild.textContent = favs.length || '';
   document.querySelectorAll('.fav').forEach(b => b.show());
 }
 const isFav = links => links.some(u => favSeen.has(u));
@@ -492,18 +498,20 @@ const say=t=>msg.textContent=t;
 function loadData(){
   return fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
     data=d;
-    document.getElementById('fecha').textContent='Actualizado: '+new Date(d.generated).toLocaleString('es-ES',{dateStyle:'full',timeStyle:'short'});
+    document.getElementById('fecha').textContent=new Date(d.generated).toLocaleString('es-ES',{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}).replace(/^./,c=>c.toUpperCase());
     render();return d;
   });
 }
-const keyInput=document.getElementById('key'), cfg=document.getElementById('cfg');
+const keyInput=document.getElementById('key'), cfg=document.getElementById('cfg'), del=document.getElementById('del');
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
 const store={get(){try{return localStorage.getItem(KEY)}catch{return null}},
   set(v){try{localStorage.setItem(KEY,v)}catch{}}, del(){try{localStorage.removeItem(KEY)}catch{}}};
-function openForm(open){
-  form.hidden=!open; cfg.setAttribute('aria-expanded',open);
-  document.getElementById('del').hidden=!store.get();
-  if(open) keyInput.focus();
+const keymsg=document.getElementById('keymsg');
+function openForm(open,problem=''){
+  if(!open){dlg.close();return;}
+  form.hidden=false; keymsg.textContent=problem; del.hidden=!store.get();
+  if(dlg.open) dlg.close();
+  show('Clave para actualizar',form); keyInput.focus();
 }
 // GitHub tarda uno o dos minutos en recoger las noticias y publicar la página.
 async function waitForNews(before){
@@ -526,17 +534,17 @@ async function update(tok){
       if(r.status===401) store.del();
       say(r.status===401?'GitHub no reconoce la clave o ha caducado. Pega una nueva.'
         :'La clave no tiene permiso. Debe incluir el repositorio dailynews y el permiso Actions (lectura y escritura).');
-      openForm(true);
+      openForm(true,msg.textContent);
     }
     else say('GitHub ha respondido con un error ('+r.status+'). Inténtalo más tarde.');
   }catch{say('No se pudo conectar con GitHub. Revisa tu conexión.');}
   finally{upd.disabled=false;}
 }
 upd.addEventListener('click',()=>{const tok=store.get(); if(tok) update(tok); else openForm(true);});
-cfg.addEventListener('click',()=>openForm(form.hidden));
+cfg.addEventListener('click',()=>openForm(true));
 form.addEventListener('submit',e=>{e.preventDefault();const v=keyInput.value.trim(); if(!v) return;
   store.set(v);keyInput.value='';openForm(false);update(v);});
-document.getElementById('del').addEventListener('click',()=>{store.del();openForm(false);say('Clave borrada de este navegador.');});
+del.addEventListener('click',()=>{store.del();openForm(false);say('Clave borrada de este navegador.');});
 // Al volver a la página, muestra las noticias nuevas si las hay.
 document.addEventListener('visibilitychange',async()=>{
   if(document.hidden||dlg.open||upd.disabled) return;
