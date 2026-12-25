@@ -59,19 +59,21 @@ class T(unittest.TestCase):
         self.assertEqual([i["title"] for i in nat], ["Dos", "Tres"])
         self.assertEqual(len(inter), 1)
 
-    def test_front_mixes_sections_without_repeats(self):
+    def test_page_has_each_story_once(self):
         def s(title, n, src="A"):
             return {"title": title, "summary": "", "source": src, "link": "http://x/" + title, "covered_by": n, "rank": n * 3,
                     "others": [{"source": f"{src}{k}", "title": title, "link": "http://y"} for k in range(n - 1)]}
         words = "uno dos tres cuatro cinco seis siete ocho nueve diez".split()
-        front = build.build_front({
-            "national": [s("Terremoto devastador sacude Turquía", 3)] + [s(f"España {w} decreto{w}", 2) for w in words],
-            "international": [s("Terremoto devastador sacude Turquía", 5, "B")] + [s(f"Mundo {w} cumbre{w}", 2) for w in words],
-            "local": [s(f"Mataró {w} obra{w}", 1) for w in words]})
+        front, rest = build.take_front(build.one_per_story({
+            "national": [s("La Guardia Urbana de Barcelona tendrá pistolas Taser", 3)] + [s(f"{w}a {w}b {w}c", 2) for w in words],
+            "international": [s(f"{w}d {w}e {w}f", 2) for w in words],
+            "local": [s("La Guàrdia Urbana de Barcelona tindrà pistoles Taser", 2, "B")] + [s(f"{w}g {w}h {w}i", 1) for w in words]}))
         self.assertEqual(len(front), 12)
         self.assertEqual({x["section"] for x in front}, {"national", "international", "local"})
-        self.assertEqual(sum("Terremoto" in x["title"] for x in front), 1)
-        self.assertEqual(front[0]["covered_by"], 8)
+        self.assertEqual(front[0]["covered_by"], 5)
+        titles = [x["title"] for x in front] + [x["title"] for ss in rest.values() for x in ss]
+        self.assertEqual(len(titles), len(set(titles)))
+        self.assertEqual(sum("Taser" in x for x in titles), 1)
 
     def test_separate_keeps_story_where_more_covered(self):
         def s(title, n, src):

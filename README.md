@@ -4,7 +4,7 @@ Cada hora (GitHub Actions, gratis) se leen los RSS públicos de varios medios, s
 que tratan lo mismo y se elige la mejor versión con criterios explícitos (detalle, datos concretos, tono sobrio,
 frescura). El panel (`docs/`, GitHub Pages) permite ver por qué se eligió cada una y las versiones de otros medios.
 
-- Secciones: Portada (5 nacionales, 4 internacionales y 3 locales, las más cubiertas), Internacionales, Nacionales y Locales.
+- Una sola página: Portada (5 nacionales, 4 internacionales y 3 locales, las más cubiertas), Internacionales, Nacionales y Locales. Cada noticia sale una sola vez.
 - `sources.json`: medios y pesos (nacionales y locales: Maresme y Barcelona).
   `only_places` deja pasar solo noticias que mencionan Barcelona o municipios del Maresme.
 - `scripts/build.py`: genera `docs/data.json` (solo librería estándar de Python).
