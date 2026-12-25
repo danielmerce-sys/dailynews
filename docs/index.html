@@ -28,6 +28,7 @@ body{padding-bottom:calc(106px + env(safe-area-inset-bottom))}#main>section:last
 section{padding-top:22px;scroll-margin-top:0}
 section>h2{font:700 1.75rem/1.2 var(--head);margin:0 0 14px;padding-top:14px;border-top:3px solid var(--fg)}
 section>h2 small{font:400 .95rem system-ui,sans-serif;color:var(--mut);margin-left:10px}
+.count{font:500 1rem system-ui,sans-serif;color:var(--mut);margin-left:10px}
 .more{display:block;margin:18px auto 0;border:1px solid var(--line);background:var(--card);border-radius:6px;padding:10px 20px}
 .ic{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .top{display:flex;align-items:center;gap:10px}.top>:first-child{flex:1;min-width:0}
@@ -105,7 +106,7 @@ dialog::backdrop{background:#0008}
 </head>
 <body>
 <header class="wrap">
-  <div class="top"><div><h1>Panel de noticias</h1><div class="sub" id="fecha">Cargando…</div></div>
+  <div class="top"><div><h1>Panel de noticias</h1><div class="sub" id="fecha">Cargando…</div><div class="sub" id="total"></div></div>
     <button id="upd" class="round" aria-label="Actualizar las noticias" title="Actualizar las noticias"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v5h-5M19.4 10A8 8 0 1 0 20 14"/></svg></button></div>
   <div class="bar"><input id="find" class="find" type="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar en las noticias" aria-label="Buscar en las noticias">
     <div class="lists"><button id="readbtn" class="tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.8l5 5L19.5 7"/></svg><span>Leídas</span><b></b></button><button id="favbtn" class="tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg><span>Guardadas</span><b></b></button></div></div>
@@ -426,7 +427,7 @@ function card(s, i) {
 }
 const open = new Set(); // apartados con «Ver más» pulsado
 function section([id, title, note]) {
-  const sec = el('section', {id}, el('h2', {}, title, note ? el('small', {textContent: note}) : null),
+  const sec = el('section', {id}, el('h2', {}, title, el('span', {class: 'count'}), note ? el('small', {textContent: note}) : null),
     id === 'front' && !read.length ? el('p', {class: 'hint', textContent: 'Desliza una noticia a un lado para marcarla como leída.'}) : null,
     el('div', {class: 'grid'}));
   fill(sec);
@@ -444,12 +445,19 @@ function fill(sec) {
   sec.querySelectorAll('.more,.empty').forEach(x => x.remove());
   if (read.length) sec.querySelector('.hint')?.remove();
   if (!list.length) sec.append(el('p', {class: 'empty', textContent: all.length ? 'Ya has leído todo lo de este apartado.' : 'Hoy no hay noticias en este apartado.'}));
+  sec.querySelector('.count').textContent = pending.length || '';
+  sec.querySelector('.count').title = `${pending.length} por leer`;
+  countAll();
   const left = pending.length - list.length;
   if (left) {
     const more = el('button', {class: 'more', textContent: `Ver ${left} más`});
     more.addEventListener('click', () => { open.add(id); fill(sec); grid.children[FIRST]?.querySelector('a').focus({preventScroll: true}); });
     sec.append(more);
   }
+}
+function countAll() {
+  const all = Object.values(data.sections).flat(), n = all.filter(s => !isRead(s)).length;
+  $('total').textContent = !n ? `Has leído las ${all.length} noticias` : n === all.length ? `${n} noticias por leer` : `${n} por leer de ${all.length} noticias`;
 }
 // Aplica los cambios de leídas sin mover lo que se está leyendo.
 function refresh(fixed) {
