@@ -236,6 +236,7 @@ def build_section(items, now, limit=None):
 # Sección "internacional" en la dirección del artículo: .../internacional/..., .../mundo/...
 FOREIGN_URL = re.compile(r"^https?://[^/]+/(?:[^?#]*/)?(internacional|mundo|international)/", re.I)
 FRONT_QUOTA = {"national": 5, "international": 4, "local": 3}  # 12 noticias: llena la cuadrícula
+PER_SECTION = 15
 
 
 def split_foreign(national, international):
@@ -261,6 +262,8 @@ def absorb(story, twin):
     story["others"] = story["others"] + new
     story["covered_by"] += len(new)
     story["rank"] += 3 * len(new)
+    if not story.get("image"):
+        story["image"], story["image_source"] = twin.get("image"), twin.get("image_source")
 
 
 def separate(national, international, threshold=0.38):
@@ -279,20 +282,41 @@ def separate(national, international, threshold=0.38):
     return keep(range(n)), keep(range(n, len(pool)))
 
 
-def build_front(sections, threshold=0.38):
-    """Portada: lo más cubierto de cada sección, sin repetir la misma noticia."""
-    pool = [{**s, "section": name} for name in FRONT_QUOTA for s in sections.get(name, [])]
-    similar = story_similarity(pool)
-    left, chosen = dict(FRONT_QUOTA), []
-    for i in sorted(range(len(pool)), key=lambda i: -pool[i]["covered_by"]):
-        name = pool[i]["section"]
-        twin = next((j for j in chosen if pool[j]["section"] != name and similar(i, j) >= threshold), None)
-        if twin is not None:
-            absorb(pool[twin], pool[i])
-        elif left[name] > 0:
-            left[name] -= 1
-            chosen.append(i)
-    return sorted((pool[i] for i in chosen), key=lambda s: -s["covered_by"])
+def group_vec(story):
+    """Palabras de todos los titulares del grupo, recortadas a su raíz para que casen castellano y catalán."""
+    roots = lambda text: {w if w.isdigit() else w[:5] for w in tokens(text)}
+    c = Counter(roots(story["title"]))
+    for o in story["others"]:
+        c.update({w: 0.5 for w in roots(o["title"])})
+    c.update({w: 0.4 for w in roots(story["summary"])})
+    return c
+
+
+def one_per_story(sections, threshold=0.37, depth=40):
+    """Quita las noticias repetidas en toda la página: se queda la más relevante, con los medios de todas."""
+    pool = sorted(((name, s) for name, ss in sections.items() for s in ss[:depth]), key=lambda x: -x[1]["rank"])
+    vecs = [group_vec(s) for _, s in pool]
+    df = Counter(w for v in vecs for w in v)
+    idf = {w: math.log((len(pool) + 1) / (c + 0.5)) + 1 for w, c in df.items()}
+    kept = []
+    for i, (_, s) in enumerate(pool):
+        twin = next((k for k in kept if cosine(vecs[i], vecs[k], idf) >= threshold), None)
+        if twin is None:
+            kept.append(i)
+        else:
+            absorb(pool[twin][1], s)
+    return {name: sorted((pool[k][1] for k in kept if pool[k][0] == name), key=lambda s: -s["rank"])
+            for name in sections}
+
+
+def take_front(sections):
+    """Portada: lo más cubierto de cada sección. Lo que sube a portada sale de su sección."""
+    front, rest = [], {}
+    for name, stories in sections.items():
+        top = sorted(stories, key=lambda s: -s["covered_by"])[:FRONT_QUOTA[name]]
+        front += [{**s, "section": name} for s in top]
+        rest[name] = [s for s in stories if not any(s is t for t in top)]
+    return sorted(front, key=lambda s: -s["covered_by"]), rest
 
 
 def collect(sources, now, hours=30):
@@ -326,8 +350,8 @@ def main():
     items["national"], items["international"] = split_foreign(items["national"], items["international"])
     stories = {name: build_section(items[name], now) for name in items}
     stories["national"], stories["international"] = separate(stories["national"], stories["international"])
-    out["sections"] = {name: s[:15] for name, s in stories.items()}
-    out["sections"]["front"] = build_front(out["sections"])
+    front, rest = take_front(one_per_story(stories))
+    out["sections"] = {"front": front, **{name: s[:PER_SECTION] for name, s in rest.items()}}
     for s in (s for section in out["sections"].values() for s in section):
         del s["rank"]
     (ROOT / "docs").mkdir(exist_ok=True)
