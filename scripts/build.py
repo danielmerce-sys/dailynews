@@ -7,6 +7,7 @@ explícitos para poder explicar al lector por qué se eligió cada noticia.
 import gzip, json, math, re, sys, time, unicodedata, urllib.error, urllib.request
 import xml.etree.ElementTree as ET
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html import unescape
@@ -372,9 +373,11 @@ def by_zone(stories):
 
 def collect(sources, now, hours=30, zones=False):
     items, errors = [], []
-    for s in sources:
+    with ThreadPoolExecutor(12) as pool:  # a la vez, para que el lector espere menos
+        feeds = [(s, pool.submit(fetch, s)) for s in sources]
+    for s, feed in feeds:
         try:
-            got = parse_feed(fetch(s), s)
+            got = parse_feed(feed.result(), s)
         except Exception as e:
             errors.append(f"{s['name']}: {e}")
             continue

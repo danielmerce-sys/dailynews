@@ -110,7 +110,7 @@ dialog::backdrop{background:#0008}
     <button id="upd" class="round" aria-label="Actualizar las noticias" title="Actualizar las noticias"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v5h-5M19.4 10A8 8 0 1 0 20 14"/></svg></button></div>
   <div class="bar"><input id="find" class="find" type="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar en las noticias" aria-label="Buscar en las noticias">
     <div class="lists"><button id="readbtn" class="tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.8l5 5L19.5 7"/></svg><span>Leídas</span><b></b></button><button id="favbtn" class="tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg><span>Guardadas</span><b></b></button></div></div>
-  <div id="msg" role="status"></div>
+  <div id="msg"></div>
 </header>
 <div class="wrap"><section id="results" hidden></section><main id="main"></main><div class="err" id="err"></div><button id="cfg" class="lnk key"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 10a5 5 0 1 0-1.8 3.8L14 15.5h2.5V18H19v2.5h2.5V17l-7.8-5.2M7.5 9.6v.1"/></svg> Clave para actualizar</button></div>
 <form id="keyform" hidden>
@@ -503,8 +503,11 @@ function render() {
 }
 const KEY='gh_token', msg=document.getElementById('msg'), upd=document.getElementById('upd'), form=document.getElementById('keyform');
 const say=t=>msg.textContent=t;
-function loadData(){
-  return fetch('data.json?'+Date.now()).then(r=>r.json()).then(d=>{
+// Toda petición tiene un límite de tiempo: sin él, un corte de red dejaba el botón girando.
+const request=(url,opts={})=>fetch(url,{...opts,signal:AbortSignal.timeout(15000)});
+const published=()=>request('data.json?'+Date.now()).then(r=>r.json());
+function loadData(news){
+  return (news?Promise.resolve(news):published()).then(d=>{
     data=d;
     document.getElementById('fecha').textContent=new Date(d.generated).toLocaleString('es-ES',{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}).replace(/^./,c=>c.toUpperCase());
     render();return d;
@@ -521,23 +524,34 @@ function openForm(open,problem=''){
   if(dlg.open) dlg.close();
   show('Clave para actualizar',form); keyInput.focus();
 }
-// GitHub tarda uno o dos minutos en recoger las noticias y publicar la página.
-async function waitForNews(before){
-  for(let i=0;i<30;i++){
-    await wait(10000);
-    try{
-      const d=await fetch('data.json?'+Date.now()).then(r=>r.json());
-      if(d.generated!==before){await loadData();say('Noticias actualizadas.');return;}
-    }catch{}
-  }
-  say('Está tardando más de lo normal. Recarga la página dentro de unos minutos.');
+// Las noticias nuevas se leen del repositorio en cuanto se guardan, sin esperar a que GitHub publique la página.
+const API='https://api.github.com/repos/danielmerce-sys/dailynews/', LIMIT=240;
+const github=(path,tok,opts={},accept='application/vnd.github+json')=>request(API+path,
+  {...opts,cache:'no-store',headers:{Authorization:'Bearer '+tok,Accept:accept,'X-GitHub-Api-Version':'2022-11-28'}});
+const lastRun=tok=>github('actions/workflows/daily.yml/runs?event=workflow_dispatch&per_page=1',tok).then(r=>r.json()).then(d=>d.workflow_runs[0]).catch(()=>null);
+async function waitForNews(tok,before,previous){
+  const start=Date.now(), secs=()=>Math.round((Date.now()-start)/1000);
+  const clock=setInterval(()=>say(`Recogiendo las noticias… ${secs()} s (suele tardar menos de un minuto)`),1000);
+  try{
+    for(let n=1;secs()<LIMIT;n++){
+      await wait(4000);
+      const news=await github('contents/docs/data.json?ref=main&t='+Date.now(),tok,{},'application/vnd.github.raw+json')
+        .then(r=>r.ok?r.json():published()).catch(()=>null);
+      if(news&&(!before||news.generated>before)){await loadData(news);return 'Noticias actualizadas.';}
+      if(n%3===0){
+        const run=await lastRun(tok);
+        if(run&&run.id!==previous&&run.status==='completed'&&run.conclusion!=='success') return 'La actualización ha fallado en GitHub. Inténtalo otra vez dentro de unos minutos.';
+      }
+    }
+    return 'Está tardando más de lo normal. Vuelve a intentarlo dentro de unos minutos.';
+  }finally{clearInterval(clock);}
 }
 async function update(tok){
   upd.disabled=true; say('Pidiendo las noticias…');
   try{
-    const r=await fetch('https://api.github.com/repos/danielmerce-sys/dailynews/actions/workflows/daily.yml/dispatches',
-      {method:'POST',headers:{Authorization:'Bearer '+tok,Accept:'application/vnd.github+json','X-GitHub-Api-Version':'2022-11-28'},body:JSON.stringify({ref:'main'})});
-    if(r.ok){say('Actualizando las noticias. Tarda uno o dos minutos y aparecerán solas.');await waitForNews(data&&data.generated);}
+    const previous=(await lastRun(tok))?.id;
+    const r=await github('actions/workflows/daily.yml/dispatches',tok,{method:'POST',body:JSON.stringify({ref:'main'})});
+    if(r.ok) say(await waitForNews(tok,data&&data.generated,previous));
     else if([401,403,404].includes(r.status)){
       if(r.status===401) store.del();
       say(r.status===401?'GitHub no reconoce la clave o ha caducado. Pega una nueva.'
@@ -556,7 +570,7 @@ del.addEventListener('click',()=>{store.del();openForm(false);say('Clave borrada
 // Al volver a la página, muestra las noticias nuevas si las hay.
 document.addEventListener('visibilitychange',async()=>{
   if(document.hidden||dlg.open||upd.disabled) return;
-  try{const d=await fetch('data.json?'+Date.now()).then(r=>r.json()); if(!data||d.generated!==data.generated) await loadData();}catch{}
+  try{const d=await published(); if(!data||d.generated>data.generated) await loadData(d);}catch{}
 });
 sync();
 loadData().catch(()=>document.getElementById('fecha').textContent='No se pudieron cargar las noticias.');
