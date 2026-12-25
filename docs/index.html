@@ -340,9 +340,9 @@ $('info').addEventListener('click', () => {
   const all = Object.values(src).flat();
   const block = (id, title, about) => src[id] ? [el('h4', {}, title + ' ', el('small', {textContent: `(${src[id].length})`})),
     about ? el('p', {class: 'note', textContent: about}) : null,
-    el('p', {}, src[id].flatMap((s, i) => [i ? ' · ' : null, el('span', {class: s.failed ? 'off' : '', textContent: s.name + (s.failed ? ' (sin respuesta)' : '')})]))] : [];
+    el('p', {}, src[id].flatMap((s, i) => [i ? ' · ' : null, el('span', {class: s.failed ? 'off' : '', textContent: s.name + (s.failed ? ' (sin noticias)' : '')})]))] : [];
   show('Medios consultados', el('div', {class: 'media'},
-    el('p', {class: 'note', textContent: `Se consultan ${all.length} canales de noticias gratuitos en cada actualización.` + (all.some(s => s.failed) ? ' Los marcados «sin respuesta» fallaron en la última.' : '')}),
+    el('p', {class: 'note', textContent: `Se consultan ${all.length} canales de noticias gratuitos en cada actualización.` + (all.some(s => s.failed) ? ' Los marcados «sin noticias» no respondieron o no dieron nada nuevo en la última.' : '')}),
     el('h4', {}, 'Portada'), el('p', {class: 'note', textContent: 'No tiene medios propios: reúne las noticias que cubren más medios de los demás apartados.'}),
     block('international', 'Internacionales', 'También entran las noticias internacionales de los medios nacionales.'), block('national', 'Nacionales'),
     block('barcelona', 'Barcelona'), block('maresme', 'Maresme'), block('mataro', 'Mataró'), block('viles', 'Les 3 Viles'),
