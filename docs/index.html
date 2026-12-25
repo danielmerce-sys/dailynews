@@ -68,6 +68,18 @@ article:not(.photo) h3{font-size:1.4rem}article:not(.photo) .sum{-webkit-line-cl
  .rest.photo .sum{display:none}.rest .pic{aspect-ratio:2/1}
  .actions{column-gap:8px;justify-content:space-between}
 }
+article{touch-action:pan-y}
+article.drag{transition:none;user-select:none}
+article.back{transition:transform .2s,opacity .2s}
+article.gone{transition:transform .22s ease-in,opacity .22s;opacity:0}
+.hint{margin:-6px 0 14px;font-size:.92rem;color:var(--mut)}
+@media(hover:none){.done:not(:focus-visible){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0!important}}
+@media(hover:hover){.hint{display:none}}
+#toast{position:fixed;left:50%;bottom:calc(68px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:6;display:flex;gap:18px;align-items:center;white-space:nowrap;background:var(--fg);color:var(--bg);border-radius:8px;padding:4px 8px 4px 18px;visibility:hidden;opacity:0;transition:opacity .15s}
+#toast.on{visibility:visible;opacity:1}
+#toast button{border:0;background:none;font-weight:650;text-decoration:underline;padding:10px}
+.sheet li .lnk{font-size:.86rem}
+@media(prefers-reduced-motion:reduce){article.back,article.gone{transition:none}}
 dialog{border:0;border-radius:10px;padding:0;width:min(560px,calc(100vw - 32px));max-height:80vh;background:var(--card);color:var(--fg)}
 dialog::backdrop{background:#0008}
 .sheet{padding:20px 24px 24px}.sheet h3{font:700 1.3rem/1.25 var(--head);margin:0 0 12px}
@@ -80,7 +92,8 @@ dialog::backdrop{background:#0008}
   <h1>Panel de noticias</h1>
   <div class="sub"><span id="fecha">Cargando…</span> ·
     <button id="upd" class="lnk">Actualizar ahora</button> ·
-    <button id="cfg" class="lnk" aria-expanded="false" aria-controls="keyform">Clave</button></div>
+    <button id="cfg" class="lnk" aria-expanded="false" aria-controls="keyform">Clave</button> ·
+    <button id="readbtn" class="lnk">Leídas</button></div>
   <div id="msg" role="status"></div>
   <form id="keyform" hidden>
     <p>Para actualizar desde aquí hace falta tu clave de GitHub. Solo hay que pegarla una vez en cada dispositivo o navegador.
@@ -93,6 +106,7 @@ dialog::backdrop{background:#0008}
   </form>
 </header>
 <div class="wrap"><main id="main"></main><div class="err" id="err"></div></div>
+<div id="toast" role="status"><span>Marcada como leída</span><button>Deshacer</button></div>
 <nav aria-label="Apartados"><div class="wrap">
   <a href="#front" aria-current="true">Portada</a><a href="#international">Internacionales</a><a href="#national">Nacionales</a><a href="#local">Locales</a>
 </div></nav>
@@ -118,6 +132,81 @@ function ago(d) {
 }
 function show(title, body) { $('dt').textContent = title; $('db').replaceChildren(body); dlg.showModal(); }
 dlg.addEventListener('click', e => { if (e.target === dlg || e.target.className === 'close') dlg.close(); });
+// Noticias leídas: se guardan en este navegador y se reconocen por los enlaces de todos los medios del grupo.
+const READ = 'leidas', DAYS = 30;
+let read = [];
+try { read = JSON.parse(localStorage.getItem(READ)) || []; } catch {}
+read = read.filter(r => Date.now() - r.at < DAYS * 864e5);
+const linksOf = s => [s.link, ...s.others.map(o => o.link), ...(s.also || [])];
+const plain = t => t.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, ' ').trim();
+let seen;
+function saveRead() {
+  seen = new Set(read.flatMap(r => [...r.links, plain(r.title)]));
+  try { localStorage.setItem(READ, JSON.stringify(read)); } catch {}
+  $('readbtn').textContent = read.length ? `Leídas (${read.length})` : 'Leídas';
+}
+const isRead = s => seen.has(plain(s.title)) || linksOf(s).some(u => seen.has(u));
+saveRead();
+let toastTimer;
+function toast(entry) {
+  const t = $('toast');
+  t.classList.add('on'); clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('on'), 6000);
+  t.querySelector('button').onclick = () => { t.classList.remove('on'); unread(entry); };
+}
+function unread(entry) { read = read.filter(r => r !== entry); saveRead(); render(); }
+function markRead(s, art, side = 1) {
+  if (art.dataset.gone) return;
+  art.dataset.gone = 1;
+  const entry = {title: s.title, source: s.source, link: s.link, links: linksOf(s), at: Date.now()};
+  read.unshift(entry); saveRead();
+  art.classList.remove('drag'); art.classList.add('gone');
+  art.style.transform = `translateX(${side * 110}%)`;
+  setTimeout(() => { fill(art.closest('section')); toast(entry); }, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 230);
+}
+function swipe(art, s) {
+  let x0, y0, dx = 0, id = null, moving = false;
+  art.addEventListener('pointerdown', e => {
+    if (e.pointerType === 'mouse' || !e.isPrimary || art.dataset.gone) return;
+    x0 = e.clientX; y0 = e.clientY; dx = 0; id = e.pointerId; moving = false;
+  });
+  art.addEventListener('pointermove', e => {
+    if (e.pointerId !== id) return;
+    dx = e.clientX - x0;
+    if (!moving) {
+      if (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(e.clientY - y0) * 1.3) return;
+      moving = true; art.classList.remove('back'); art.classList.add('drag'); art.setPointerCapture(id);
+    }
+    art.style.transform = `translateX(${dx}px)`;
+    art.style.opacity = Math.max(.35, 1 - Math.abs(dx) / art.offsetWidth);
+  });
+  const end = e => {
+    if (e.pointerId !== id) return;
+    id = null;
+    if (!moving) return;
+    art.style.opacity = '';
+    if (e.type === 'pointerup' && Math.abs(dx) > art.offsetWidth * .3) return markRead(s, art, Math.sign(dx));
+    art.classList.replace('drag', 'back'); art.style.transform = '';
+  };
+  art.addEventListener('pointerup', end); art.addEventListener('pointercancel', end);
+  // Al soltar tras arrastrar no se abre la noticia.
+  art.addEventListener('click', e => { if (moving) { e.preventDefault(); e.stopPropagation(); moving = false; } }, true);
+}
+$('readbtn').addEventListener('click', () => {
+  const day = t => new Date(t).toLocaleDateString('es-ES', {day: 'numeric', month: 'long'});
+  const list = el('ul', {}, read.map(r => {
+    const li = el('li', {}, el('b', {textContent: `${r.source} · leída el ${day(r.at)}`}), link(r.link, r.title), el('br'));
+    const undo = el('button', {class: 'lnk', textContent: 'Volver a pendientes'});
+    undo.addEventListener('click', () => { li.remove(); unread(r); });
+    li.append(undo);
+    return li;
+  }));
+  show('Noticias leídas', read.length ? list : el('p', {textContent: 'Todavía no hay ninguna. Desliza una noticia a un lado para marcarla como leída.'}));
+});
+function place(art, i) {
+  art.className = art.className.replace(/\b(n\d+|rest)\b/g, '').trim();
+  art.classList.add('n' + i); art.classList.toggle('rest', i > 2);
+}
 function card(s, i) {
   const art = el('article', {class: 'n' + i + (i > 2 ? ' rest' : '')});
   if (s.image && safe(s.image) !== '#') {
@@ -132,25 +221,43 @@ function card(s, i) {
   const oth = n ? el('button', {textContent: n === 1 ? 'Ver otro medio' : `Ver otros ${n} medios`}) : null;
   oth?.addEventListener('click', () => show('La misma noticia en otros medios',
     el('ul', {}, s.others.map(o => el('li', {}, el('b', {textContent: o.source}), link(o.link, o.title))))));
+  const done = el('button', {class: 'done', textContent: 'Marcar leída'});
+  done.addEventListener('click', () => markRead(s, art));
+  swipe(art, s);
   const when = ago(s.date);
   art.append(el('div', {class: 'txt'},
     el('div', {class: 'meta'}, el('b', {textContent: s.source}), when ? ' · ' + when : null, s.section ? el('span', {class: 'tag', textContent: SECTION[s.section]}) : null),
     el('h3', {}, link(s.link, s.title)),
     s.summary ? el('p', {class: 'sum', textContent: s.summary}) : null,
-    el('div', {class: 'actions'}, why, oth)));
+    el('div', {class: 'actions'}, why, oth, done)));
   return art;
 }
+const open = new Set(); // apartados con «Ver más» pulsado
 function section([id, title, note]) {
-  const list = data.sections[id] || [];
-  const grid = el('div', {class: 'grid'}, list.slice(0, id === 'front' ? 12 : FIRST).map(card));
-  const left = list.slice(id === 'front' ? 12 : FIRST);
-  const more = left.length ? el('button', {class: 'more', textContent: `Ver ${left.length} más`}) : null;
-  more?.addEventListener('click', () => {
-    const cards = left.map((s, i) => card(s, i + FIRST));
-    grid.append(...cards); more.remove(); cards[0].querySelector('a').focus({preventScroll: true});
-  });
-  return el('section', {id}, el('h2', {}, title, note ? el('small', {textContent: note}) : null),
-    list.length ? grid : el('p', {textContent: 'Hoy no hay noticias en este apartado.'}), more);
+  const sec = el('section', {id}, el('h2', {}, title, note ? el('small', {textContent: note}) : null),
+    id === 'front' && !read.length ? el('p', {class: 'hint', textContent: 'Desliza una noticia a un lado para marcarla como leída.'}) : null,
+    el('div', {class: 'grid'}));
+  fill(sec);
+  return sec;
+}
+// Muestra las pendientes de un apartado: conserva las tarjetas que siguen y añade las que entran.
+function fill(sec) {
+  const id = sec.id, grid = sec.querySelector('.grid'), all = data.sections[id] || [];
+  const pending = all.filter(s => !isRead(s));
+  const list = id === 'front' || open.has(id) ? pending : pending.slice(0, FIRST);
+  const old = new Map([...grid.children].map(c => [c.story, c]));
+  const cards = list.map((s, i) => { const c = old.get(s) || card(s, i); c.story = s; place(c, i); return c; });
+  [...grid.children].forEach(c => { if (!cards.includes(c)) c.remove(); });
+  cards.forEach((c, i) => { if (grid.children[i] !== c) grid.insertBefore(c, grid.children[i] || null); });
+  sec.querySelectorAll('.more,.empty').forEach(x => x.remove());
+  if (read.length) sec.querySelector('.hint')?.remove();
+  if (!list.length) sec.append(el('p', {class: 'empty', textContent: all.length ? 'Ya has leído todo lo de este apartado.' : 'Hoy no hay noticias en este apartado.'}));
+  const left = pending.length - list.length;
+  if (left) {
+    const more = el('button', {class: 'more', textContent: `Ver ${left} más`});
+    more.addEventListener('click', () => { open.add(id); fill(sec); grid.children[FIRST]?.querySelector('a').focus({preventScroll: true}); });
+    sec.append(more);
+  }
 }
 // El menú del pie marca el apartado que se está leyendo.
 const menu = [...document.querySelectorAll('nav a')];

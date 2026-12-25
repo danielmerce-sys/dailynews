@@ -236,7 +236,7 @@ def build_section(items, now, limit=None):
 # Sección "internacional" en la dirección del artículo: .../internacional/..., .../mundo/...
 FOREIGN_URL = re.compile(r"^https?://[^/]+/(?:[^?#]*/)?(internacional|mundo|international)/", re.I)
 FRONT_QUOTA = {"national": 5, "international": 4, "local": 3}  # 12 noticias: llena la cuadrícula
-PER_SECTION = 15
+PER_SECTION = 24  # se ven 9; el resto entra al marcar noticias como leídas o con «Ver más»
 
 
 def split_foreign(national, international):
@@ -259,6 +259,10 @@ def absorb(story, twin):
     """Suma a `story` los medios de `twin`, que cuenta la misma noticia en otra sección."""
     have = {story["source"]} | {o["source"] for o in story["others"]}
     new = [o for o in [{k: twin[k] for k in ("source", "title", "link")}] + twin["others"] if o["source"] not in have]
+    # El panel reconoce las noticias ya leídas por sus enlaces: se guardan también los que no se muestran.
+    shown = {story["link"]} | {o["link"] for o in story["others"] + new}
+    links = [twin["link"]] + [o["link"] for o in twin["others"]] + twin.get("also", [])
+    story["also"] = story.get("also", []) + [u for u in links if u not in shown]
     story["others"] = story["others"] + new
     story["covered_by"] += len(new)
     story["rank"] += 3 * len(new)

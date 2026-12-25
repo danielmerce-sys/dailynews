@@ -84,6 +84,13 @@ class T(unittest.TestCase):
         self.assertEqual([(x["title"], x["covered_by"]) for x in nat], [("Nueva presidenta Congreso", 6)])
         self.assertEqual([(x["title"], x["covered_by"]) for x in inter], [("Tregua comercial China", 6)])
 
+    def test_absorb_keeps_every_link(self):
+        story = {"source": "A", "title": "x", "link": "a1", "others": [], "covered_by": 1, "rank": 3}
+        build.absorb(story, {"source": "A", "title": "y", "link": "a2", "covered_by": 2,
+                             "others": [{"source": "B", "title": "z", "link": "b1"}]})
+        self.assertEqual([o["link"] for o in story["others"]], ["b1"])
+        self.assertEqual(story["also"], ["a2"])
+
     def test_place_filter(self):
         f = lambda t: build.is_local({"title": t, "summary": ""})
         self.assertTrue(f("Obres a Mataró"))
