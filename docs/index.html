@@ -531,7 +531,7 @@ const github=(path,tok,opts={},accept='application/vnd.github+json')=>request(AP
 const lastRun=tok=>github('actions/workflows/daily.yml/runs?event=workflow_dispatch&per_page=1',tok).then(r=>r.json()).then(d=>d.workflow_runs[0]).catch(()=>null);
 async function waitForNews(tok,before,previous){
   const start=Date.now(), secs=()=>Math.round((Date.now()-start)/1000);
-  const clock=setInterval(()=>say(`Recogiendo las noticias… ${secs()} s (suele tardar menos de un minuto)`),1000);
+  const clock=setInterval(()=>say(`Recogiendo las noticias… ${secs()} s (suele tardar alrededor de un minuto)`),1000);
   try{
     for(let n=1;secs()<LIMIT;n++){
       await wait(4000);
