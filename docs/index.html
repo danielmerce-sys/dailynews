@@ -41,10 +41,10 @@ section>h2 small{font:400 .95rem system-ui,sans-serif;color:var(--mut);margin-le
 #keyform button{padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
 
 article{display:flex;flex-direction:column;min-width:0;background:var(--card);border-radius:8px;overflow:hidden;position:relative}
-.fav{position:absolute;z-index:1;top:8px;right:8px;width:42px;height:42px;padding:0;border:0;border-radius:50%;background:none;color:var(--mut);display:grid;place-items:center}
-.photo .fav{background:#000a;color:#fff}.fav svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
-.fav[aria-pressed=true]{color:#c98a00}.photo .fav[aria-pressed=true]{color:#ffc83d}.fav[aria-pressed=true] svg{fill:currentColor}
-article:not(.photo) .meta{padding-right:38px}article:not(.photo):not(.n0) .fav{top:1px;right:4px}
+.meta{position:relative;padding-right:24px}
+.fav{position:absolute;z-index:1;top:-9px;right:-12px;width:40px;height:40px;padding:0;border:0;background:none;color:var(--mut);display:grid;place-items:center}
+.fav svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.fav[aria-pressed=true]{color:#c98a00}.fav[aria-pressed=true] svg{fill:currentColor}@media(prefers-color-scheme:dark){.fav[aria-pressed=true]{color:#ffc83d}}
 .pic{aspect-ratio:16/9;background:var(--ph);overflow:hidden;position:relative;flex:none}
 .pic img{width:100%;height:100%;object-fit:cover;display:block}
 .pic small{position:absolute;right:0;bottom:0;background:#000a;color:#fff;font-size:.7rem;padding:1px 7px}
@@ -415,10 +415,10 @@ function card(s, i) {
   const star = el('button', {class: 'fav', innerHTML: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg>'});
   star.show = () => { const on = isFav(linksOf(s)); star.setAttribute('aria-pressed', on); star.title = on ? 'Quitar de guardadas' : 'Guardar noticia'; star.setAttribute('aria-label', 'Guardar noticia'); };
   star.addEventListener('click', () => note(toggleFav({title: s.title, source: s.source, link: s.link, links: linksOf(s)}) ? 'Guardada' : 'Quitada de guardadas'));
-  star.show(); art.append(star);
+  star.show();
   const when = ago(s.date);
   art.append(el('div', {class: 'txt'},
-    el('div', {class: 'meta'}, el('b', {textContent: s.source}), when ? ' · ' + when : null, s.section ? el('span', {class: 'tag', textContent: SECTION[s.section]}) : null),
+    el('div', {class: 'meta'}, el('b', {textContent: s.source}), when ? ' · ' + when : null, s.section ? el('span', {class: 'tag', textContent: SECTION[s.section]}) : null, star),
     el('h3', {}, link(s.link, s.title)),
     s.summary ? el('p', {class: 'sum', textContent: s.summary}) : null,
     el('div', {class: 'actions'}, why, oth, done)));
