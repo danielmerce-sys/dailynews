@@ -53,6 +53,8 @@ article{display:flex;flex-direction:column;min-width:0;background:var(--card);bo
 .meta{font-size:.82rem;color:var(--mut)}.meta b{color:var(--acc)}.meta .tag{float:right}
 h3{font:700 1.16rem/1.27 var(--head);margin:4px 0 6px;text-wrap:pretty;overflow-wrap:break-word}
 h3 a{color:inherit;text-decoration:none}h3 a:hover{text-decoration:underline;text-underline-offset:3px}
+/* El enlace del titular ocupa toda la tarjeta; los botones quedan por encima. */
+h3 a::after{content:'';position:absolute;inset:0}.actions button{position:relative;z-index:1}article:has(h3 a:active){opacity:.85}
 .sum{margin:0 0 8px;font-size:.95rem;color:var(--mut);display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 .actions{display:flex;gap:4px 16px;flex-wrap:wrap;margin-top:auto}
 .actions button{border:0;background:none;color:var(--acc);padding:6px 0;font-size:.86rem;text-align:left}
