@@ -34,7 +34,11 @@ section>h2 small{font:400 .95rem system-ui,sans-serif;color:var(--mut);margin-le
 #keyform input{flex:1;min-width:12rem;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg)}
 #keyform button{padding:8px 12px;border:1px solid var(--line);border-radius:6px;background:var(--card)}
 
-article{display:flex;flex-direction:column;min-width:0;background:var(--card);border-radius:8px;overflow:hidden}
+article{display:flex;flex-direction:column;min-width:0;background:var(--card);border-radius:8px;overflow:hidden;position:relative}
+.fav{position:absolute;z-index:1;top:8px;right:8px;width:42px;height:42px;padding:0;border:0;border-radius:50%;background:none;color:var(--mut);display:grid;place-items:center}
+.photo .fav{background:#000a;color:#fff}.fav svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.fav[aria-pressed=true]{color:#c98a00}.photo .fav[aria-pressed=true]{color:#ffc83d}.fav[aria-pressed=true] svg{fill:currentColor}
+article:not(.photo) .meta{padding-right:38px}article:not(.photo):not(.n0) .fav{top:1px;right:4px}
 .pic{aspect-ratio:16/9;background:var(--ph);overflow:hidden;position:relative;flex:none}
 .pic img{width:100%;height:100%;object-fit:cover;display:block}
 .pic small{position:absolute;right:0;bottom:0;background:#000a;color:#fff;font-size:.7rem;padding:1px 7px}
@@ -83,7 +87,7 @@ article.gone{transition:transform .22s ease-in,opacity .22s;opacity:0}
 #toast{position:fixed;left:50%;bottom:calc(68px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:6;display:flex;gap:18px;align-items:center;white-space:nowrap;background:var(--fg);color:var(--bg);border-radius:8px;padding:4px 8px 4px 18px;visibility:hidden;opacity:0;transition:opacity .15s}
 #toast.up{bottom:calc(120px + env(safe-area-inset-bottom))}#toast.on{visibility:visible;opacity:1}
 #toast button{border:0;background:none;font-weight:650;text-decoration:underline;padding:10px}
-.sheet li .lnk{font-size:.86rem}.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}#toast button[hidden]{display:none}#toast span{padding:10px 10px 10px 0}
+.sheet li .lnk{font-size:.86rem}.acts{display:flex;flex-wrap:wrap;gap:0 18px}.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}#toast button[hidden]{display:none}#toast span{padding:10px 10px 10px 0}
 @media(prefers-reduced-motion:reduce){article.back,article.gone{transition:none}}
 dialog{border:0;border-radius:10px;padding:0;width:min(560px,calc(100vw - 32px));max-height:80vh;background:var(--card);color:var(--fg)}
 dialog::backdrop{background:#0008}
@@ -98,7 +102,8 @@ dialog::backdrop{background:#0008}
   <div class="sub"><span id="fecha">Cargando…</span> ·
     <button id="upd" class="lnk">Actualizar ahora</button> ·
     <button id="cfg" class="lnk" aria-expanded="false" aria-controls="keyform">Clave</button> ·
-    <button id="readbtn" class="lnk">Leídas</button></div>
+    <button id="readbtn" class="lnk">Leídas</button> ·
+    <button id="favbtn" class="lnk">Guardadas</button></div>
   <input id="find" class="find" type="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar en las noticias" aria-label="Buscar en las noticias">
   <div id="msg" role="status"></div>
   <form id="keyform" hidden>
@@ -154,6 +159,32 @@ function saveRead() {
   try { localStorage.setItem(READ, JSON.stringify(read)); } catch {}
   $('readbtn').textContent = read.length ? `Leídas (${read.length})` : 'Leídas';
 }
+// Noticias guardadas: no caducan. Viajan por la misma lista común que las leídas, con «fav-» en el identificador
+// y una fecha muy lejana, porque el servicio borra lo que tiene más de 30 días.
+const FAV = 'guardadas', FOREVER = 1e14, isFavEntry = e => e.id.startsWith('fav-');
+let favs = [];
+try { favs = JSON.parse(localStorage.getItem(FAV)) || []; } catch {}
+let favSeen;
+function saveFavs() {
+  favSeen = new Set(favs.flatMap(f => f.links));
+  try { localStorage.setItem(FAV, JSON.stringify(favs)); } catch {}
+  $('favbtn').textContent = favs.length ? `Guardadas (${favs.length})` : 'Guardadas';
+  document.querySelectorAll('.fav').forEach(b => b.show());
+}
+const isFav = links => links.some(u => favSeen.has(u));
+// Guarda la noticia o la quita. `s` lleva título, medio y enlaces; devuelve si ha quedado guardada.
+function toggleFav({title, source, link, links}) {
+  const on = !isFav(links);
+  if (on) {
+    const entry = {id: 'fav-' + newId(), title, source, link, links, at: Date.now() + FOREVER};
+    favs.unshift(entry); queue(entry.id, entry);
+  } else {
+    const out = favs.filter(f => f.links.some(u => links.includes(u)));
+    favs = favs.filter(f => !out.includes(f)); out.forEach(f => queue(f.id, null));
+  }
+  saveFavs();
+  return on;
+}
 const isRead = s => seen.has(plain(s.title)) || linksOf(s).some(u => seen.has(u));
 // Sincronización entre dispositivos. La dirección y la clave llegan en el enlace personal (#sync=...),
 // se guardan solo en este navegador y no están en la web pública.
@@ -175,7 +206,7 @@ let justLinked = false;
   } catch {}
 })();
 read.forEach(r => { if (!r.id) r.id = newId(); });
-if (justLinked) ops = read.map(r => ({id: r.id, entry: r})); // lo ya leído aquí pasa a la lista común
+if (justLinked) ops = [...read, ...favs].map(r => ({id: r.id, entry: r})); // lo ya leído aquí pasa a la lista común
 function queue(id, entry) {
   if (!syncTo) return;
   ops = ops.filter(o => o.id !== id); ops.push({id, entry}); save(OPS, ops);
@@ -195,8 +226,8 @@ async function sync() {
     const touched = new Map(ops.map(o => [o.id, o.entry]));
     const next = [...[...touched.values()].filter(Boolean), ...list.filter(e => !touched.has(e.id))].sort((a, b) => b.at - a.at);
     const key = l => l.map(e => e.id).sort().join();
-    const changed = key(next) !== key(read);
-    read = next; saveRead(); syncState = 'ok';
+    const nextRead = next.filter(e => !isFavEntry(e)), changed = key(nextRead) !== key(read);
+    read = nextRead; favs = next.filter(isFavEntry); saveRead(); saveFavs(); syncState = 'ok';
     if (changed && data && !document.querySelector('article.drag,article.gone')) refresh();
     if (justLinked) { justLinked = false; note('Este dispositivo ya está sincronizado'); }
   } catch (e) {
@@ -208,6 +239,7 @@ async function sync() {
 }
 document.addEventListener('visibilitychange', () => { if (!document.hidden || ops.length) sync(); });
 addEventListener('online', sync);
+saveFavs();
 addEventListener('hashchange', () => { if (location.hash.startsWith('#sync=')) location.reload(); });
 saveRead();
 function note(message) {
@@ -272,18 +304,34 @@ function swipe(art, s) {
   art.addEventListener('click', e => { if (moving) { e.preventDefault(); e.stopPropagation(); moving = false; } }, true);
 }
 $('readbtn').addEventListener('click', () => openRead());
-function openRead(text = '') {
-  const day = t => new Date(t).toLocaleDateString('es-ES', {day: 'numeric', month: 'long'});
-  const list = el('ul', {}, read.map(r => {
-    const li = el('li', {}, el('b', {textContent: `${r.source} · leída el ${day(r.at)}`}), link(r.link, r.title), el('br'));
+const day = t => new Date(t).toLocaleDateString('es-ES', {day: 'numeric', month: 'long'});
+function openRead(text) {
+  openList('Noticias leídas', 'leída', read, text, 'Todavía no hay ninguna. Desliza una noticia a un lado para marcarla como leída.', (r, li) => {
     const undo = el('button', {class: 'lnk', textContent: 'Volver a pendientes'});
     undo.addEventListener('click', () => { li.remove(); unread(r); });
-    li.append(undo); li.words = plain(r.title + ' ' + r.source);
+    return [undo, favText(r)];
+  });
+}
+$('favbtn').addEventListener('click', () => openFavs());
+function openFavs(text) {
+  openList('Noticias guardadas', 'guardada', favs, text, 'Todavía no hay ninguna. Toca la estrella de una noticia para guardarla.', f => [favText(f)]);
+}
+// Botón de texto de las listas; al quitar una guardada se queda en la lista abierta por si fue un error.
+function favText(entry) {
+  const b = el('button', {class: 'lnk'}), label = () => { b.textContent = isFav(entry.links) ? 'Quitar de guardadas' : 'Guardar'; };
+  b.addEventListener('click', () => { toggleFav(entry); label(); });
+  label();
+  return b;
+}
+function openList(title, verb, entries, text = '', empty, actions) {
+  const list = el('ul', {}, entries.map(r => {
+    const li = el('li', {}, el('b', {textContent: `${r.source} · ${verb} el ${day(r.at % FOREVER)}`}), link(r.link, r.title));
+    li.append(el('div', {class: 'acts'}, actions(r, li))); li.words = plain(r.title + ' ' + r.source);
     return li;
   }));
-  const box = el('input', {class: 'find', type: 'search', value: text, autocomplete: 'off', placeholder: 'Buscar en leídas'});
-  box.setAttribute('aria-label', 'Buscar en leídas');
-  const none = el('p', {textContent: 'Ninguna noticia leída coincide con la búsqueda.'});
+  const label = `Buscar en ${verb}s`, box = el('input', {class: 'find', type: 'search', value: text, autocomplete: 'off', placeholder: label});
+  box.setAttribute('aria-label', label);
+  const none = el('p', {textContent: `Ninguna noticia ${verb} coincide con la búsqueda.`});
   const filter = () => {
     const hit = matcher(box.value);
     let n = 0;
@@ -291,8 +339,7 @@ function openRead(text = '') {
     none.hidden = !!n || !list.children.length;
   };
   box.addEventListener('input', filter); filter();
-  const body = el('div', {}, syncInfo(), read.length ? [box, none, list] : el('p', {textContent: 'Todavía no hay ninguna. Desliza una noticia a un lado para marcarla como leída.'}));
-  show('Noticias leídas', body);
+  show(title, el('div', {}, syncInfo(), entries.length ? [box, none, list] : el('p', {textContent: empty})));
 }
 // Buscador: sin tildes ni mayúsculas, y con todas las palabras (vale el principio de cada una).
 function matcher(text) {
@@ -310,11 +357,15 @@ function search() {
     const section = s.section || id;
     if (!isRead(s) && hit(plain([s.title, s.summary, s.source, SECTION[section], ...s.others.flatMap(o => [o.title, o.source])].join(' ')))) found.push({...s, section});
   }
-  const old = read.filter(r => hit(plain(r.title + ' ' + r.source))).length;
-  const more = old ? el('button', {class: 'more', textContent: old === 1 ? 'Ver 1 coincidencia en Leídas' : `Ver ${old} coincidencias en Leídas`}) : null;
-  more?.addEventListener('click', () => openRead(find.value));
+  const more = [[read, 'Leídas', openRead], [favs, 'Guardadas', openFavs]].map(([entries, name, open]) => {
+    const n = entries.filter(r => hit(plain(r.title + ' ' + r.source))).length;
+    if (!n) return null;
+    const b = el('button', {class: 'more', textContent: n === 1 ? `Ver 1 coincidencia en ${name}` : `Ver ${n} coincidencias en ${name}`});
+    b.addEventListener('click', () => open(find.value));
+    return b;
+  }).filter(Boolean);
   results.replaceChildren(el('h2', {}, 'Resultados', el('small', {textContent: found.length === 1 ? '1 noticia pendiente' : `${found.length} noticias pendientes`})),
-    el('div', {class: 'grid'}, found.map(s => card(s, 3))), ...(more ? [more] : []));
+    el('div', {class: 'grid'}, found.map(s => card(s, 3))), ...more);
   mark();
 }
 find.addEventListener('input', search);
@@ -355,6 +406,10 @@ function card(s, i) {
   const done = el('button', {class: 'done', textContent: 'Marcar leída'});
   done.addEventListener('click', () => markRead(s, art));
   swipe(art, s);
+  const star = el('button', {class: 'fav', innerHTML: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg>'});
+  star.show = () => { const on = isFav(linksOf(s)); star.setAttribute('aria-pressed', on); star.title = on ? 'Quitar de guardadas' : 'Guardar noticia'; star.setAttribute('aria-label', 'Guardar noticia'); };
+  star.addEventListener('click', () => note(toggleFav({title: s.title, source: s.source, link: s.link, links: linksOf(s)}) ? 'Guardada' : 'Quitada de guardadas'));
+  star.show(); art.append(star);
   const when = ago(s.date);
   art.append(el('div', {class: 'txt'},
     el('div', {class: 'meta'}, el('b', {textContent: s.source}), when ? ' · ' + when : null, s.section ? el('span', {class: 'tag', textContent: SECTION[s.section]}) : null),
