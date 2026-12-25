@@ -71,6 +71,8 @@ article:not(.photo) h3{font-size:1.4rem}.n0:not(.photo){grid-row:auto}.n0:not(.p
  .rest.photo .sum{display:none}.rest .pic{aspect-ratio:2/1}
  .actions{column-gap:8px;justify-content:space-between}
 }
+.find{display:block;width:100%;max-width:480px;margin-top:10px;padding:11px 14px;font:inherit;font-size:1rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+#dt:focus{outline:0}.sheet .find{margin:0 0 8px;background:var(--bg)}#results[hidden],#main[hidden]{display:none}#results{min-height:70vh}
 article{touch-action:pan-y}
 article.drag{transition:none;user-select:none}
 article.back{transition:transform .2s,opacity .2s}
@@ -97,6 +99,7 @@ dialog::backdrop{background:#0008}
     <button id="upd" class="lnk">Actualizar ahora</button> ·
     <button id="cfg" class="lnk" aria-expanded="false" aria-controls="keyform">Clave</button> ·
     <button id="readbtn" class="lnk">Leídas</button></div>
+  <input id="find" class="find" type="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar en las noticias" aria-label="Buscar en las noticias">
   <div id="msg" role="status"></div>
   <form id="keyform" hidden>
     <p>Para actualizar desde aquí hace falta tu clave de GitHub. Solo hay que pegarla una vez en cada dispositivo o navegador.
@@ -108,14 +111,14 @@ dialog::backdrop{background:#0008}
     <p>Se guarda solo en este navegador y solo se envía a GitHub.</p>
   </form>
 </header>
-<div class="wrap"><main id="main"></main><div class="err" id="err"></div></div>
+<div class="wrap"><section id="results" hidden></section><main id="main"></main><div class="err" id="err"></div></div>
 <div id="toast" role="status"><span>Marcada como leída</span><button>Deshacer</button></div>
 <nav aria-label="Apartados"><div class="wrap" id="zones" hidden>
   <a href="#barcelona">Barcelona</a><a href="#maresme">Maresme</a><a href="#mataro">Mataró</a><a href="#viles">Les 3 Viles</a>
 </div><div class="wrap" id="menu">
   <a href="#front" aria-current="true">Portada</a><a href="#international">Internacionales</a><a href="#national">Nacionales</a><a href="#barcelona">Locales</a>
 </div></nav>
-<dialog id="dlg" aria-labelledby="dt"><div class="sheet"><h3 id="dt"></h3><div id="db"></div><button class="close">Cerrar</button></div></dialog>
+<dialog id="dlg" aria-labelledby="dt"><div class="sheet"><h3 id="dt" tabindex="-1" autofocus></h3><div id="db"></div><button class="close">Cerrar</button></div></dialog>
 <script>
 const $ = id => document.getElementById(id), main = $('main'), dlg = $('dlg');
 const TITLES = [['front', 'Portada'], ['international', 'Internacionales'], ['national', 'Nacionales'], ['barcelona', 'Barcelona'], ['maresme', 'Maresme'],
@@ -235,7 +238,9 @@ function markRead(s, art, side = 1) {
   art.style.transform = `translateX(${side * 110}%)`;
   setTimeout(() => {
     const y = scrollY;
-    fill(art.closest('section')); scrollTo({top: y, behavior: 'instant'}); toast(entry);
+    const sec = art.closest('section');
+    if (sec === results) { [...main.children].forEach(fill); search(); } else if (sec) fill(sec);
+    scrollTo({top: y, behavior: 'instant'}); toast(entry);
   }, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 230);
 }
 function swipe(art, s) {
@@ -266,18 +271,55 @@ function swipe(art, s) {
   // Al soltar tras arrastrar no se abre la noticia.
   art.addEventListener('click', e => { if (moving) { e.preventDefault(); e.stopPropagation(); moving = false; } }, true);
 }
-$('readbtn').addEventListener('click', () => {
+$('readbtn').addEventListener('click', () => openRead());
+function openRead(text = '') {
   const day = t => new Date(t).toLocaleDateString('es-ES', {day: 'numeric', month: 'long'});
   const list = el('ul', {}, read.map(r => {
     const li = el('li', {}, el('b', {textContent: `${r.source} · leída el ${day(r.at)}`}), link(r.link, r.title), el('br'));
     const undo = el('button', {class: 'lnk', textContent: 'Volver a pendientes'});
     undo.addEventListener('click', () => { li.remove(); unread(r); });
-    li.append(undo);
+    li.append(undo); li.words = plain(r.title + ' ' + r.source);
     return li;
   }));
-  const body = el('div', {}, syncInfo(), read.length ? list : el('p', {textContent: 'Todavía no hay ninguna. Desliza una noticia a un lado para marcarla como leída.'}));
+  const box = el('input', {class: 'find', type: 'search', value: text, autocomplete: 'off', placeholder: 'Buscar en leídas'});
+  box.setAttribute('aria-label', 'Buscar en leídas');
+  const none = el('p', {textContent: 'Ninguna noticia leída coincide con la búsqueda.'});
+  const filter = () => {
+    const hit = matcher(box.value);
+    let n = 0;
+    for (const li of list.children) n += !(li.hidden = !hit(li.words));
+    none.hidden = !!n || !list.children.length;
+  };
+  box.addEventListener('input', filter); filter();
+  const body = el('div', {}, syncInfo(), read.length ? [box, none, list] : el('p', {textContent: 'Todavía no hay ninguna. Desliza una noticia a un lado para marcarla como leída.'}));
   show('Noticias leídas', body);
-});
+}
+// Buscador: sin tildes ni mayúsculas, y con todas las palabras (vale el principio de cada una).
+function matcher(text) {
+  const words = plain(text).split(' ').filter(Boolean);
+  return t => words.every(w => (' ' + t).includes(' ' + w));
+}
+const find = $('find'), results = $('results');
+const searching = () => plain(find.value).length > 1;
+function search() {
+  const on = searching() && !!data;
+  results.hidden = !on; main.hidden = on;
+  if (!on) { results.replaceChildren(); mark(); return; }
+  const hit = matcher(find.value), found = [];
+  for (const [id, name] of TITLES) for (const s of data.sections[id] || []) {
+    const section = s.section || id;
+    if (!isRead(s) && hit(plain([s.title, s.summary, s.source, SECTION[section], ...s.others.flatMap(o => [o.title, o.source])].join(' ')))) found.push({...s, section});
+  }
+  const old = read.filter(r => hit(plain(r.title + ' ' + r.source))).length;
+  const more = old ? el('button', {class: 'more', textContent: old === 1 ? 'Ver 1 coincidencia en Leídas' : `Ver ${old} coincidencias en Leídas`}) : null;
+  more?.addEventListener('click', () => openRead(find.value));
+  results.replaceChildren(el('h2', {}, 'Resultados', el('small', {textContent: found.length === 1 ? '1 noticia pendiente' : `${found.length} noticias pendientes`})),
+    el('div', {class: 'grid'}, found.map(s => card(s, 3))), ...(more ? [more] : []));
+  mark();
+}
+find.addEventListener('input', search);
+find.addEventListener('keydown', e => { if (e.key === 'Enter') find.blur(); });
+function endSearch() { if (find.value) { find.value = ''; search(); } }
 function syncInfo() {
   if (!syncTo) return el('p', {class: 'syncinfo', textContent: 'Esta lista solo está en este dispositivo.'});
   const state = {ok: 'Lista sincronizada entre tus dispositivos.', clave: 'La clave de sincronización no es válida. Abre de nuevo tu enlace personal.',
@@ -355,6 +397,7 @@ function refresh(fixed) {
     .map(a => [a, a.getBoundingClientRect().top]);
   const y = scrollY;
   [...main.children].forEach(fill);
+  if (searching()) search();
   const kept = visible.find(([a]) => a.isConnected);
   scrollTo({top: y && kept && !fixed ? scrollY + kept[0].getBoundingClientRect().top - kept[1] : y, behavior: 'instant'});
   mark();
@@ -362,6 +405,7 @@ function refresh(fixed) {
 // El menú del pie marca el apartado que se está leyendo.
 const menu = [...document.querySelectorAll('#menu a')], zones = [...document.querySelectorAll('#zones a')];
 function mark() {
+  if (main.hidden) { [...menu, ...zones].forEach(a => a.removeAttribute('aria-current')); $('zones').hidden = true; $('toast').classList.remove('up'); return; }
   const end = innerHeight + scrollY >= document.documentElement.scrollHeight - 4;
   const seen = [...main.children].filter(s => s.getBoundingClientRect().top < innerHeight * .4);
   const now = (end ? main.lastElementChild : seen.pop() || main.firstElementChild)?.id;
@@ -374,7 +418,7 @@ function mark() {
 // Los saltos del menú no crean historial: si no, un gesto de «atrás» al deslizar devolvía al principio.
 [...menu, ...zones].forEach(a => a.addEventListener('click', e => {
   const top = a === menu[0];
-  e.preventDefault(); history.replaceState(null, '', top ? location.pathname : a.hash);
+  e.preventDefault(); endSearch(); history.replaceState(null, '', top ? location.pathname : a.hash);
   !top ? $(a.hash.slice(1))?.scrollIntoView() : scrollTo({top: 0});
 }));
 addEventListener('scroll', mark, {passive: true}); addEventListener('resize', mark);
@@ -382,6 +426,7 @@ function render() {
   if (!data) return;
   const y = scrollY;
   main.replaceChildren(...TITLES.map(section));
+  if (searching()) search();
   if (y) scrollTo({top: y, behavior: 'instant'});
   else if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView({behavior: 'instant'});
   mark();
