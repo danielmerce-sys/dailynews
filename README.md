@@ -9,3 +9,5 @@ frescura). El panel (`docs/`, GitHub Pages) permite ver por qué se eligió cada
   `only_places` deja pasar solo noticias que mencionan Barcelona o municipios del Maresme.
 - `scripts/build.py`: genera `docs/data.json` (solo librería estándar de Python).
 - `python -m unittest discover -s tests`: pruebas.
+- `sync/`: servicio opcional de Cloudflare (Worker + D1, plan gratuito) que comparte la lista de leídas entre dispositivos.
+  La clave no está en el repositorio, solo su huella.

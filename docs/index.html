@@ -78,7 +78,7 @@ article.gone{transition:transform .22s ease-in,opacity .22s;opacity:0}
 #toast{position:fixed;left:50%;bottom:calc(68px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:6;display:flex;gap:18px;align-items:center;white-space:nowrap;background:var(--fg);color:var(--bg);border-radius:8px;padding:4px 8px 4px 18px;visibility:hidden;opacity:0;transition:opacity .15s}
 #toast.on{visibility:visible;opacity:1}
 #toast button{border:0;background:none;font-weight:650;text-decoration:underline;padding:10px}
-.sheet li .lnk{font-size:.86rem}
+.sheet li .lnk{font-size:.86rem}.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}#toast button[hidden]{display:none}#toast span{padding:10px 10px 10px 0}
 @media(prefers-reduced-motion:reduce){article.back,article.gone{transition:none}}
 dialog{border:0;border-radius:10px;padding:0;width:min(560px,calc(100vw - 32px));max-height:80vh;background:var(--card);color:var(--fg)}
 dialog::backdrop{background:#0008}
@@ -146,20 +146,85 @@ function saveRead() {
   $('readbtn').textContent = read.length ? `Leídas (${read.length})` : 'Leídas';
 }
 const isRead = s => seen.has(plain(s.title)) || linksOf(s).some(u => seen.has(u));
+// Sincronización entre dispositivos. La dirección y la clave llegan en el enlace personal (#sync=...),
+// se guardan solo en este navegador y no están en la web pública.
+const SYNC = 'sync', OPS = 'sync_pendiente';
+const newId = () => [...crypto.getRandomValues(new Uint8Array(12))].map(b => b.toString(16).padStart(2, '0')).join('');
+const load = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
+const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+let syncTo = load(SYNC), ops = load(OPS) || [], syncState = '', syncTimer, syncing = false;
+const personalLink = () => location.origin + location.pathname + '#sync=' + btoa(JSON.stringify(syncTo)).replace(/=+$/, '');
+let justLinked = false;
+(function () {
+  const m = location.hash.match(/^#sync=(.+)$/);
+  if (!m) return;
+  history.replaceState(null, '', location.pathname);
+  try {
+    const t = JSON.parse(atob(m[1]));
+    if (new URL(t.url).protocol !== 'https:' && new URL(t.url).hostname !== 'localhost' || !t.key) return;
+    syncTo = {url: t.url, key: t.key}; save(SYNC, syncTo); justLinked = true;
+  } catch {}
+})();
+read.forEach(r => { if (!r.id) r.id = newId(); });
+if (justLinked) ops = read.map(r => ({id: r.id, entry: r})); // lo ya leído aquí pasa a la lista común
+function queue(id, entry) {
+  if (!syncTo) return;
+  ops = ops.filter(o => o.id !== id); ops.push({id, entry}); save(OPS, ops);
+  clearTimeout(syncTimer); syncTimer = setTimeout(sync, 700);
+}
+async function sync() {
+  if (!syncTo || syncing) return;
+  syncing = true;
+  const sent = ops.slice(0, 200);
+  try {
+    const r = await fetch(syncTo.url, {method: 'POST', keepalive: JSON.stringify(sent).length < 6e4,
+      headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + syncTo.key}, body: JSON.stringify({ops: sent})});
+    if (!r.ok) throw r.status;
+    const list = (await r.json()).read;
+    ops = ops.filter(o => !sent.includes(o)); save(OPS, ops);
+    // Los cambios hechos mientras tanto mandan sobre lo recibido.
+    const touched = new Map(ops.map(o => [o.id, o.entry]));
+    const next = [...[...touched.values()].filter(Boolean), ...list.filter(e => !touched.has(e.id))].sort((a, b) => b.at - a.at);
+    const key = l => l.map(e => e.id).sort().join();
+    const changed = key(next) !== key(read);
+    read = next; saveRead(); syncState = 'ok';
+    if (changed && data && !document.querySelector('article.drag,article.gone')) render();
+    if (justLinked) { justLinked = false; note('Este dispositivo ya está sincronizado'); }
+  } catch (e) {
+    syncState = e === 401 ? 'clave' : 'red';
+    if (justLinked) { justLinked = false; note('No se pudo sincronizar. Se volverá a intentar.'); }
+  }
+  syncing = false;
+  if (ops.length && syncState === 'ok') sync();
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden || ops.length) sync(); });
+addEventListener('online', sync);
+addEventListener('hashchange', () => { if (location.hash.startsWith('#sync=')) location.reload(); });
 saveRead();
+function note(message) {
+  const t = $('toast');
+  t.firstElementChild.textContent = message; t.querySelector('button').hidden = true;
+  t.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), 5000);
+}
 let toastTimer;
 function toast(entry) {
   const t = $('toast');
+  t.firstElementChild.textContent = 'Marcada como leída'; t.querySelector('button').hidden = false;
   t.classList.add('on'); clearTimeout(toastTimer);
   toastTimer = setTimeout(() => t.classList.remove('on'), 6000);
   t.querySelector('button').onclick = () => { t.classList.remove('on'); unread(entry); };
 }
-function unread(entry) { read = read.filter(r => r !== entry); saveRead(); render(); }
+function unread(entry) {
+  const links = new Set(entry.links);
+  const out = read.filter(r => r.id === entry.id || r.links.some(u => links.has(u)));
+  read = read.filter(r => !out.includes(r));
+  out.forEach(r => queue(r.id, null)); saveRead(); render();
+}
 function markRead(s, art, side = 1) {
   if (art.dataset.gone) return;
   art.dataset.gone = 1;
-  const entry = {title: s.title, source: s.source, link: s.link, links: linksOf(s), at: Date.now()};
-  read.unshift(entry); saveRead();
+  const entry = {id: newId(), title: s.title, source: s.source, link: s.link, links: linksOf(s), at: Date.now()};
+  read.unshift(entry); queue(entry.id, entry); saveRead();
   art.classList.remove('drag'); art.classList.add('gone');
   art.style.transform = `translateX(${side * 110}%)`;
   setTimeout(() => { fill(art.closest('section')); toast(entry); }, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 230);
@@ -201,8 +266,23 @@ $('readbtn').addEventListener('click', () => {
     li.append(undo);
     return li;
   }));
-  show('Noticias leídas', read.length ? list : el('p', {textContent: 'Todavía no hay ninguna. Desliza una noticia a un lado para marcarla como leída.'}));
+  const body = el('div', {}, syncInfo(), read.length ? list : el('p', {textContent: 'Todavía no hay ninguna. Desliza una noticia a un lado para marcarla como leída.'}));
+  show('Noticias leídas', body);
 });
+function syncInfo() {
+  if (!syncTo) return el('p', {class: 'syncinfo', textContent: 'Esta lista solo está en este dispositivo.'});
+  const state = {ok: 'Lista sincronizada entre tus dispositivos.', clave: 'La clave de sincronización no es válida. Abre de nuevo tu enlace personal.',
+    red: 'Sin conexión con la lista común. Lo pendiente se enviará más tarde.'}[syncState] || 'Sincronizando…';
+  const share = el('button', {class: 'lnk', textContent: 'Conectar otro dispositivo'});
+  share.addEventListener('click', async () => {
+    const url = personalLink();
+    try {
+      if (navigator.share) await navigator.share({title: 'Mi panel de noticias', url});
+      else { await navigator.clipboard.writeText(url); share.textContent = 'Enlace copiado: ábrelo en el otro dispositivo'; }
+    } catch {}
+  });
+  return el('p', {class: 'syncinfo'}, state + ' ', share);
+}
 function place(art, i) {
   art.className = art.className.replace(/\b(n\d+|rest)\b/g, '').trim();
   art.classList.add('n' + i); art.classList.toggle('rest', i > 2);
@@ -270,6 +350,7 @@ function mark() {
 menu[0].addEventListener('click', e => { e.preventDefault(); history.replaceState(null, '', location.pathname); scrollTo({top: 0}); });
 addEventListener('scroll', mark, {passive: true}); addEventListener('resize', mark);
 function render() {
+  if (!data) return;
   const y = scrollY;
   main.replaceChildren(...TITLES.map(section));
   if (y) scrollTo({top: y, behavior: 'instant'});
@@ -332,6 +413,7 @@ document.addEventListener('visibilitychange',async()=>{
   if(document.hidden||dlg.open||upd.disabled) return;
   try{const d=await fetch('data.json?'+Date.now()).then(r=>r.json()); if(!data||d.generated!==data.generated) await loadData();}catch{}
 });
+sync();
 loadData().catch(()=>document.getElementById('fecha').textContent='No se pudieron cargar las noticias.');
 </script>
 </body>
