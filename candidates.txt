@@ -1,14 +1,22 @@
-N|RTVE|https://www.rtve.es/noticias/|https://www.rtve.es/api/noticias.rss https://api.rtve.es/api/noticias.rss https://www.rtve.es/rss/ https://api2.rtve.es/rss/temas_espana.xml https://www.rtve.es/rss/portada.xml
-N|RTVE portada|https://www.rtve.es/|
-N|RTVE rss|https://www.rtve.es/rss/|
-N|Público|https://www.publico.es/|https://www.publico.es/feed/ https://www.publico.es/rss.xml
-N|EFE|https://efe.com/|https://efe.com/espana/feed/ https://efe.com/portada-espana/feed/
-I|EFE mundo|https://efe.com/mundo/|https://efe.com/mundo/feed/
-I|CNN en Español|https://cnnespanol.cnn.com/|https://cnnespanol.cnn.com/rss
-I|Infobae mundo||https://www.infobae.com/arc/outboundfeeds/rss/category/america/mundo/?outputType=xml
-I|Swissinfo|https://www.swissinfo.ch/spa/|
-L|Capgròs||https://capgros.elnacional.cat/uploads/feeds/feed_es.xml
-L|El Tot Mataró|https://www.eltotmataro.cat/|
-L|Caldes d'Estrac|https://www.caldetes.cat/|https://www.caldetes.cat/feed/
-L|El Punt Avui Maresme||https://www.elpuntavui.cat/maresme.feed?type=rss
-L|Ràdio Arenys|https://radioarenys.cat/|
+V|SVM|https://www.svmontalt.cat/|https://www.svmontalt.cat/a.php?fer=SINDICACIO http://svmontalt.cat/a.php?fer=SINDICACIO
+V|Llavaneres|https://www.llavaneres.cat/|https://www.llavaneres.cat/feed/ https://www.llavaneres.cat/a.php?fer=SINDICACIO https://www.ajllavaneres.cat/feed/ https://www.llavaneres.cat/rss
+V|Google 3V es||https://news.google.com/rss/search?hl=es&gl=ES&ceid=ES:es&q=Llavaneres+OR+%22Sant+Vicen%C3%A7+de+Montalt%22+OR+%22Caldes+d%27Estrac%22+OR+Caldetes+when:7d
+V|Google Llavaneres||https://news.google.com/rss/search?hl=es&gl=ES&ceid=ES:es&q=Llavaneres+when:7d
+V|Google SVM||https://news.google.com/rss/search?hl=es&gl=ES&ceid=ES:es&q=%22Sant+Vicen%C3%A7+de+Montalt%22+when:7d
+V|Google SVM es||https://news.google.com/rss/search?hl=es&gl=ES&ceid=ES:es&q=%22San+Vicente+de+Montalt%22+when:14d
+V|Google Caldes||https://news.google.com/rss/search?hl=es&gl=ES&ceid=ES:es&q=%22Caldes+d%27Estrac%22+OR+Caldetas+OR+Caldetes+when:7d
+V|Google ca Llav||https://news.google.com/rss/search?hl=ca&gl=ES&ceid=ES:ca&q=Llavaneres+when:7d
+M|Google Mataro||https://news.google.com/rss/search?hl=es&gl=ES&ceid=ES:es&q=Matar%C3%B3+when:2d
+M|Google ca Mataro||https://news.google.com/rss/search?hl=ca&gl=ES&ceid=ES:ca&q=Matar%C3%B3+when:2d
+M|Mataro Audiovisual|https://www.mataroaudiovisual.cat/|https://www.mataroaudiovisual.cat/feed/ https://mataroaudiovisual.cat/feed/
+M|tot mataro|https://www.totmataro.cat/|https://www.totmataro.cat/feed https://www.totmataro.cat/index.php?format=feed&type=rss
+M|Capgros mataro|https://capgros.elnacional.cat/ca/|https://capgros.elnacional.cat/uploads/feeds/feed_ca_mataro.xml https://capgros.elnacional.cat/uploads/feeds/feed_ca_maresme.xml
+C|Punt Avui Maresme|https://www.elpuntavui.cat/maresme.html|https://www.elpuntavui.cat/maresme.feed?type=rss
+C|Radio Canet|https://radiocanet.cat/|https://radiocanet.cat/feed/
+C|Vilassar Radio|https://vilassarradio.cat/|https://vilassarradio.cat/feed/
+C|Consell Comarcal|https://www.ccmaresme.cat/|https://www.ccmaresme.cat/a.php?fer=SINDICACIO
+C|Radio Tordera|https://www.radiotordera.cat/|https://radiotordera.cat/feed/
+C|Radio Premia|https://www.rpm.cat/|
+C|Arenys|https://www.arenysdemar.cat/|https://www.arenysdemar.cat/a.php?fer=SINDICACIO https://arenysdemar.cat/feed/
+C|Argentona|https://argentona.cat/|https://argentona.cat/feed/
+C|Google ca Maresme||https://news.google.com/rss/search?hl=ca&gl=ES&ceid=ES:ca&q=Maresme+when:2d

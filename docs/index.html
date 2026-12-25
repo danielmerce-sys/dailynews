@@ -15,7 +15,7 @@ a{color:var(--acc)}button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 header h1{font:700 clamp(1.7rem,4vw,2.5rem)/1.1 var(--head);margin:28px 0 6px}
 .sub{color:var(--mut);font-size:.9rem}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth;overscroll-behavior-x:none}body{overscroll-behavior-x:none}#main{overflow-anchor:none;overflow-x:clip}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 nav{position:fixed;inset:auto 0 0;z-index:5;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
 nav .wrap{display:flex;justify-content:center;gap:36px}
@@ -62,13 +62,24 @@ article:not(.photo) h3{font-size:1.4rem}article:not(.photo) .sum{-webkit-line-cl
 }
 @media(max-width:600px){
  .wrap{padding:0 16px}
- nav .wrap{gap:8px;justify-content:space-between}nav a{font-size:.88rem}
+ nav .wrap{gap:6px;justify-content:space-between;padding:0 12px}nav a{font-size:min(.88rem,3.75vw)}
  .sheet{padding:18px}
  .grid{gap:14px}article{grid-column:1/-1}.n0 .txt{padding:16px}
- .rest.photo{flex-direction:row-reverse}
- .rest.photo .pic{width:112px;aspect-ratio:1;align-self:flex-start;margin:14px 14px 0 0;border-radius:6px}
- .rest .sum,.rest .pic small{display:none}.rest h3,article.rest:not(.photo) h3{font-size:1.06rem}
+ .rest.photo .sum{display:none}.rest .pic{aspect-ratio:2/1}
+ .actions{column-gap:8px;justify-content:space-between}
 }
+article{touch-action:pan-y}
+article.drag{transition:none;user-select:none}
+article.back{transition:transform .2s,opacity .2s}
+article.gone{transition:transform .22s ease-in,opacity .22s;opacity:0}
+.hint{margin:-6px 0 14px;font-size:.92rem;color:var(--mut)}
+@media(hover:none){.done:not(:focus-visible){position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);padding:0!important}}
+@media(hover:hover){.hint{display:none}}
+#toast{position:fixed;left:50%;bottom:calc(68px + env(safe-area-inset-bottom));transform:translateX(-50%);z-index:6;display:flex;gap:18px;align-items:center;white-space:nowrap;background:var(--fg);color:var(--bg);border-radius:8px;padding:4px 8px 4px 18px;visibility:hidden;opacity:0;transition:opacity .15s}
+#toast.on{visibility:visible;opacity:1}
+#toast button{border:0;background:none;font-weight:650;text-decoration:underline;padding:10px}
+.sheet li .lnk{font-size:.86rem}.syncinfo{margin:0 0 10px;font-size:.92rem;color:var(--mut)}.syncinfo .lnk{padding:4px 0}#toast button[hidden]{display:none}#toast span{padding:10px 10px 10px 0}
+@media(prefers-reduced-motion:reduce){article.back,article.gone{transition:none}}
 dialog{border:0;border-radius:10px;padding:0;width:min(560px,calc(100vw - 32px));max-height:80vh;background:var(--card);color:var(--fg)}
 dialog::backdrop{background:#0008}
 .sheet{padding:20px 24px 24px}.sheet h3{font:700 1.3rem/1.25 var(--head);margin:0 0 12px}
@@ -81,7 +92,8 @@ dialog::backdrop{background:#0008}
   <h1>Panel de noticias</h1>
   <div class="sub"><span id="fecha">Cargando…</span> ·
     <button id="upd" class="lnk">Actualizar ahora</button> ·
-    <button id="cfg" class="lnk" aria-expanded="false" aria-controls="keyform">Clave</button></div>
+    <button id="cfg" class="lnk" aria-expanded="false" aria-controls="keyform">Clave</button> ·
+    <button id="readbtn" class="lnk">Leídas</button></div>
   <div id="msg" role="status"></div>
   <form id="keyform" hidden>
     <p>Para actualizar desde aquí hace falta tu clave de GitHub. Solo hay que pegarla una vez en cada dispositivo o navegador.
@@ -94,6 +106,7 @@ dialog::backdrop{background:#0008}
   </form>
 </header>
 <div class="wrap"><main id="main"></main><div class="err" id="err"></div></div>
+<div id="toast" role="status"><span>Marcada como leída</span><button>Deshacer</button></div>
 <nav aria-label="Apartados"><div class="wrap">
   <a href="#front" aria-current="true">Portada</a><a href="#international">Internacionales</a><a href="#national">Nacionales</a><a href="#local">Locales</a>
 </div></nav>
@@ -119,6 +132,164 @@ function ago(d) {
 }
 function show(title, body) { $('dt').textContent = title; $('db').replaceChildren(body); dlg.showModal(); }
 dlg.addEventListener('click', e => { if (e.target === dlg || e.target.className === 'close') dlg.close(); });
+// Noticias leídas: se guardan en este navegador y se reconocen por los enlaces de todos los medios del grupo.
+const READ = 'leidas', DAYS = 30;
+let read = [];
+try { read = JSON.parse(localStorage.getItem(READ)) || []; } catch {}
+read = read.filter(r => Date.now() - r.at < DAYS * 864e5);
+const linksOf = s => [s.link, ...s.others.map(o => o.link), ...(s.also || [])];
+const plain = t => t.toLowerCase().normalize('NFKD').replace(/[^a-z0-9]+/g, ' ').trim();
+let seen;
+function saveRead() {
+  seen = new Set(read.flatMap(r => [...r.links, plain(r.title)]));
+  try { localStorage.setItem(READ, JSON.stringify(read)); } catch {}
+  $('readbtn').textContent = read.length ? `Leídas (${read.length})` : 'Leídas';
+}
+const isRead = s => seen.has(plain(s.title)) || linksOf(s).some(u => seen.has(u));
+// Sincronización entre dispositivos. La dirección y la clave llegan en el enlace personal (#sync=...),
+// se guardan solo en este navegador y no están en la web pública.
+const SYNC = 'sync', OPS = 'sync_pendiente';
+const newId = () => [...crypto.getRandomValues(new Uint8Array(12))].map(b => b.toString(16).padStart(2, '0')).join('');
+const load = k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } };
+const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+let syncTo = load(SYNC), ops = load(OPS) || [], syncState = '', syncTimer, syncing = false;
+const personalLink = () => location.origin + location.pathname + '#sync=' + btoa(JSON.stringify(syncTo)).replace(/=+$/, '');
+let justLinked = false;
+(function () {
+  const m = location.hash.match(/^#sync=(.+)$/);
+  if (!m) return;
+  history.replaceState(null, '', location.pathname);
+  try {
+    const t = JSON.parse(atob(m[1]));
+    if (new URL(t.url).protocol !== 'https:' && new URL(t.url).hostname !== 'localhost' || !t.key) return;
+    syncTo = {url: t.url, key: t.key}; save(SYNC, syncTo); justLinked = true;
+  } catch {}
+})();
+read.forEach(r => { if (!r.id) r.id = newId(); });
+if (justLinked) ops = read.map(r => ({id: r.id, entry: r})); // lo ya leído aquí pasa a la lista común
+function queue(id, entry) {
+  if (!syncTo) return;
+  ops = ops.filter(o => o.id !== id); ops.push({id, entry}); save(OPS, ops);
+  clearTimeout(syncTimer); syncTimer = setTimeout(sync, 700);
+}
+async function sync() {
+  if (!syncTo || syncing) return;
+  syncing = true;
+  const sent = ops.slice(0, 200);
+  try {
+    const r = await fetch(syncTo.url, {method: 'POST', keepalive: JSON.stringify(sent).length < 6e4,
+      headers: {'Content-Type': 'application/json', Authorization: 'Bearer ' + syncTo.key}, body: JSON.stringify({ops: sent})});
+    if (!r.ok) throw r.status;
+    const list = (await r.json()).read;
+    ops = ops.filter(o => !sent.includes(o)); save(OPS, ops);
+    // Los cambios hechos mientras tanto mandan sobre lo recibido.
+    const touched = new Map(ops.map(o => [o.id, o.entry]));
+    const next = [...[...touched.values()].filter(Boolean), ...list.filter(e => !touched.has(e.id))].sort((a, b) => b.at - a.at);
+    const key = l => l.map(e => e.id).sort().join();
+    const changed = key(next) !== key(read);
+    read = next; saveRead(); syncState = 'ok';
+    if (changed && data && !document.querySelector('article.drag,article.gone')) refresh();
+    if (justLinked) { justLinked = false; note('Este dispositivo ya está sincronizado'); }
+  } catch (e) {
+    syncState = e === 401 ? 'clave' : 'red';
+    if (justLinked) { justLinked = false; note('No se pudo sincronizar. Se volverá a intentar.'); }
+  }
+  syncing = false;
+  if (ops.length && syncState === 'ok') sync();
+}
+document.addEventListener('visibilitychange', () => { if (!document.hidden || ops.length) sync(); });
+addEventListener('online', sync);
+addEventListener('hashchange', () => { if (location.hash.startsWith('#sync=')) location.reload(); });
+saveRead();
+function note(message) {
+  const t = $('toast');
+  t.firstElementChild.textContent = message; t.querySelector('button').hidden = true;
+  t.classList.add('on'); clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('on'), 5000);
+}
+let toastTimer;
+function toast(entry) {
+  const t = $('toast');
+  t.firstElementChild.textContent = 'Marcada como leída'; t.querySelector('button').hidden = false;
+  t.classList.add('on'); clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('on'), 6000);
+  t.querySelector('button').onclick = () => { t.classList.remove('on'); unread(entry); };
+}
+function unread(entry) {
+  const links = new Set(entry.links);
+  const out = read.filter(r => r.id === entry.id || r.links.some(u => links.has(u)));
+  read = read.filter(r => !out.includes(r));
+  out.forEach(r => queue(r.id, null)); saveRead(); refresh(true);
+}
+function markRead(s, art, side = 1) {
+  if (art.dataset.gone) return;
+  art.dataset.gone = 1;
+  const entry = {id: newId(), title: s.title, source: s.source, link: s.link, links: linksOf(s), at: Date.now()};
+  read.unshift(entry); queue(entry.id, entry); saveRead();
+  art.classList.remove('drag'); art.classList.add('gone');
+  art.style.transform = `translateX(${side * 110}%)`;
+  setTimeout(() => {
+    const y = scrollY;
+    fill(art.closest('section')); scrollTo({top: y, behavior: 'instant'}); toast(entry);
+  }, matchMedia('(prefers-reduced-motion:reduce)').matches ? 0 : 230);
+}
+function swipe(art, s) {
+  let x0, y0, dx = 0, id = null, moving = false;
+  art.addEventListener('pointerdown', e => {
+    if (e.pointerType === 'mouse' || !e.isPrimary || art.dataset.gone) return;
+    x0 = e.clientX; y0 = e.clientY; dx = 0; id = e.pointerId; moving = false;
+  });
+  art.addEventListener('pointermove', e => {
+    if (e.pointerId !== id) return;
+    dx = e.clientX - x0;
+    if (!moving) {
+      if (Math.abs(dx) < 12 || Math.abs(dx) < Math.abs(e.clientY - y0) * 1.3) return;
+      moving = true; art.classList.remove('back'); art.classList.add('drag'); art.setPointerCapture(id);
+    }
+    art.style.transform = `translateX(${dx}px)`;
+    art.style.opacity = Math.max(.35, 1 - Math.abs(dx) / art.offsetWidth);
+  });
+  const end = e => {
+    if (e.pointerId !== id) return;
+    id = null;
+    if (!moving) return;
+    art.style.opacity = '';
+    if (e.type === 'pointerup' && Math.abs(dx) > art.offsetWidth * .3) return markRead(s, art, Math.sign(dx));
+    art.classList.replace('drag', 'back'); art.style.transform = '';
+  };
+  art.addEventListener('pointerup', end); art.addEventListener('pointercancel', end);
+  // Al soltar tras arrastrar no se abre la noticia.
+  art.addEventListener('click', e => { if (moving) { e.preventDefault(); e.stopPropagation(); moving = false; } }, true);
+}
+$('readbtn').addEventListener('click', () => {
+  const day = t => new Date(t).toLocaleDateString('es-ES', {day: 'numeric', month: 'long'});
+  const list = el('ul', {}, read.map(r => {
+    const li = el('li', {}, el('b', {textContent: `${r.source} · leída el ${day(r.at)}`}), link(r.link, r.title), el('br'));
+    const undo = el('button', {class: 'lnk', textContent: 'Volver a pendientes'});
+    undo.addEventListener('click', () => { li.remove(); unread(r); });
+    li.append(undo);
+    return li;
+  }));
+  const body = el('div', {}, syncInfo(), read.length ? list : el('p', {textContent: 'Todavía no hay ninguna. Desliza una noticia a un lado para marcarla como leída.'}));
+  show('Noticias leídas', body);
+});
+function syncInfo() {
+  if (!syncTo) return el('p', {class: 'syncinfo', textContent: 'Esta lista solo está en este dispositivo.'});
+  const state = {ok: 'Lista sincronizada entre tus dispositivos.', clave: 'La clave de sincronización no es válida. Abre de nuevo tu enlace personal.',
+    red: 'Sin conexión con la lista común. Lo pendiente se enviará más tarde.'}[syncState] || 'Sincronizando…';
+  const share = el('button', {class: 'lnk', textContent: 'Conectar otro dispositivo'});
+  share.addEventListener('click', async () => {
+    const url = personalLink();
+    try {
+      if (navigator.share) await navigator.share({title: 'Mi panel de noticias', url});
+      else { await navigator.clipboard.writeText(url); share.textContent = 'Enlace copiado: ábrelo en el otro dispositivo'; }
+    } catch {}
+  });
+  return el('p', {class: 'syncinfo'}, state + ' ', share);
+}
+function place(art, i) {
+  art.className = art.className.replace(/\b(n\d+|rest)\b/g, '').trim();
+  art.classList.add('n' + i); art.classList.toggle('rest', i > 2);
+}
 function card(s, i) {
   const art = el('article', {class: 'n' + i + (i > 2 ? ' rest' : '')});
   if (s.image && safe(s.image) !== '#') {
@@ -130,28 +301,57 @@ function card(s, i) {
   const why = el('button', {textContent: '¿Por qué esta?'});
   why.addEventListener('click', () => show('¿Por qué esta noticia?', el('p', {textContent: s.why})));
   const n = s.others.length;
-  const oth = n ? el('button', {textContent: n === 1 ? 'Ver en otro medio' : `Ver en otros ${n} medios`}) : null;
+  const oth = n ? el('button', {textContent: n === 1 ? 'Ver otro medio' : `Ver otros ${n} medios`}) : null;
   oth?.addEventListener('click', () => show('La misma noticia en otros medios',
     el('ul', {}, s.others.map(o => el('li', {}, el('b', {textContent: o.source}), link(o.link, o.title))))));
+  const done = el('button', {class: 'done', textContent: 'Marcar leída'});
+  done.addEventListener('click', () => markRead(s, art));
+  swipe(art, s);
   const when = ago(s.date);
   art.append(el('div', {class: 'txt'},
     el('div', {class: 'meta'}, el('b', {textContent: s.source}), when ? ' · ' + when : null, s.section ? el('span', {class: 'tag', textContent: SECTION[s.section]}) : null),
     el('h3', {}, link(s.link, s.title)),
     s.summary ? el('p', {class: 'sum', textContent: s.summary}) : null,
-    el('div', {class: 'actions'}, why, oth)));
+    el('div', {class: 'actions'}, why, oth, done)));
   return art;
 }
+const open = new Set(); // apartados con «Ver más» pulsado
 function section([id, title, note]) {
-  const list = data.sections[id] || [];
-  const grid = el('div', {class: 'grid'}, list.slice(0, id === 'front' ? 12 : FIRST).map(card));
-  const left = list.slice(id === 'front' ? 12 : FIRST);
-  const more = left.length ? el('button', {class: 'more', textContent: `Ver ${left.length} más`}) : null;
-  more?.addEventListener('click', () => {
-    const cards = left.map((s, i) => card(s, i + FIRST));
-    grid.append(...cards); more.remove(); cards[0].querySelector('a').focus({preventScroll: true});
-  });
-  return el('section', {id}, el('h2', {}, title, note ? el('small', {textContent: note}) : null),
-    list.length ? grid : el('p', {textContent: 'Hoy no hay noticias en este apartado.'}), more);
+  const sec = el('section', {id}, el('h2', {}, title, note ? el('small', {textContent: note}) : null),
+    id === 'front' && !read.length ? el('p', {class: 'hint', textContent: 'Desliza una noticia a un lado para marcarla como leída.'}) : null,
+    el('div', {class: 'grid'}));
+  fill(sec);
+  return sec;
+}
+// Muestra las pendientes de un apartado: conserva las tarjetas que siguen y añade las que entran.
+function fill(sec) {
+  const id = sec.id, grid = sec.querySelector('.grid'), all = data.sections[id] || [];
+  const pending = all.filter(s => !isRead(s));
+  const list = id === 'front' || open.has(id) ? pending : pending.slice(0, FIRST);
+  const old = new Map([...grid.children].map(c => [c.story, c]));
+  const cards = list.map((s, i) => { const c = old.get(s) || card(s, i); c.story = s; place(c, i); return c; });
+  [...grid.children].forEach(c => { if (!cards.includes(c)) c.remove(); });
+  cards.forEach((c, i) => { if (grid.children[i] !== c) grid.insertBefore(c, grid.children[i] || null); });
+  sec.querySelectorAll('.more,.empty').forEach(x => x.remove());
+  if (read.length) sec.querySelector('.hint')?.remove();
+  if (!list.length) sec.append(el('p', {class: 'empty', textContent: all.length ? 'Ya has leído todo lo de este apartado.' : 'Hoy no hay noticias en este apartado.'}));
+  const left = pending.length - list.length;
+  if (left) {
+    const more = el('button', {class: 'more', textContent: `Ver ${left} más`});
+    more.addEventListener('click', () => { open.add(id); fill(sec); grid.children[FIRST]?.querySelector('a').focus({preventScroll: true}); });
+    sec.append(more);
+  }
+}
+// Aplica los cambios de leídas sin mover lo que se está leyendo.
+function refresh(fixed) {
+  if (!data) return;
+  const visible = [...main.querySelectorAll('article')].filter(a => a.getBoundingClientRect().bottom > 0).slice(0, 40)
+    .map(a => [a, a.getBoundingClientRect().top]);
+  const y = scrollY;
+  [...main.children].forEach(fill);
+  const kept = visible.find(([a]) => a.isConnected);
+  scrollTo({top: y && kept && !fixed ? scrollY + kept[0].getBoundingClientRect().top - kept[1] : y, behavior: 'instant'});
+  mark();
 }
 // El menú del pie marca el apartado que se está leyendo.
 const menu = [...document.querySelectorAll('nav a')];
@@ -161,8 +361,14 @@ function mark() {
   const now = (end ? main.lastElementChild : seen.pop() || main.firstElementChild)?.id;
   menu.forEach(a => a.hash === '#' + now ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
 }
+// Los saltos del menú no crean historial: si no, un gesto de «atrás» al deslizar devolvía al principio.
+menu.forEach((a, i) => a.addEventListener('click', e => {
+  e.preventDefault(); history.replaceState(null, '', i ? a.hash : location.pathname);
+  i ? $(a.hash.slice(1))?.scrollIntoView() : scrollTo({top: 0});
+}));
 addEventListener('scroll', mark, {passive: true}); addEventListener('resize', mark);
 function render() {
+  if (!data) return;
   const y = scrollY;
   main.replaceChildren(...TITLES.map(section));
   if (y) scrollTo({top: y, behavior: 'instant'});
@@ -225,6 +431,7 @@ document.addEventListener('visibilitychange',async()=>{
   if(document.hidden||dlg.open||upd.disabled) return;
   try{const d=await fetch('data.json?'+Date.now()).then(r=>r.json()); if(!data||d.generated!==data.generated) await loadData();}catch{}
 });
+sync();
 loadData().catch(()=>document.getElementById('fecha').textContent='No se pudieron cargar las noticias.');
 </script>
 </body>
