@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:53:56.295508+00:00",
+ "generated": "2026-12-25T18:11:43.677895+00:00",
  "sections": {
   "front": [
    {
@@ -8,8 +8,8 @@
     "source": "ABC",
     "link": "https://www.abc.es/internacional/finlandia-vuelve-estar-alerta-tras-violacion-espacio-20261225173525-nt.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
-    "covered_by": 18,
-    "date": "2026-12-25T18:06:30+01:00",
+    "covered_by": 19,
+    "date": "2026-12-25T19:05:03+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/25/misil-rusia-finlandia-RtvQF3GJijaVlmxgSs1zpAP-1200x840@diario_abc.jpg",
     "image_source": "ABC",
     "others": [
@@ -75,23 +75,28 @@
      },
      {
       "source": "Europa Press",
-      "title": "La UE condena la incursión del presunto misil ruso en Finlandia, una nueva \"temeridad\" de Moscú",
-      "link": "https://www.europapress.es/internacional/noticia-finlandia-ue-condena-incursion-presunto-misil-ruso-finlandia-nueva-temeridad-moscu-20261225134421.html"
-     },
-     {
-      "source": "Infobae",
-      "title": "La UE y la OTAN condenaron la incursión del misil ruso en Finlandia y lo calificaron como una nueva “temeridad” de Moscú",
-      "link": "https://www.infobae.com/america/mundo/2026/12/25/la-ue-y-la-otan-condenaron-la-incursion-del-misil-ruso-en-finlandia-y-lo-calificaron-como-una-nueva-temeridad-de-moscu/"
-     },
-     {
-      "source": "France 24",
-      "title": "La UE y la OTAN expresan su solidaridad con Finlandia tras la incursión de un presunto misil ruso",
-      "link": "https://www.france24.com/es/europa/20261225-en-directo-el-jefe-de-la-otan-califica-la-violaci%C3%B3n-del-espacio-a%C3%A9reo-de-finlandia-de-peligrosa"
+      "title": "Finlandia identifica la incursión del 23 de diciembre como un posible misil crucero ruso Kh-101",
+      "link": "https://www.europapress.es/internacional/noticia-finlandia-identifica-incursion-23-diciembre-posible-misil-crucero-ruso-kh-101-20261225124719.html"
      },
      {
       "source": "The Objective",
       "title": "Finlandia convoca al embajador ruso tras la incursión de un posible misil crucero Kh-101",
       "link": "https://theobjective.com/internacional/2026-12-25/finlandia-convoca-al-embajador-ruso-tras-la-incursion-de-un-posible-misil-crucero-kh-101/"
+     },
+     {
+      "source": "Infobae",
+      "title": "Finlandia identificó que el objeto derribado en su territorio como un posible misil de crucero ruso Kh-101",
+      "link": "https://www.infobae.com/america/mundo/2026/12/25/finlandia-identifico-que-el-objeto-derribado-en-su-territorio-como-un-posible-misil-de-crucero-ruso-kh-101/"
+     },
+     {
+      "source": "El Debate",
+      "title": "Finlandia convoca al embajador ruso por la llegada de un misil de crucero a su territorio",
+      "link": "https://www.eldebate.com/internacional/20261225/finlandia-convoca-embajador-ruso-llegada-misil-crucero-territorio_495348.html"
+     },
+     {
+      "source": "France 24",
+      "title": "La UE y la OTAN expresan su solidaridad con Finlandia tras la incursión de un presunto misil ruso",
+      "link": "https://www.france24.com/es/europa/20261225-en-directo-el-jefe-de-la-otan-califica-la-violaci%C3%B3n-del-espacio-a%C3%A9reo-de-finlandia-de-peligrosa"
      },
      {
       "source": "El Español",
@@ -100,8 +105,8 @@
      }
     ],
     "also": [
-     "https://www.europapress.es/internacional/noticia-finlandia-identifica-incursion-23-diciembre-posible-misil-crucero-ruso-kh-101-20261225124719.html",
-     "https://www.infobae.com/america/mundo/2026/12/25/finlandia-identifico-que-el-objeto-derribado-en-su-territorio-como-un-posible-misil-de-crucero-ruso-kh-101/"
+     "https://www.europapress.es/internacional/noticia-finlandia-ue-condena-incursion-presunto-misil-ruso-finlandia-nueva-temeridad-moscu-20261225134421.html",
+     "https://www.infobae.com/america/mundo/2026/12/25/la-ue-y-la-otan-condenaron-la-incursion-del-misil-ruso-en-finlandia-y-lo-calificaron-como-una-nueva-temeridad-de-moscu/"
     ],
     "section": "international"
    },
@@ -111,7 +116,7 @@
     "source": "elDiario.es",
     "link": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html",
     "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 12,
+    "covered_by": 14,
     "date": "2026-12-25T11:51:37+00:00",
     "image": "https://static.eldiario.es/clip/6fddac45-179b-49d7-823c-b0fe9012a2aa_16-9-discover-aspect-ratio_default_0.jpg",
     "image_source": "elDiario.es",
@@ -147,6 +152,26 @@
       "link": "https://cadenaser.com/nacional/2026/12/25/ikea-sufre-un-incidente-de-ciberseguridad-que-deja-expuestos-los-datos-personales-de-sus-clientes-cadena-ser/"
      },
      {
+      "source": "laSexta",
+      "title": "Iberia comunica a sus clientes un ciberataque al sistema de gestión de equipaje extraviado",
+      "link": "https://www.lasexta.com/noticias/sociedad/iberia-comunica-sus-clientes-ciberataque-sistema-gestion-equipaje-extraviado_202612256b2e96ee182d56027db88d1f.html"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Iberia sufre un ciberataque al sistema de gestión de equipaje extraviado",
+      "link": "https://www.elmundo.es/economia/empresas/2026/12/25/6b2ea2ede85ecebe1e8b4594.html"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Iberia alerta de un ciberataque en su sistema de gestión de equipaje extraviado",
+      "link": "https://www.antena3.com/noticias/tecnologia/iberia-alerta-ciberataque-sistema-gestion-equipaje-extraviado_202612256b2eacf4ca3ee244ee0ba1c0.html"
+     },
+     {
+      "source": "La Razón",
+      "title": "Los ciberdelincuentes atacan de nuevo: Iberia comunica a sus clientes un ciberataque al sistema de gestión de equipaje extraviado",
+      "link": "https://www.larazon.es/economia/los-ciberdelincuentes-atacan-de-nuevo-iberia-comunica-a-sus-clientes-un-ciberataque-al-sistema-de-gestion-de-equipaje-extraviado_202612256b2eaedae379b114e4e4591f.html"
+     },
+     {
       "source": "ABC",
       "title": "Ikea e Iberia, las últimas víctimas de la oleada de ciberataques a grandes empresas",
       "link": "https://www.abc.es/economia/ikea-sufre-incidente-ciberseguridad-expone-nombres-correos-20261225112011-nt.html"
@@ -160,20 +185,11 @@
       "source": "El País",
       "title": "Ikea e Iberia se suman a la oleada de ciberataques que golpea a las grandes empresas españolas",
       "link": "https://elpais.com/economia/2026-12-25/ikea-se-suma-a-la-oleada-de-ciberataques-que-golpea-a-las-grandes-empresas-espanolas.html"
-     },
-     {
-      "source": "laSexta",
-      "title": "Iberia comunica a sus clientes un ciberataque al sistema de gestión de equipaje extraviado",
-      "link": "https://www.lasexta.com/noticias/sociedad/iberia-comunica-sus-clientes-ciberataque-sistema-gestion-equipaje-extraviado_202612256b2e96ee182d56027db88d1f.html"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Iberia sufre un ciberataque al sistema de gestión de equipaje extraviado",
-      "link": "https://www.elmundo.es/economia/empresas/2026/12/25/6b2ea2ede85ecebe1e8b4594.html"
      }
     ],
     "also": [
-     "https://theobjective.com/economia/2026-12-25/iberia-ciberataque-datos-personales-clientes/"
+     "https://theobjective.com/economia/2026-12-25/iberia-ciberataque-datos-personales-clientes/",
+     "https://www.libertaddigital.com/libremercado/2026-12-25/otro-ciberataque-destapa-datos-de-clientes-de-iberia-con-equipaje-extraviado-7509776/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
     ],
     "section": "national"
    },
@@ -514,7 +530,7 @@
     "source": "Betevé",
     "link": "https://beteve.cat/esports/copa-nadal-2026-guanyadors-pujol-rodriguez/",
     "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 4,
+    "covered_by": 5,
     "date": "2026-12-25T12:39:09+00:00",
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/copa-nadal-portada-aigua-1-2026-12-25.jpeg",
     "image_source": "Betevé",
@@ -523,6 +539,11 @@
       "source": "Ara",
       "title": "Guillem Pujol i Laura Rodríguez mantenen el domini a la Copa Nadal",
       "link": "https://www.ara.cat/esports/guillem-pujol-laura-rodriguez-mantenen-domini-copa-nadal_25_5953804.html"
+     },
+     {
+      "source": "El Punt Avui",
+      "title": "Guillem Pujol i Laura Rodríguez revaliden triomf en la 117a copa Nadal",
+      "link": "http://www.lesportiudecatalunya.cat/mes-esport/article/2701081-guillem-pujol-i-laura-rodriguez-revaliden-triomf-en-la-117a-copa-nadal.html"
      },
      {
       "source": "El Nacional",
@@ -536,7 +557,7 @@
      }
     ],
     "also": [],
-    "section": "barcelona"
+    "section": "mataro"
    },
    {
     "title": "Els museus i centres d’exposicions municipals han rebut gairebé 3,6 milions de visitants durant el 2026",
@@ -564,25 +585,20 @@
     "section": "barcelona"
    },
    {
-    "title": "Desconvocada la vaga del servei de neteja a Badalona després d'arribar a un acord amb l'empresa",
-    "summary": "La plantilla accepta increments salarials, laborals i socials en tres anys, en lloc de cinc, com plantejava l'empresa",
-    "source": "Nació Digital",
-    "link": "https://naciodigital.cat/societat/desconvocada-la-vaga-del-servei-de-neteja-a-badalona-despres-darribar-a-un-acord-amb-lempresa.html",
-    "why": "Elegimos Nació Digital porque tiene un titular claro y sobrio. Catalunya Press aporta menos detalle.",
-    "covered_by": 3,
-    "date": "2026-12-24T20:44:39+01:00",
-    "image": "https://naciodigital.cat/jpg-media/articulos-817934-social.jpg",
-    "image_source": "Nació Digital",
+    "title": "Barcelona ha executat el 53 % dels projectes dels pressupostos participatius",
+    "summary": "A mig any d’acabar el mandat, l’Ajuntament de Barcelona ha executat el 53 % dels treballs dels 76 projectes dels pressupostos participatius del període 2024-2027, el doble respecte a l’abril d’enguany. Actualment, ja s’han completat del tot nou d’aquests projectes, entre els quals destaca la rehabilitació del Centre de Formació de Persones Adultes Madrid i […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/politica/pressupostos-participatius-barcelona-executa-53-per-cent/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. Ajuntament de Barcelona usa un tono más sensacionalista.",
+    "covered_by": 2,
+    "date": "2026-12-25T10:20:09+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2024/01/gotic-aerea-100124.jpg",
+    "image_source": "Betevé",
     "others": [
      {
-      "source": "El Nacional",
-      "title": "Desconvocada la vaga del servei de neteja a Badalona després de l'acord entre treballadors i FCC",
-      "link": "https://www.elnacional.cat/ca/societat/vaga-escombraries-badalona-aquest-nadal-malestar-veinal-carrers-plens-brossa_1745049_102.html"
-     },
-     {
-      "source": "Catalunya Press",
-      "title": "CCOO anuncia accions legals contra Albiol per la vaga de neteja a Badalona",
-      "link": "https://www.catalunyapress.cat/article/badalona/2026-12-24/6145111-ccoo-anuncia-accions-legals-contra-albiol-per-vaga-neteja-badalona"
+      "source": "Ajuntament de Barcelona",
+      "title": "[INCLOU MATERIAL AUDIOVISUAL] L’Ajuntament assoleix el 53% de l’execució del conjunt dels projectes dels pressupostos participatius 2024-2027",
+      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/25/inclou-material-audiovisual-lajuntament-assoleix-el-53-de-lexecucio-del-conjunt-dels-projectes-dels-pressupostos-participatius-2024-2027/"
      }
     ],
     "section": "barcelona"
@@ -595,11 +611,16 @@
     "source": "HuffPost",
     "link": "https://www.huffingtonpost.es/politica/el-juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-f202612.html",
     "why": "Elegimos HuffPost porque ofrece un resumen más completo, tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
-    "covered_by": 5,
+    "covered_by": 6,
     "date": "2026-12-25T14:11:18+01:00",
-    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/06/begona-cita-pasaporte-469x317.jpg",
-    "image_source": "The Objective",
+    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/10467638.jpg?p=c:1080:607:nowe:0:68/w:1706/h:960&h=dzcVfvyW",
+    "image_source": "El Español",
     "others": [
+     {
+      "source": "El Español",
+      "title": "El juez archiva la causa contra el empresario Barrabés tras 2 años investigando en el 'caso Begoña' por tráfico de influencias",
+      "link": "https://www.elespanol.com/espana/tribunales/20261225/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-anos-investigado/1003744507553_0.html"
+     },
      {
       "source": "The Objective",
       "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del ‘caso Begoña Gómez’",
@@ -652,6 +673,34 @@
     "also": []
    },
    {
+    "title": "Consumo amplía la lista de productos afectados por las semillas tóxicas: retira un aceite picante del mercado",
+    "summary": "La retirada de este producto se enmarca en la alerta lanzada por Consumo hace 11 días por la presencia de semillas tóxicas en pimientas rosas y exóticas, o productos que pudieran contener este ingrediente.",
+    "source": "20minutos",
+    "link": "https://www.20minutos.es/salud/consumo-retira-un-aceite-picante-mercado-amplia-lista-productos-afectados-por-las-semillas-toxicas_7077763_0.html",
+    "why": "Elegimos 20minutos porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-25T17:25:42+01:00",
+    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/06/6aed81b258f3a9-28371926.jpeg",
+    "image_source": "20minutos",
+    "others": [
+     {
+      "source": "laSexta",
+      "title": "Alerta alimentaria por posible presencia de semillas tóxicas: Consumo retira un aceite picante",
+      "link": "https://www.lasexta.com/noticias/sociedad/alerta-alimentaria-posible-presencia-semillas-toxicas-consumo-retira-aceite-picante_202612256b2e9882e379b114e4e45114.html"
+     },
+     {
+      "source": "Libertad Digital",
+      "title": "Nueva alerta alimentaria por semillas \"altamente tóxicas\": ahora, un aceite picante",
+      "link": "https://www.libertaddigital.com/sociedad/2026-12-25/nueva-alerta-alimentaria-por-semillas-altamente-toxicas-ahora-un-aceite-picante-7509779/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "The Objective",
+      "title": "Consumo retira un aceite de oliva picante por contener posibles semillas «altamente tóxicas»",
+      "link": "https://theobjective.com/sanidad/2026-12-25/consumo-retira-aceite-oliva-picante-semillas-toxicas/"
+     }
+    ]
+   },
+   {
     "title": "Muere un piragüista de 56 años en aguas de Mutriku (Gipuzkoa)",
     "summary": "Al parecer, habría salido con la piragua y, por causas que se investigan, ha volcado y caído al agua, y no ha podido ser sacado con vida de ella",
     "source": "El Confidencial",
@@ -676,29 +725,6 @@
       "source": "La Vanguardia",
       "title": "Muere un piragüista de 56 años en aguas de Mutriku",
       "link": "https://www.lavanguardia.com/sucesos/20261225/11717006/muere-piragueista-56-anos-aguas-mutriku.html"
-     }
-    ]
-   },
-   {
-    "title": "Consumo amplía la lista de productos afectados por las semillas tóxicas: retira un aceite picante del mercado",
-    "summary": "La retirada de este producto se enmarca en la alerta lanzada por Consumo hace 11 días por la presencia de semillas tóxicas en pimientas rosas y exóticas, o productos que pudieran contener este ingrediente.",
-    "source": "20minutos",
-    "link": "https://www.20minutos.es/salud/consumo-retira-un-aceite-picante-mercado-amplia-lista-productos-afectados-por-las-semillas-toxicas_7077763_0.html",
-    "why": "Elegimos 20minutos porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 3,
-    "date": "2026-12-25T17:25:42+01:00",
-    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/06/6aed81b258f3a9-28371926.jpeg",
-    "image_source": "20minutos",
-    "others": [
-     {
-      "source": "laSexta",
-      "title": "Alerta alimentaria por posible presencia de semillas tóxicas: Consumo retira un aceite picante",
-      "link": "https://www.lasexta.com/noticias/sociedad/alerta-alimentaria-posible-presencia-semillas-toxicas-consumo-retira-aceite-picante_202612256b2e9882e379b114e4e45114.html"
-     },
-     {
-      "source": "The Objective",
-      "title": "Consumo retira un aceite de oliva picante por contener posibles semillas «altamente tóxicas»",
-      "link": "https://theobjective.com/sanidad/2026-12-25/consumo-retira-aceite-oliva-picante-semillas-toxicas/"
      }
     ]
    },
@@ -745,29 +771,6 @@
     ]
    },
    {
-    "title": "Illa asegura que las lecciones de Macià “interpelan” en el momento de cambio de ciclo político",
-    "summary": "El futuro Gobierno de PP y Vox marca la ofrenda anual de los partidos catalanes al expresidente de la Generalitat Republicana",
-    "source": "El País",
-    "link": "https://elpais.com/espana/catalunya/2026-12-25/illla-asegura-que-las-lecciones-de-macia-interpelan-en-el-momento-de-cambio-de-ciclo-politico.html",
-    "why": "Elegimos El País porque tiene un titular claro y sobrio. La Razón aporta menos detalle.",
-    "covered_by": 3,
-    "date": "2026-12-25T10:30:01+00:00",
-    "image": "https://imagenes.elpais.com/resizer/v2/OKGAXAGRRRA7ZPCZE3MGYVPPNU.jpg?auth=0e72bfc21dca22f2da87b92162e18bdcf8b340e5464ea24c177273c6301f0f5e",
-    "image_source": "El País",
-    "others": [
-     {
-      "source": "La Vanguardia",
-      "title": "Illa apela a la “afirmación del catalanismo” ante el cambio de ciclo político",
-      "link": "https://www.lavanguardia.com/politica/20261225/11716976/illa-reivindica-apela-afirmacion-catalanismo-cambio-ciclo-politico.html"
-     },
-     {
-      "source": "La Razón",
-      "title": "Illa asegura que las lecciones de Macià \"interpelan\" en el momento de cambio político",
-      "link": "https://www.larazon.es/cataluna/illa-asegura-que-lecciones-macia-interpelan-momento-cambio-politico_202612256b2e4f69e379b114e4e43404.html"
-     }
-    ]
-   },
-   {
     "title": "Antonio Sanz: \"Sinceramente, no me veo de ministro. Juan Bravo es uno de los pilares fundamentales de Feijóo\"",
     "summary": "El vicepresidente primero y consejero de Sanidad, Presidencia y Emergencias de la Junta de Andalucía ha hecho balance en los micrófonos de la Cadena SER del año 2026, marcado por los trágicos accidentes ferroviarios de Adamuz y Urda, así como por los incendios de Los Gallardos (Almería) y Niebla (Huelva). De cara al año 2027, Antonio Sanz ha asegurado que el compromiso es rebajar \"claramente\" las…",
     "source": "Cadena SER",
@@ -804,6 +807,24 @@
     ]
    },
    {
+    "title": "Vox reacciona por primera vez al discurso de Felipe VI compartiendo sus palabras por las víctimas de Urda y Adamuz",
+    "summary": "El partido de Santiago Abascal sólo se pronuncia sobre las palabras que el rey dedicó a los familiares de las víctimas El rey reclama “proteger los derechos básicos de los inmigrantes” en plena ofensiva de las derechas Vox ha reaccionado por primera vez al discurso de Navidad de Felipe VI . No lo ha hecho sobre las palabras del monarca sobre “proteger los derechos básicos de los inmigrantes”. El…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/politica/vox-reacciona-primera-vez-discurso-felipe-vi-victimas-urda-adamuz_1_13759408.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-25T17:38:35+00:00",
+    "image": "https://static.eldiario.es/clip/fdb7142f-3135-4d7d-b095-84ed1f5918eb_16-9-discover-aspect-ratio_default_0_x977y252.jpg",
+    "image_source": "elDiario.es",
+    "others": [
+     {
+      "source": "laSexta",
+      "title": "Última hora política, en directo | Vox reacciona por primera vez al discurso del rey por las víctimas de Urda y Adamuz: \"No nos olvidamos en estas fechas de los que faltan\"",
+      "link": "https://www.lasexta.com/noticias/nacional/constitucion-cortes-directo-arranca-xvi-legislatura-eleccion-mesas-congreso-senado_202612236b2b6091a7447d0a78c88460.html"
+     }
+    ]
+   },
+   {
     "title": "Muere el velocista sudafricano Clarence Munyai a los 28 años",
     "summary": "Grabó su nombre en la historia del atletismo de su país al registrar en Pretoria en 2018 un tiempo de 19,69 segundos, récord nacional en los 200 metros. Participó en los JJOO de Río 2016 y Tokio 2020 Leer",
     "source": "El Mundo",
@@ -818,6 +839,29 @@
       "source": "20minutos",
       "title": "Conmoción en el atletismo por la muerte de Clarence Munyai, velocista de 28 años",
       "link": "https://www.20minutos.es/deportes/conmocion-atletismo-por-muerte-clarence-munyai-velocista-28-anos-fue-un-talento-excepcional-deja-un-gran-vacio_7077750_0.html"
+     }
+    ]
+   },
+   {
+    "title": "\"Se han llevado hasta la olla exprés\": desvalijan la cocina de una residencia de mayores en Huelva a escasas horas de Nochebuena",
+    "summary": "Los vecinos se volcaron con la residencia para aportarles material de cocina",
+    "source": "Cadena SER",
+    "link": "https://cadenaser.com/andalucia/2026/12/25/se-han-llevado-hasta-la-olla-expres-desvalijan-la-cocina-de-una-residencia-de-mayores-en-huelva-a-escasas-horas-de-nochebuena-radio-huelva/",
+    "why": "Elegimos Cadena SER porque fue la versión mejor valorada según nuestros criterios. El Debate, Antena 3 aportan menos detalle.",
+    "covered_by": 3,
+    "date": "2026-12-25T18:04:40+00:00",
+    "image": "https://cadenaser.com/resizer/v2/SF4IXDRB6JGIBII3LT7ENQ7ZSE.jpg?auth=635cca913fadbb149d7b6bc6b78a0800c6027b0e96129bddf985ed1add0b2c5a&width=1024&height=768&smart=true",
+    "image_source": "Cadena SER",
+    "others": [
+     {
+      "source": "El Debate",
+      "title": "Desvalijan en Nochebuena la cocina de una residencia de mayores en Huelva",
+      "link": "https://www.eldebate.com/espana/andalucia/20261225/desvalijan-nochebuena-cocina-residencia-mayores-huelva_495230.html"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Un robo en la cocina de la residencia de mayores de la Orden, en Huelva, deja a los ancianos sin comida en plena Nochebuena",
+      "link": "https://www.antena3.com/noticias/sociedad/robo-cocina-residencia-mayores-orden-huelva-deja-ancianos-comida-plena-nochebuena_202612256b2e35ab182d56027db8650d.html"
      }
     ]
    },
@@ -926,24 +970,6 @@
       "source": "El Independiente",
       "title": "De documental secreto a fenómeno mundial: 'You Can See Everything' desembarca en España con nota casi perfecta de la crítica",
       "link": "https://www.elindependiente.com/tendencias/2026/12/24/you-can-see-everything-elizabeth-holmes-desembarca-espana-nota-critica/"
-     }
-    ]
-   },
-   {
-    "title": "Herido grave un migrante subsahariano que dormía en el interior de un contenedor de la basura en Jaén",
-    "summary": "Habría saltado del camión de la empresa encargada de la recogida de la basura por temor a ser alcanzado por el dispositivo que tritura residuos del vehículo",
-    "source": "El Confidencial",
-    "link": "https://www.elconfidencial.com/espana/andalucia/2026-12-25/migrante-herido-contenedor-basura-jaen-1tna-1tps_4494035/",
-    "why": "Elegimos El Confidencial porque tiene un titular claro y sobrio. La Razón aporta menos detalle.",
-    "covered_by": 2,
-    "date": "2026-12-25T15:49:00+01:00",
-    "image": "https://images.ecestaticos.com/hvRSYv2aB0646lDHDxKZ5u03aL8=/0x0:1920x1314/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2Fe04%2F135%2Fc5e%2Fe04135c5ee29c2cce17785910995e2f9.jpg",
-    "image_source": "El Confidencial",
-    "others": [
-     {
-      "source": "La Razón",
-      "title": "Herido grave en Jaén un migrante que dormía en el interior de un contenedor de la basura",
-      "link": "https://www.larazon.es/andalucia/jaen/herido-grave-jaen-migrante-que-dormia-interior-contenedor-basura_202612256b2e94e6ca3ee244ee0b98f0.html"
      }
     ]
    },
@@ -1160,6 +1186,29 @@
     ]
    },
    {
+    "title": "Eisenkot convoca una reunión del Consejo de Seguridad Nacional ante la violencia antiárabe",
+    "summary": "Ha advertido, en una aparente alusión a Netanyahu, de que \"no se puede intentar apagar un fuego con una mano mientras se sigue avivando con la otra\" Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/internacional/2026/12/25/6b2eae1ffdddff941d8b45a3.html",
+    "why": "Elegimos El Mundo porque tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-25T18:55:59+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982212536981.jpg",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "laSexta",
+      "title": "Eisenkot reúne de urgencia al Consejo de Seguridad ante la violencia antiárabe y acusa a Netanyahu de \"avivar el odio\"",
+      "link": "https://www.lasexta.com/noticias/internacional/eisenkot-reune-urgencia-consejo-seguridad-violencia-antiarabe-acusa-netanyahu-avivar-odio-acusa-netanyahu-avivar-odio_202612256b2ea0a1182d56027db8905a.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Eisenkot reúne a su Consejo de Seguridad ante la violencia antiárabe en Israel y carga contra Netanyahu",
+      "link": "https://www.20minutos.es/internacional/eisenkot-reune-su-consejo-seguridad-ante-violencia-antiarabe-israel-carga-contra-netanyahu_7077760_0.html"
+     }
+    ]
+   },
+   {
     "title": "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte",
     "summary": "La depuesta primera ministra Sheikh Hasina planearía regresar a Bangladesh este 26 de diciembre, tras más de dos años en India, adonde huyó en 2024 en medio de protestas masivas. El posible retorno de la exmandataria, condenada a muerte por crímenes de lesa humanidad, ha elevado las tensiones políticas en un país donde al menos 26 personas han muerto en enfrentamientos desde noviembre. Un asesor…",
     "source": "France 24",
@@ -1324,24 +1373,6 @@
     "also": []
    },
    {
-    "title": "Eisenkot reúne de urgencia al Consejo de Seguridad ante la violencia antiárabe y acusa a Netanyahu de \"avivar el odio\"",
-    "summary": "El contexto El primer ministro israelí llama a la contención ante las protestas de este sábado para evitar \"disturbios violentos y racistas\" en las calles.",
-    "source": "laSexta",
-    "link": "https://www.lasexta.com/noticias/internacional/eisenkot-reune-urgencia-consejo-seguridad-violencia-antiarabe-acusa-netanyahu-avivar-odio-acusa-netanyahu-avivar-odio_202612256b2ea0a1182d56027db8905a.html",
-    "why": "Elegimos laSexta porque tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-25T17:58:09+01:00",
-    "image": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/20/4C09AEE1-8169-471A-B589-633141621A49/protestas-israel_96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "laSexta",
-    "others": [
-     {
-      "source": "20minutos",
-      "title": "Eisenkot reúne a su Consejo de Seguridad ante la violencia antiárabe en Israel y carga contra Netanyahu",
-      "link": "https://www.20minutos.es/internacional/eisenkot-reune-su-consejo-seguridad-ante-violencia-antiarabe-israel-carga-contra-netanyahu_7077760_0.html"
-     }
-    ]
-   },
-   {
     "title": "Así ha sido el oficio de Navidad en Sandringham que ha encabezado Carlos III",
     "summary": "El rey Carlos III encabeza a la familia real en el servicio navideño de Sandringham, mientras la reina Camila se ausenta al recuperarse de una gripe estacional.",
     "source": "Euronews",
@@ -1460,18 +1491,6 @@
     "also": []
    },
    {
-    "title": "Harry Potter: Ver la serie o boicotear, el rompecabezas de los fans",
-    "summary": "Este viernes 25 de diciembre, Hogwarts reabrirá sus puertas para una nueva generación de espectadores. Pero entre el fervor global y el rechazo a las posiciones de J.K. Rowling sobre las cuestiones de género, el lanzamiento de la serie enfrenta a los fans a un dilema sin precedentes: ¿podemos seguir consumiendo una obra sin financiar la lucha política de su creadora, que milita desde hace años…",
-    "source": "RFI Español",
-    "link": "https://www.rfi.fr/es/cultura/20261225-harry-potter-ver-la-serie-o-boicotear-el-rompecabezas-de-los-fans",
-    "why": "Elegimos RFI Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T15:58:54+00:00",
-    "image": "https://s.rfi.fr/media/display/32b44804-fc91-11f1-9453-c96e65c7c051/w:1024/p:16x9/arabella-stanton-dominic-mclaughlin-alastair-stout.jpg",
-    "image_source": "RFI Español",
-    "others": []
-   },
-   {
     "title": "Un ataque explosivo contra un taxi en Damasco deja al menos 3 muertos y varios heridos en vísperas de Navidad",
     "summary": "La explosión se produce en la víspera de Navidad y, hasta el momento, ningún grupo u organización ha reivindicado la autoría del atentado.",
     "source": "Euronews",
@@ -1488,27 +1507,21 @@
       "link": "https://www.elmundo.es/internacional/2026/12/24/6b2d463121efa071208b4592.html"
      }
     ]
+   },
+   {
+    "title": "Harry Potter: Ver la serie o boicotear, el rompecabezas de los fans",
+    "summary": "Este viernes 25 de diciembre, Hogwarts reabrirá sus puertas para una nueva generación de espectadores. Pero entre el fervor global y el rechazo a las posiciones de J.K. Rowling sobre las cuestiones de género, el lanzamiento de la serie enfrenta a los fans a un dilema sin precedentes: ¿podemos seguir consumiendo una obra sin financiar la lucha política de su creadora, que milita desde hace años…",
+    "source": "RFI Español",
+    "link": "https://www.rfi.fr/es/cultura/20261225-harry-potter-ver-la-serie-o-boicotear-el-rompecabezas-de-los-fans",
+    "why": "Elegimos RFI Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T15:58:54+00:00",
+    "image": "https://s.rfi.fr/media/display/32b44804-fc91-11f1-9453-c96e65c7c051/w:1024/p:16x9/arabella-stanton-dominic-mclaughlin-alastair-stout.jpg",
+    "image_source": "RFI Español",
+    "others": []
    }
   ],
   "barcelona": [
-   {
-    "title": "Barcelona ha executat el 53 % dels projectes dels pressupostos participatius",
-    "summary": "A mig any d’acabar el mandat, l’Ajuntament de Barcelona ha executat el 53 % dels treballs dels 76 projectes dels pressupostos participatius del període 2024-2027, el doble respecte a l’abril d’enguany. Actualment, ja s’han completat del tot nou d’aquests projectes, entre els quals destaca la rehabilitació del Centre de Formació de Persones Adultes Madrid i […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/politica/pressupostos-participatius-barcelona-executa-53-per-cent/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. Ajuntament de Barcelona usa un tono más sensacionalista.",
-    "covered_by": 2,
-    "date": "2026-12-25T10:20:09+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2024/01/gotic-aerea-100124.jpg",
-    "image_source": "Betevé",
-    "others": [
-     {
-      "source": "Ajuntament de Barcelona",
-      "title": "[INCLOU MATERIAL AUDIOVISUAL] L’Ajuntament assoleix el 53% de l’execució del conjunt dels projectes dels pressupostos participatius 2024-2027",
-      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/25/inclou-material-audiovisual-lajuntament-assoleix-el-53-de-lexecucio-del-conjunt-dels-projectes-dels-pressupostos-participatius-2024-2027/"
-     }
-    ]
-   },
    {
     "title": "Els Mossos busquen un home de 70 anys desaparegut al districte d’Horta-Guinardó",
     "summary": "Els Mossos d’Esquadra han fet una crida per trobar l’Eugenio, un home de 70 desaparegut el dilluns 14 de desembre al districte d’Horta-Guinardó. La policia ha publicat la seva fotografia a les xarxes socials i ha detallat la roba que portava el dia de la desaparició: una jaqueta polar de color grana i uns pantalons […]",
@@ -1563,6 +1576,18 @@
       "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-25/6145403-mor-persona-lincendi-duna-caravana-cardedeu"
      }
     ]
+   },
+   {
+    "title": "Sant Esteve suau, però amb una màxima no tan desorbitada",
+    "summary": "Mentre encara païm l’escudella i els rècords d’aquest Nadal, arriba el Sant Esteve i els canelons. Així doncs, la previsió meteorològica per a aquest dissabte, 26 de desembre, anuncia una desinflada tímida de la màxima, tot i que la suavitat i la calma seguiran sent protagonistes. Previsió horària per a Barcelona: Petita davallada del termòmetre […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/medi-ambient/temps-barcelona-dissabte-26-desembre-menys-calor/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T17:35:42+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/previ_2612-2026-12-25.jpg",
+    "image_source": "Betevé",
+    "others": []
    },
    {
     "title": "Barcelona viu el segon Nadal més càlid des que hi ha registres",
@@ -1697,6 +1722,24 @@
     "others": []
    },
    {
+    "title": "Desconvocada la vaga del servei de neteja a Badalona després d'arribar a un acord amb l'empresa",
+    "summary": "La plantilla accepta increments salarials, laborals i socials en tres anys, en lloc de cinc, com plantejava l'empresa",
+    "source": "Nació Digital",
+    "link": "https://naciodigital.cat/societat/desconvocada-la-vaga-del-servei-de-neteja-a-badalona-despres-darribar-a-un-acord-amb-lempresa.html",
+    "why": "Elegimos Nació Digital porque tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-24T20:44:39+01:00",
+    "image": "https://naciodigital.cat/jpg-media/articulos-817934-social.jpg",
+    "image_source": "Nació Digital",
+    "others": [
+     {
+      "source": "El Nacional",
+      "title": "Desconvocada la vaga del servei de neteja a Badalona després de l'acord entre treballadors i FCC",
+      "link": "https://www.elnacional.cat/ca/societat/vaga-escombraries-badalona-aquest-nadal-malestar-veinal-carrers-plens-brossa_1745049_102.html"
+     }
+    ]
+   },
+   {
     "title": "Les pistes de gel, un clàssic de Nadal a Barcelona: cinc llocs on patinar￼",
     "summary": "Les pistes de gel per patinar són una de les propostes d’oci familiar habituals durant les festes de Nadal. Enguany, a Barcelona, n’hi haurà al Port Vell, el parc d’atraccions del Tibidabo, el centre comercial Westfield la Maquinista i a l’interior del recinte modernista de Sant Pau. Aquestes són les pistes de gel obertes exclusivament … Continued",
     "source": "Tot Barcelona",
@@ -1789,18 +1832,6 @@
     "covered_by": 1,
     "date": "2026-12-24T16:10:00+01:00",
     "image": "https://a2.elespanol.com/k/imgp/cms/asociados/460236.png?p=c:1706:960:nowe:0:140/w:1706/h:960&h=vJL7Saux",
-    "image_source": "Metrópoli Abierta",
-    "others": []
-   },
-   {
-    "title": "Un robo frustrado acaba con dos hombres heridos en la zona alta de Barcelona: detenido un joven de 18 años",
-    "summary": "Un hombre sufrió una fractura de nariz al intentar impedir el asalto mientras paseaba con sus hijos por Sarrià-Sant Gervasi. Los Mossos buscan a un segundo implicado que consiguió escapar Otras noticias: Prisión para un conocido ladrón de Barcelona con 86 antecedentes: un experto en robar ropa en comercios del centro",
-    "source": "Metrópoli Abierta",
-    "link": "https://metropoliabierta.elespanol.com/sucesos/20261224/robo-frustrado-acaba-hombres-heridos-zona-alta-barcelona-detenido-joven-anos/1003742823409_0.html",
-    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T18:25:12+01:00",
-    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/309245.jpg?p=w:1706/h:960&h=tEsJdnFt",
     "image_source": "Metrópoli Abierta",
     "others": []
    }
@@ -2084,7 +2115,6 @@
   ]
  },
  "errors": [
-  "marina360: <urlopen error timed out>",
-  "El Punt Avui: not well-formed (invalid token): line 17, column 88"
+  "marina360: <urlopen error timed out>"
  ]
 }
