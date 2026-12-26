@@ -127,7 +127,7 @@ dialog::backdrop{background:#0008}
 <p id="keymsg" role="alert"></p>
   <p>Para actualizar desde aquí hace falta tu clave de GitHub. Solo hay que pegarla una vez en cada dispositivo o navegador.
     <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Crear una clave</a>
-    (repositorio <b>talaia</b>, permiso <b>Actions</b>: lectura y escritura).</p>
+    (repositorio <b id="repo">talaia</b>, permiso <b>Actions</b>: lectura y escritura).</p>
   <input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Pega aquí tu clave" aria-label="Clave de GitHub">
   <button type="submit">Guardar y actualizar</button>
   <button type="button" id="del">Borrar clave</button>
@@ -550,7 +550,9 @@ function openForm(open,problem=''){
   show('Clave para actualizar',form); keyInput.focus();
 }
 // Las noticias nuevas se leen del repositorio en cuanto se guardan, sin esperar a que GitHub publique la página.
-const API='https://api.github.com/repos/danielmerce-sys/talaia/', LIMIT=240;
+// El repositorio se llama como la carpeta de la dirección, así que el botón sigue funcionando si cambia de nombre.
+const REPO=location.pathname.split('/')[1]||'talaia', API=`https://api.github.com/repos/danielmerce-sys/${REPO}/`, LIMIT=240;
+document.getElementById('repo').textContent=REPO;
 const github=(path,tok,opts={},accept='application/vnd.github+json')=>request(API+path,
   {...opts,cache:'no-store',headers:{Authorization:'Bearer '+tok,Accept:accept,'X-GitHub-Api-Version':'2022-11-28'}});
 const lastRun=tok=>github('actions/workflows/daily.yml/runs?event=workflow_dispatch&per_page=1',tok).then(r=>r.json()).then(d=>d.workflow_runs[0]).catch(()=>null);
@@ -580,7 +582,7 @@ async function update(tok){
     else if([401,403,404].includes(r.status)){
       if(r.status===401) store.del();
       say(r.status===401?'GitHub no reconoce la clave o ha caducado. Pega una nueva.'
-        :'La clave no tiene permiso. Debe incluir el repositorio talaia y el permiso Actions (lectura y escritura).');
+        :`La clave no tiene permiso. Debe incluir el repositorio ${REPO} y el permiso Actions (lectura y escritura).`);
       openForm(true,msg.textContent);
     }
     else say('GitHub ha respondido con un error ('+r.status+'). Inténtalo más tarde.');
