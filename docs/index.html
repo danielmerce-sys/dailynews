@@ -4,7 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="referrer" content="no-referrer">
-<title>Panel de noticias</title>
+<title>Talaia</title>
+<meta name="description" content="Las noticias del día, de muchos medios en un solo sitio">
+<meta name="theme-color" content="#f3f5f7" media="(prefers-color-scheme:light)">
+<meta name="theme-color" content="#10171d" media="(prefers-color-scheme:dark)">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
 <style>
 :root{--bg:#f3f5f7;--card:#fff;--fg:#14202b;--mut:#566573;--line:#d8dfe5;--acc:#0a5a8a;--ph:#dfe6ec;--head:Georgia,"Times New Roman",serif;color-scheme:light dark}
 @media(prefers-color-scheme:dark){:root{--bg:#10171d;--card:#18222a;--fg:#e8edf1;--mut:#9dabb7;--line:#2b3842;--acc:#7cc0ea;--ph:#24313b}}
@@ -14,6 +20,7 @@ body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,"Seg
 a{color:var(--acc)}button{font:inherit;color:inherit;cursor:pointer}
 :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 header{padding-top:24px!important}header h1{font:700 clamp(1.7rem,4vw,2.5rem)/1.1 var(--head);margin:0 0 6px}
+.brand{display:flex;align-items:center;gap:14px}.brand>div{min-width:0}.brand img{flex:none}.word{display:block;height:clamp(1.75rem,4vw,2.3rem);fill:currentColor}
 .sub{color:var(--mut);font-size:.9rem}
 html{scroll-behavior:smooth;overscroll-behavior-x:none}body{overscroll-behavior-x:none}#main{overflow-anchor:none;overflow-x:clip}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -109,7 +116,7 @@ dialog::backdrop{background:#0008}
 </head>
 <body>
 <header class="wrap">
-  <div class="top"><div><h1>Panel de noticias</h1><div class="sub" id="fecha">Cargando…</div><div class="sub" id="total"></div></div>
+  <div class="top"><div class="brand"><img src="icon.svg" alt="" width="54" height="54"><div><h1 aria-label="Talaia"><svg class="word" viewBox="0 -80 317 83" aria-hidden="true"><path d="M13.3-75L64.2-75Q64.7-75 65.4-75.2Q66-75.3 66.7-76Q67.1-76.4 67.6-76.4Q68.4-76.4 68.8-75.5L76.7-60.9Q77-60.3 77-60Q77-59.2 76.2-58.8L72-56.5Q71.4-56.2 71-56.2Q70.4-56.2 69.9-57.1L69.6-57.7Q67.1-62.7 62.4-64.8Q57.7-66.9 51.6-66.9L46.7-66.9L46.7-15.5Q46.7-11.5 48.2-8.7Q49.7-6 53.5-6L54.2-6Q55.7-6 55.7-4.5L55.7-1.5Q55.7 0 54.2 0L23.4 0Q21.9 0 21.9-1.5L21.9-4.5Q21.9-6 23.4-6L24-6Q27.8-6 29.3-8.7Q30.8-11.5 30.8-15.5L30.8-66.9L25.9-66.9Q19.8-66.9 15.1-64.8Q10.4-62.7 7.9-57.7L7.6-57.1Q7.1-56.2 6.5-56.2Q6.1-56.2 5.5-56.5L1.3-58.8Q0.5-59.2 0.5-60Q0.5-60.3 0.8-60.9L8.7-75.5Q9.2-76.4 9.9-76.4Q10.4-76.4 10.8-76Q11.5-75.3 12.2-75.2Q12.8-75 13.3-75M120.1-51.1L120.1-18.5Q120.1-14.9 121.2-12.1Q122.3-9.2 126-8.7Q127.2-8.6 127.2-7.4L127.2-4.1Q127.2-2.7 125.7-2.7Q120.8-2.7 117.6-2.1Q114.3-1.6 112-0.7Q109.6 0.1 107.3 1.1Q106.9 1.3 106.6 1.3L106.3 1.3Q106.1 1.3 106.1 0.9Q106.1 0.5 106.3-1Q106.5-2.6 106.8-4.5Q107-6.5 107.2-7.9Q106.7-6.6 105.1-4.4Q103.4-2.2 100.3-0.4Q97.1 1.3 92 1.3Q88.6 1.3 84.8-0.1Q80.9-1.5 77.5-4.6Q74.1-7.7 72-12.7Q69.8-17.8 69.8-25.1Q69.8-34.4 73.2-40.2Q76.5-45.9 81.9-48.6Q87.2-51.3 93.2-51.3Q98.1-51.3 102.2-49.8Q106.3-48.3 109.4-45.5Q112-46.6 113.9-47.6Q115.7-48.5 117-49.5Q117.5-49.9 118.1-50.3Q118.6-50.7 119.3-51.1Q119.6-51.3 119.8-51.3L119.9-51.3Q120.1-51.3 120.1-51.1M106.1-14.1L106.1-34.2Q105.8-36.2 104.7-38.7Q103.5-41.1 101.2-42.9Q98.9-44.6 95-44.6Q90.2-44.6 87.5-42.2Q84.8-39.9 83.8-36.2Q82.7-32.5 82.7-28.3Q82.7-18.7 86.6-13.1Q90.4-7.5 96.5-7.5Q100.1-7.5 102.2-9.1Q104.2-10.6 105.1-12.2Q106-13.8 106.1-14.1M160.1-6L160.4-6Q161.9-6 161.9-4.5L161.9-1.5Q161.9 0 160.2 0L131.9 0Q130.2 0 130.2-1.5L130.2-4.5Q130.2-6 131.7-6L131.9-6Q135.6-6 137.4-8.7Q139.1-11.5 139.1-15.5L139.1-53Q139.1-55.8 138.8-58.3Q138.4-60.8 137.2-62.6Q136-64.3 133.2-64.6Q132-64.7 132-65.9L132-69.3Q132-69.9 132.4-70.1Q132.8-70.3 133.5-70.6Q140.6-73.2 144.9-75.5Q149.1-77.7 151.9-79.8Q152.1-80 152.3-80L152.6-80Q152.8-80 152.8-79.8L152.8-15.6Q152.8-11.6 154.6-8.8Q156.4-6 160.1-6M214.4-51.1L214.4-18.5Q214.4-14.9 215.5-12.1Q216.6-9.2 220.3-8.7Q221.5-8.6 221.5-7.4L221.5-4.1Q221.5-2.7 220-2.7Q215.1-2.7 211.9-2.1Q208.6-1.6 206.3-0.7Q203.9 0.1 201.6 1.1Q201.2 1.3 200.9 1.3L200.6 1.3Q200.4 1.3 200.4 0.9Q200.4 0.5 200.6-1Q200.8-2.6 201.1-4.5Q201.3-6.5 201.5-7.9Q201-6.6 199.4-4.4Q197.7-2.2 194.6-0.4Q191.4 1.3 186.3 1.3Q182.9 1.3 179.1-0.1Q175.2-1.5 171.8-4.6Q168.4-7.7 166.3-12.7Q164.1-17.8 164.1-25.1Q164.1-34.4 167.5-40.2Q170.8-45.9 176.2-48.6Q181.5-51.3 187.5-51.3Q192.4-51.3 196.5-49.8Q200.6-48.3 203.7-45.5Q206.3-46.6 208.2-47.6Q210-48.5 211.3-49.5Q211.8-49.9 212.4-50.3Q212.9-50.7 213.6-51.1Q213.9-51.3 214.1-51.3L214.2-51.3Q214.4-51.3 214.4-51.1M200.4-14.1L200.4-34.2Q200.1-36.2 199-38.7Q197.8-41.1 195.5-42.9Q193.2-44.6 189.3-44.6Q184.5-44.6 181.8-42.2Q179.1-39.9 178.1-36.2Q177-32.5 177-28.3Q177-18.7 180.9-13.1Q184.7-7.5 190.8-7.5Q194.4-7.5 196.5-9.1Q198.5-10.6 199.4-12.2Q200.3-13.8 200.4-14.1M254.4-6L254.7-6Q256.2-6 256.2-4.5L256.2-1.5Q256.2 0 254.5 0L226.2 0Q224.5 0 224.5-1.5L224.5-4.5Q224.5-6 226-6L226.2-6Q229.9-6 231.7-8.7Q233.4-11.5 233.4-15.5L233.4-26.1Q233.4-28.4 233.1-30.7Q232.7-33 231.5-34.7Q230.3-36.4 227.5-36.7Q226.3-36.8 226.3-38L226.3-41.4Q226.3-42 226.7-42.2Q227.1-42.5 227.8-42.7Q235.7-45.3 240-48.1Q244.2-50.8 246.2-52.9Q246.4-53.1 246.6-53.1L246.9-53.1Q247.1-53.1 247.1-52.9L247.1-15.6Q247.1-11.6 248.9-8.8Q250.7-6 254.4-6M240.4-74Q243-74 245.5-71.5Q248-69 248-66.5Q248-64 245.5-61.5Q243-59 240.4-59Q238-59 235.4-61.5Q232.9-63.9 232.9-66.5Q232.9-69 235.4-71.5Q237.9-74 240.4-74M308.7-51.1L308.7-18.5Q308.7-14.9 309.8-12.1Q310.9-9.2 314.6-8.7Q315.8-8.6 315.8-7.4L315.8-4.1Q315.8-2.7 314.3-2.7Q309.4-2.7 306.2-2.1Q302.9-1.6 300.6-0.7Q298.2 0.1 295.9 1.1Q295.5 1.3 295.2 1.3L294.9 1.3Q294.7 1.3 294.7 0.9Q294.7 0.5 294.9-1Q295.1-2.6 295.4-4.5Q295.6-6.5 295.8-7.9Q295.3-6.6 293.7-4.4Q292-2.2 288.9-0.4Q285.7 1.3 280.6 1.3Q277.2 1.3 273.4-0.1Q269.5-1.5 266.1-4.6Q262.7-7.7 260.6-12.7Q258.4-17.8 258.4-25.1Q258.4-34.4 261.8-40.2Q265.1-45.9 270.5-48.6Q275.8-51.3 281.8-51.3Q286.7-51.3 290.8-49.8Q294.9-48.3 298-45.5Q300.6-46.6 302.5-47.6Q304.3-48.5 305.6-49.5Q306.1-49.9 306.7-50.3Q307.2-50.7 307.9-51.1Q308.2-51.3 308.4-51.3L308.5-51.3Q308.7-51.3 308.7-51.1M294.7-14.1L294.7-34.2Q294.4-36.2 293.3-38.7Q292.1-41.1 289.8-42.9Q287.5-44.6 283.6-44.6Q278.8-44.6 276.1-42.2Q273.4-39.9 272.4-36.2Q271.3-32.5 271.3-28.3Q271.3-18.7 275.2-13.1Q279-7.5 285.1-7.5Q288.7-7.5 290.8-9.1Q292.8-10.6 293.7-12.2Q294.6-13.8 294.7-14.1"/></svg></h1><div class="sub" id="fecha">Cargando…</div><div class="sub" id="total"></div></div></div>
     <button id="upd" class="round" aria-label="Actualizar las noticias" title="Actualizar las noticias"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 5v5h-5M19.4 10A8 8 0 1 0 20 14"/></svg></button></div>
   <div class="bar"><div class="seek"><input id="find" class="find" type="search" autocomplete="off" enterkeyhint="search" placeholder="Buscar en las noticias" aria-label="Buscar en las noticias"><button id="info" class="tile" aria-label="Medios consultados" title="Medios consultados"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18a9 9 0 1 0 0-18M12 11v5.5M12 7.6v.1"/></svg></button></div>
     <div class="lists"><button id="readbtn" class="tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 12.8l5 5L19.5 7"/></svg><span>Leídas</span><b></b></button><button id="favbtn" class="tile"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.2l2.7 5.6 6.1.8-4.5 4.3 1.1 6.1L12 17l-5.4 3 1.1-6.1L3.2 9.6l6.1-.8z"/></svg><span>Guardadas</span><b></b></button></div></div>
@@ -120,7 +127,7 @@ dialog::backdrop{background:#0008}
 <p id="keymsg" role="alert"></p>
   <p>Para actualizar desde aquí hace falta tu clave de GitHub. Solo hay que pegarla una vez en cada dispositivo o navegador.
     <a href="https://github.com/settings/personal-access-tokens/new" target="_blank" rel="noopener">Crear una clave</a>
-    (repositorio <b>dailynews</b>, permiso <b>Actions</b>: lectura y escritura).</p>
+    (repositorio <b id="repo">talaia</b>, permiso <b>Actions</b>: lectura y escritura).</p>
   <input id="key" type="password" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Pega aquí tu clave" aria-label="Clave de GitHub">
   <button type="submit">Guardar y actualizar</button>
   <button type="button" id="del">Borrar clave</button>
@@ -527,7 +534,7 @@ const published=()=>request('data.json?'+Date.now()).then(r=>r.json());
 function loadData(news){
   return (news?Promise.resolve(news):published()).then(d=>{
     data=d;
-    document.getElementById('fecha').textContent=new Date(d.generated).toLocaleString('es-ES',{weekday:'long',day:'numeric',month:'long',hour:'numeric',minute:'2-digit'}).replace(/^./,c=>c.toUpperCase());
+    document.getElementById('fecha').textContent=new Date(d.generated).toLocaleString('es-ES',{weekday:'long',day:'numeric',month:'short',hour:'numeric',minute:'2-digit'}).replace(/^./,c=>c.toUpperCase());
     render();return d;
   });
 }
@@ -543,7 +550,9 @@ function openForm(open,problem=''){
   show('Clave para actualizar',form); keyInput.focus();
 }
 // Las noticias nuevas se leen del repositorio en cuanto se guardan, sin esperar a que GitHub publique la página.
-const API='https://api.github.com/repos/danielmerce-sys/dailynews/', LIMIT=240;
+// El repositorio se llama como la carpeta de la dirección, así que el botón sigue funcionando si cambia de nombre.
+const REPO=location.pathname.split('/')[1]||'talaia', API=`https://api.github.com/repos/danielmerce-sys/${REPO}/`, LIMIT=240;
+document.getElementById('repo').textContent=REPO;
 const github=(path,tok,opts={},accept='application/vnd.github+json')=>request(API+path,
   {...opts,cache:'no-store',headers:{Authorization:'Bearer '+tok,Accept:accept,'X-GitHub-Api-Version':'2022-11-28'}});
 const lastRun=tok=>github('actions/workflows/daily.yml/runs?event=workflow_dispatch&per_page=1',tok).then(r=>r.json()).then(d=>d.workflow_runs[0]).catch(()=>null);
@@ -573,7 +582,7 @@ async function update(tok){
     else if([401,403,404].includes(r.status)){
       if(r.status===401) store.del();
       say(r.status===401?'GitHub no reconoce la clave o ha caducado. Pega una nueva.'
-        :'La clave no tiene permiso. Debe incluir el repositorio dailynews y el permiso Actions (lectura y escritura).');
+        :`La clave no tiene permiso. Debe incluir el repositorio ${REPO} y el permiso Actions (lectura y escritura).`);
       openForm(true,msg.textContent);
     }
     else say('GitHub ha respondido con un error ('+r.status+'). Inténtalo más tarde.');
