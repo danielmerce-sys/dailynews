@@ -1,4 +1,6 @@
-# Panel de noticias diario
+# Talaia
+
+Panel de noticias diario: https://danielmerce-sys.github.io/talaia/
 
 Cada hora (GitHub Actions, gratis) se leen los RSS públicos de varios medios, se agrupan las noticias
 que tratan lo mismo y se elige la mejor versión con criterios explícitos (detalle, datos concretos, tono sobrio,
