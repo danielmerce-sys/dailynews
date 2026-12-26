@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T06:41:16.579269+00:00",
+ "generated": "2026-12-26T07:33:31.995988+00:00",
  "sections": {
   "front": [
    {
@@ -8,7 +8,7 @@
     "source": "Europa Press",
     "link": "https://www.europapress.es/internacional/noticia-finlandia-ue-condena-incursion-presunto-misil-ruso-finlandia-nueva-temeridad-moscu-20261225134421.html",
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. France 24 aporta menos detalle.",
-    "covered_by": 13,
+    "covered_by": 12,
     "date": "2026-12-25T12:44:21+00:00",
     "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225134421_120.jpg",
     "image_source": "Europa Press",
@@ -32,11 +32,6 @@
       "source": "Libertad Digital",
       "title": "Finlandia derriba un misil de crucero Kh-101 ruso cargado de explosivos y convoca al embajador",
       "link": "https://www.libertaddigital.com/defensa/2026-12-25/finlandia-derriba-un-misil-de-crucero-kh-101-ruso-y-convoca-al-embajador-ante-este-incidente-excepcional-7509772/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     },
-     {
-      "source": "Cadena SER",
-      "title": "Finlandia confirma que el proyectil que derribó su ejército sobre su territorio era un misil ruso con explosivos",
-      "link": "https://cadenaser.com/nacional/2026/12/25/finlandia-confirma-que-el-proyectil-que-derribo-su-ejercito-sobre-su-territorio-era-un-misil-ruso-con-explosivos-cadena-ser/"
      },
      {
       "source": "El Confidencial",
@@ -69,71 +64,19 @@
       "link": "https://es.euronews.com/2026/12/25/finlandia-afirma-que-el-objeto-que-ha-abatido-era-probablemente-un-misil-ruso"
      },
      {
-      "source": "La Razón",
-      "title": "Finlandia investiga la violación de su espacio aéreo por un avión militar ruso",
-      "link": "https://www.larazon.es/internacional/finlandia-investiga-violacion-espacio-aereo-avion-militar-ruso_202612266b2f1fc5a7447d0a78ca296f.html"
+      "source": "Cadena SER",
+      "title": "Finlandia confirma que el proyectil que derribó su ejército sobre su territorio era un misil ruso con explosivos",
+      "link": "https://cadenaser.com/nacional/2026/12/25/finlandia-confirma-que-el-proyectil-que-derribo-su-ejercito-sobre-su-territorio-era-un-misil-ruso-con-explosivos-cadena-ser/"
      }
     ],
     "also": [
      "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
+     "https://www.libertaddigital.com/defensa/2026-12-26/finlandia-denuncia-otra-violacion-del-espacio-aereo-tras-el-excepcional-incidente-del-misil-ruso-7509802/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
      "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
      "https://www.europapress.es/internacional/noticia-finlandia-identifica-incursion-23-diciembre-posible-misil-crucero-ruso-kh-101-20261225124719.html",
-     "https://www.infobae.com/america/mundo/2026/12/25/finlandia-identifico-que-el-objeto-derribado-en-su-territorio-como-un-posible-misil-de-crucero-ruso-kh-101/",
-     "https://www.elmundo.es/internacional/2026/12/26/6b2f0b05e4d4d8d37e8b4593.html"
+     "https://www.infobae.com/america/mundo/2026/12/25/finlandia-identifico-que-el-objeto-derribado-en-su-territorio-como-un-posible-misil-de-crucero-ruso-kh-101/"
     ],
     "section": "international"
-   },
-   {
-    "title": "Iberia sufre un ciberataque en su sistema de gestión de equipaje extraviado: se filtran datos personales de clientes",
-    "summary": "La compañía confirma que el incidente de seguridad \"no ha sido masivo\" y que el número de personas afectadas ha sido \"muy limitado\". Más información: Ikea sufre un ciberataque que expone los datos personales de miles de compradores",
-    "source": "El Español",
-    "link": "https://www.elespanol.com/invertia/empresas/turismo/20261225/iberia-sufre-ciberataque-sistema-gestion-equipaje-extraviado-comprometidos-datos-personales-clientes/1003744507477_0.html",
-    "why": "Elegimos El Español porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 8,
-    "date": "2026-12-25T16:15:08+01:00",
-    "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11414231.jpg?p=w:1706/h:960&h=AsmbOxa8",
-    "image_source": "El Español",
-    "others": [
-     {
-      "source": "Cadena SER",
-      "title": "Ikea sufre un incidente de ciberseguridad que deja expuestos los datos personales de sus clientes",
-      "link": "https://cadenaser.com/nacional/2026/12/25/ikea-sufre-un-incidente-de-ciberseguridad-que-deja-expuestos-los-datos-personales-de-sus-clientes-cadena-ser/"
-     },
-     {
-      "source": "Antena 3",
-      "title": "Iberia alerta de un ciberataque en su sistema de gestión de equipaje extraviado",
-      "link": "https://www.antena3.com/noticias/tecnologia/iberia-alerta-ciberataque-sistema-gestion-equipaje-extraviado_202612256b2eacf4ca3ee244ee0ba1c0.html"
-     },
-     {
-      "source": "Libertad Digital",
-      "title": "Otro ciberataque destapa datos de clientes de Iberia con equipaje extraviado",
-      "link": "https://www.libertaddigital.com/libremercado/2026-12-25/otro-ciberataque-destapa-datos-de-clientes-de-iberia-con-equipaje-extraviado-7509776/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     },
-     {
-      "source": "Euronews",
-      "title": "Un ciberataque al sistema de equipajes de Iberia expone datos personales y dispara la alerta por fraudes",
-      "link": "https://es.euronews.com/2026/12/25/ciberataque-sistema-equipajes-iberia-expone-datos-personales-dispara-alerta-fraudes"
-     },
-     {
-      "source": "elDiario.es",
-      "title": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes",
-      "link": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html"
-     },
-     {
-      "source": "HuffPost",
-      "title": "Ikea también es víctima de un ciberataque que expone datos de sus clientes: a quién afecta",
-      "link": "https://www.huffingtonpost.es/tecnologia/ikea-victima-ciberataque-expone-datos-clientes-afecta-f202612.html"
-     },
-     {
-      "source": "20minutos",
-      "title": "Ikea también informa de un incidente de ciberseguridad que expone los nombres y correos de sus clientes",
-      "link": "https://www.20minutos.es/tecnologia/ikea-informa-un-incidente-ciberseguridad-que-expone-los-nombres-correos-electronicos-sus-clientes_7077692_0.html"
-     }
-    ],
-    "also": [
-     "https://www.elespanol.com/invertia/empresas/distribucion/20261225/ikea-sufre-ciberataque-expone-datos-personales-miles-compradores/1003744507446_0.html"
-    ],
-    "section": "national"
    },
    {
     "title": "El Papa llama al \"despertar de las conciencias\" ante la \"oscuridad\" de \"tragedias\" como las guerras de Ucrania y Gaza",
@@ -183,6 +126,43 @@
     "section": "national"
    },
    {
+    "title": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes",
+    "summary": "La multinacional sueca comunica que la incidencia afecta a los usuarios a quienes Ikea contactó para que proporcionaran una opinión sobre artículos comprados en 2024 o en años anteriores Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes Ikea ha informado a sus clientes de un acceso no autorizado a sus datos personales tras sufrir un…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 5,
+    "date": "2026-12-25T11:51:37+00:00",
+    "image": "https://static.eldiario.es/clip/6fddac45-179b-49d7-823c-b0fe9012a2aa_16-9-discover-aspect-ratio_default_0.jpg",
+    "image_source": "elDiario.es",
+    "others": [
+     {
+      "source": "El Español",
+      "title": "Ikea sufre un ciberataque que expone los datos personales de miles de compradores",
+      "link": "https://www.elespanol.com/invertia/empresas/distribucion/20261225/ikea-sufre-ciberataque-expone-datos-personales-miles-compradores/1003744507446_0.html"
+     },
+     {
+      "source": "HuffPost",
+      "title": "Ikea también es víctima de un ciberataque que expone datos de sus clientes: a quién afecta",
+      "link": "https://www.huffingtonpost.es/tecnologia/ikea-victima-ciberataque-expone-datos-clientes-afecta-f202612.html"
+     },
+     {
+      "source": "Libertad Digital",
+      "title": "Otro ciberataque destapa datos de clientes de Iberia con equipaje extraviado",
+      "link": "https://www.libertaddigital.com/libremercado/2026-12-25/otro-ciberataque-destapa-datos-de-clientes-de-iberia-con-equipaje-extraviado-7509776/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "Euronews",
+      "title": "Un ciberataque al sistema de equipajes de Iberia expone datos personales y dispara la alerta por fraudes",
+      "link": "https://es.euronews.com/2026/12/25/ciberataque-sistema-equipajes-iberia-expone-datos-personales-dispara-alerta-fraudes"
+     }
+    ],
+    "also": [
+     "https://www.elespanol.com/invertia/empresas/turismo/20261225/iberia-sufre-ciberataque-sistema-gestion-equipaje-extraviado-comprometidos-datos-personales-clientes/1003744507477_0.html"
+    ],
+    "section": "national"
+   },
+   {
     "title": "Caos aéreo y cortes de luz en EE. UU. por una tormenta invernal en plena Navidad",
     "summary": "Según el portal FlightAware, a las 14:00 horas del este (19:00 GMT) de este viernes 25 de diciembre, más de 2.000 vuelos en Estados Unidos habían sufrido retrasos y otros 400 habían sido cancelados, con los aeropuertos de Búfalo (Nueva York), Seattle (Washington) y Detroit (Míchigan) entre los más afectados.",
     "source": "France 24",
@@ -218,6 +198,41 @@
      "https://www.france24.com/es/video/20261226-tormenta-en-ee-uu-deja-cientos-de-vuelos-afectados-y-miles-de-hogares-sin-luz-en-plena-navidad"
     ],
     "section": "international"
+   },
+   {
+    "title": "La Copa Nadal 2026 ja té propietaris: Guillem Pujol i Laura Rodríguez tornen a guanyar",
+    "summary": "Guillem Pujol i Laura Rodríguez són els reis de la Copa Nadal. El nedador del CN Mataró i la nedadora del CN Barcelona han estat els guanyadors de la 117a edició de la Copa Nadal, que s’ha disputat en aigües del port de Barcelona. Pujol ha recorregut els 200 metres en un temps d’2 minuts […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/esports/copa-nadal-2026-guanyadors-pujol-rodriguez/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 5,
+    "date": "2026-12-25T12:39:09+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/copa-nadal-portada-aigua-1-2026-12-25.jpeg",
+    "image_source": "Betevé",
+    "others": [
+     {
+      "source": "Ara",
+      "title": "Guillem Pujol i Laura Rodríguez mantenen el domini a la Copa Nadal",
+      "link": "https://www.ara.cat/esports/guillem-pujol-laura-rodriguez-mantenen-domini-copa-nadal_25_5953804.html"
+     },
+     {
+      "source": "El Punt Avui",
+      "title": "Guillem Pujol i Laura Rodríguez revaliden triomf en la 117a copa Nadal",
+      "link": "http://www.lesportiudecatalunya.cat/mes-esport/article/2701081-guillem-pujol-i-laura-rodriguez-revaliden-triomf-en-la-117a-copa-nadal.html"
+     },
+     {
+      "source": "El Nacional",
+      "title": "Guillem Pujol i Laura Rodríguez regnen de nou en una Copa Nadal amb més de 400 participants",
+      "link": "https://www.elnacional.cat/ca/esports/guillem-pujol-laura-rodriguez-regnen-nou-en-copa-nadal-mes-400-participants_1745181_102.html"
+     },
+     {
+      "source": "Metrópoli Abierta",
+      "title": "Casi 300 personas se lanzan al agua en la tradicional Copa Nadal de Barcelona",
+      "link": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261225/personas-lanzan-agua-tradicional-copa-nadal-barcelona/1003742823461_0.html"
+     }
+    ],
+    "also": [],
+    "section": "mataro"
    },
    {
     "title": "La Guardia Civil localiza a un niño de 4 años deambulando descalzo solo por la calle en plena madrugada",
@@ -308,6 +323,36 @@
     "section": "national"
    },
    {
+    "title": "Rusia lanza misiles contra Kiev tras el fin de la tregua por Navidad",
+    "summary": "Las dos siguientes treguas tendrán lugar del 31 de diciembre al 2 de enero por Año Nuevo y del 6 al 8 de enero por la Navidad ortodoxa Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html",
+    "why": "Elegimos El Mundo porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-26T07:27:26+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982663738264.jpg",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "HuffPost",
+      "title": "Kiev sufre un ataque con misiles poco después de finalizar la tregua navideña entre Rusia y Ucrania",
+      "link": "https://www.huffingtonpost.es/global/kiev-sufre-ataque-misiles-poco-finalizar-tregua-navidena-rusia-ucrania-f202612.html"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Rusia ataca Kyiv con misiles tras el fin de la tregua",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717059/rusia-ataca-kyiv-misiles-tregua.html"
+     },
+     {
+      "source": "La Razón",
+      "title": "Rusia ataca Kiev con misiles minutos después de terminar la tregua de Navidad",
+      "link": "https://www.larazon.es/internacional/rusia-ataca-kiev-misiles-minutos-despues-terminar-tregua-navidad_202612266b2f63c4ca3ee244ee0bdd6e.html"
+     }
+    ],
+    "also": [],
+    "section": "international"
+   },
+   {
     "title": "China prevé \"caos\" si Trump firma la ley de restricción de chips",
     "summary": "El ministerio chino de Comercio advirtió que adoptará sin duda “contramedidas firmes” y “defenderá con determinación sus intereses de desarrollo”.",
     "source": "DW Español",
@@ -336,68 +381,6 @@
     ],
     "also": [],
     "section": "international"
-   },
-   {
-    "title": "El papa León XIV aseguró en la misa de Navidad que la raíz de las guerras es el “desprecio de la persona”",
-    "summary": "El pontífice ha inaugurado la Noche Buena, su segunda como papa y menos de tres meses después de su operación de pulmón",
-    "source": "Infobae",
-    "link": "https://www.infobae.com/america/mundo/2026/12/25/el-papa-leon-xiv-celebra-la-misa-de-navidad-desde-el-vaticano/",
-    "why": "Elegimos Infobae porque tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-25T10:38:41+00:00",
-    "image": "https://www.infobae.com/resizer/v2/PGWPBALAOBCJLPP7ADUM2K2HP4.JPG?auth=dc59be8a10d5b71676541e6781e4c5c0ba3c824e268a92462b071e5d7a394813&smart=true&width=4490&height=2993",
-    "image_source": "Infobae",
-    "others": [
-     {
-      "source": "20minutos",
-      "title": "El papa León XIV dice en la misa de Navidad que la raíz de las guerras es el \"desprecio de la persona\"",
-      "link": "https://www.20minutos.es/internacional/papa-dice-misa-navidad-que-raiz-las-guerras-es-desprecio-persona_7077693_0.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "El Papa da la voz de alarma sobre la inteligencia artificial en la misa de Navidad",
-      "link": "https://www.lavanguardia.com/internacional/20261225/11716978/papa-da-voz-alarma-sobre-inteligencia-artificial-misa-navidad.html"
-     },
-     {
-      "source": "Euronews",
-      "title": "León XIV celebra la misa de Nochebuena en el Vaticano y pide una paz mundial",
-      "link": "https://es.euronews.com/video/2026/12/25/papa-leon-xiv-celebra-la-misa-de-nochebuena-en-el-vaticano-y-pide-paz-mundial"
-     }
-    ],
-    "also": [
-     "https://www.20minutos.es/internacional/leon-xiv-misa-gallo-que-paz-navidad-se-difunda-hoy-todo-mundo_7077677_0.html"
-    ],
-    "section": "international"
-   },
-   {
-    "title": "La Copa Nadal 2026 ja té propietaris: Guillem Pujol i Laura Rodríguez tornen a guanyar",
-    "summary": "Guillem Pujol i Laura Rodríguez són els reis de la Copa Nadal. El nedador del CN Mataró i la nedadora del CN Barcelona han estat els guanyadors de la 117a edició de la Copa Nadal, que s’ha disputat en aigües del port de Barcelona. Pujol ha recorregut els 200 metres en un temps d’2 minuts […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/esports/copa-nadal-2026-guanyadors-pujol-rodriguez/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 4,
-    "date": "2026-12-25T12:39:09+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/copa-nadal-portada-aigua-1-2026-12-25.jpeg",
-    "image_source": "Betevé",
-    "others": [
-     {
-      "source": "Ara",
-      "title": "Guillem Pujol i Laura Rodríguez mantenen el domini a la Copa Nadal",
-      "link": "https://www.ara.cat/esports/guillem-pujol-laura-rodriguez-mantenen-domini-copa-nadal_25_5953804.html"
-     },
-     {
-      "source": "El Nacional",
-      "title": "Guillem Pujol i Laura Rodríguez regnen de nou en una Copa Nadal amb més de 400 participants",
-      "link": "https://www.elnacional.cat/ca/esports/guillem-pujol-laura-rodriguez-regnen-nou-en-copa-nadal-mes-400-participants_1745181_102.html"
-     },
-     {
-      "source": "Metrópoli Abierta",
-      "title": "Casi 300 personas se lanzan al agua en la tradicional Copa Nadal de Barcelona",
-      "link": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261225/personas-lanzan-agua-tradicional-copa-nadal-barcelona/1003742823461_0.html"
-     }
-    ],
-    "also": [],
-    "section": "barcelona"
    },
    {
     "title": "Sant Egidi aplega “en una única taula” més de 1.500 persones en el dinar de Nadal més solidari",
@@ -446,15 +429,38 @@
   ],
   "national": [
    {
-    "title": "A prisión los autores del mayor atraco a un banco en España con un botín de 800.000 euros",
-    "summary": "Los Mossos d’Esquadra arrestaron el miércoles a los dos sospechosos, por la tarde realizaron registros y recuperaron más de medio millón de euros, además de varias armas de fuego y otras simuladas",
-    "source": "La Vanguardia",
-    "link": "https://www.lavanguardia.com/local/barcelona/20261225/11716655/detenidos-robar-mayor-botin-atraco-banco-espana.html",
-    "why": "Elegimos La Vanguardia porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. HuffPost usa un tono más sensacionalista.",
+    "title": "Un acertante de 'La Bonoloto' gana más de 1,9 millones de euros en Madrid",
+    "summary": "El dueño de un boleto de 'La Bonoloto' validado en Madrid percibirá más de 1,9 millones de euros al haber sido el único acertante de Primera Categoría en el sorteo celebrado este viernes, según ha informado Loterías y Apuestas del Estado. ]]>",
+    "source": "HuffPost",
+    "link": "https://www.huffingtonpost.es/loterias/un-acertante-la-bonoloto-gana-mas-19-millones-euros-madrid-f202612.html",
+    "why": "Elegimos HuffPost porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. La Razón aporta menos detalle.",
     "covered_by": 3,
-    "date": "2026-12-25T06:00:00+01:00",
-    "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/24/6b2d236350bbb.jpeg",
-    "image_source": "La Vanguardia",
+    "date": "2026-12-25T22:18:12+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/25/DEC4A14D-F748-435F-BCCA-2063322B481E/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "La Razón",
+    "others": [
+     {
+      "source": "La Razón",
+      "title": "Nuevo millonario: un acertante de la Bonoloto gana más de 1,9 millones de euros",
+      "link": "https://www.larazon.es/madrid/nuevo-millonario-acertante-bonoloto-gana-mas-19-millones-euros_202612266b2f6a72187d0d4959bfaf9b.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Nuevo millonario: un acertante de la Bonoloto gana más de 1,9 millones",
+      "link": "https://www.20minutos.es/madrid/nuevo-millonario-un-acertante-bonoloto-gana-mas-1-9-millones-euros_7077794_0.html"
+     }
+    ]
+   },
+   {
+    "title": "El mayor atraco realizado en Cataluña: los Mossos detienen a dos personas y recuperan 600.000 euros",
+    "summary": "El juzgado de Sant Feliu de Llobregat ha decretado prisión provisional, comunicada y sin fianza para ambos detenidos.",
+    "source": "20minutos",
+    "link": "https://www.20minutos.es/nacional/los-mossos-detienen-dos-personas-recuperan-600-000-euros-robados-atraco-un-banco-barcelona_7077791_0.html",
+    "why": "Elegimos 20minutos porque incluye datos concretos, tiene un titular claro y sobrio. HuffPost usa un tono más sensacionalista.",
+    "covered_by": 3,
+    "date": "2026-12-25T21:14:04+01:00",
+    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2ecddbc05f33-44079536.jpeg",
+    "image_source": "20minutos",
     "others": [
      {
       "source": "HuffPost",
@@ -470,74 +476,56 @@
     "also": []
    },
    {
-    "title": "Un acertante de 'La Bonoloto' gana más de 1,9 millones de euros en Madrid",
-    "summary": "El dueño de un boleto de 'La Bonoloto' validado en Madrid percibirá más de 1,9 millones de euros al haber sido el único acertante de Primera Categoría en el sorteo celebrado este viernes, según ha informado Loterías y Apuestas del Estado. ]]>",
-    "source": "HuffPost",
-    "link": "https://www.huffingtonpost.es/loterias/un-acertante-la-bonoloto-gana-mas-19-millones-euros-madrid-f202612.html",
-    "why": "Elegimos HuffPost porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Quevedo actuará en el carnaval de Las Palmas de Gran Canaria y en el de Santa Cruz de Tenerife",
+    "summary": "El artista canario asegura que estará \"tenso\" pero quiere disfrutar de esa actuación ya que el carnaval \"es el momento de hermandad de todo el mundo, de pasárselo bien y disfrutar\". El 22 de febrero será la actuación de Tenerife y el 27 la de Gran Canaria Quevedo y el valor de cuidar la tierra y a su gente Quevedo actuará en los carnavales de Santa Cruz de Tenerife y en Las Palmas de Gran Canaria…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/canariasahora/cultura/quevedo-actuara-carnaval-palmas-gran-canaria-santa-cruz-tenerife_1_13759372.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. Libertad Digital usa un tono más sensacionalista.",
     "covered_by": 2,
-    "date": "2026-12-25T22:18:12+01:00",
-    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2024/05/15/archivo-administracion-de-loterias-y-apuestas-del-estado-imagen-de-archivo.jpeg",
-    "image_source": "20minutos",
-    "others": [
-     {
-      "source": "20minutos",
-      "title": "Nuevo millonario: un acertante de la Bonoloto gana más de 1,9 millones",
-      "link": "https://www.20minutos.es/madrid/nuevo-millonario-un-acertante-bonoloto-gana-mas-1-9-millones-euros_7077794_0.html"
-     }
-    ]
-   },
-   {
-    "title": "Consumo amplía la lista de productos afectados por las semillas tóxicas: retira un aceite picante del mercado",
-    "summary": "La retirada de este producto se enmarca en la alerta lanzada por Consumo hace 11 días por la presencia de semillas tóxicas en pimientas rosas y exóticas, o productos que pudieran contener este ingrediente.",
-    "source": "20minutos",
-    "link": "https://www.20minutos.es/salud/consumo-retira-un-aceite-picante-mercado-amplia-lista-productos-afectados-por-las-semillas-toxicas_7077763_0.html",
-    "why": "Elegimos 20minutos porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-25T17:25:42+01:00",
-    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/06/6aed81b258f3a9-28371926.jpeg",
-    "image_source": "20minutos",
+    "date": "2026-12-25T17:03:57+00:00",
+    "image": "https://static.eldiario.es/clip/f08f0f9e-9108-48f8-a303-8731991747be_16-9-discover-aspect-ratio_default_0_x922y288.jpg",
+    "image_source": "elDiario.es",
     "others": [
      {
       "source": "Libertad Digital",
-      "title": "Nueva alerta alimentaria por semillas \"altamente tóxicas\": ahora, un aceite picante",
-      "link": "https://www.libertaddigital.com/sociedad/2026-12-25/nueva-alerta-alimentaria-por-semillas-altamente-toxicas-ahora-un-aceite-picante-7509779/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+      "title": "Quevedo da la sorpresa en Navidad y anuncia su regreso a Tenerife y Gran Canaria: estas son las fechas",
+      "link": "https://www.libertaddigital.com/canarias/2026-12-25/quevedo-da-la-sorpresa-en-navidad-y-anuncia-su-regreso-a-tenerife-y-gran-canaria-estas-son-las-fechas-7509789/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
      }
     ]
    },
    {
-    "title": "Muere una niña de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
-    "summary": "Una niña de aproximadamente un año ha muerto este viernes tras caer a una piscina en una vivienda de la aldea rural de Cucarrete, en el término municipal de Medina Sidonia (Cádiz), de donde ha sido rescatada inconsciente por las personas que se encontraban en el lugar. ]]>",
-    "source": "HuffPost",
-    "link": "https://www.huffingtonpost.es/sociedad/muerenano-caer-piscina-medina-sidonia-cadiz-f202612.html",
-    "why": "Elegimos HuffPost porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "title": "Muere una niña de un año tras caer a una piscina en Cádiz",
+    "summary": "Los hechos tuvieron lugar en la tarde de este 25 de diciembre cuando el Servicio de Emergencias 112 de Andalucía recibía una llamada pidiendo auxilio.",
+    "source": "Antena 3",
+    "link": "https://www.antena3.com/noticias/sociedad/muere-nina-ano-caer-piscina-cadiz_202612266b2f6a4d187d0d4959bfaf92.html",
+    "why": "Elegimos Antena 3 porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-25T20:44:56+01:00",
-    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/11/12/6af5a54e861013-36906352.jpeg",
-    "image_source": "20minutos",
+    "date": "2026-12-26T08:19:29+01:00",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/12/25/65C7A675-69F4-44A4-92AE-057CE18A8B1B/96.jpg?crop=1280,720,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "Antena 3",
     "others": [
      {
-      "source": "20minutos",
-      "title": "Muere una bebé de un año después de caer a una piscina en una vivienda de Medina Sidonia",
-      "link": "https://www.20minutos.es/andalucia/cadiz/muere-una-bebe-un-ano-tras-caer-una-piscina-una-vivienda-medina-sidonia_7077787_0.html"
+      "source": "HuffPost",
+      "title": "Muere una niña de un año tras caer a una piscina en Medina Sidonia (Cádiz)",
+      "link": "https://www.huffingtonpost.es/sociedad/muerenano-caer-piscina-medina-sidonia-cadiz-f202612.html"
      }
     ]
    },
    {
-    "title": "Rescatan a dos personas atrapadas en el agua tras hundirse su embarcación en Roquetas de Mar (Almería)",
-    "summary": "La Guardia Civil ha rescatado este viernes a dos personas que permanecían desde hacía más de tres horas en el agua tras hundirse la embarcación en la que practicaban pesca recreativa, frente a la playa de Las Palmerillas, en el término municipal de Roquetas de Mar (Almería). ]]>",
-    "source": "HuffPost",
-    "link": "https://www.huffingtonpost.es/sociedad/rescatan-dos-personas-atrapadas-agua-hundirse-embarcacion-roquetas-mar-almeria-f202612.html",
-    "why": "Elegimos HuffPost porque ofrece un resumen más completo, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
+    "title": "Las 10 mejores ofertas de hoy (26 de diciembre) en Amazon: hasta un -62% en Puma, Tommy Hilfiger, Skechers y más",
+    "summary": "Zapatillas, vaqueros, un móvil y hasta un juego de brocas a buen precio para cerrar la carta de los Reyes sin salir de casa",
+    "source": "El Independiente",
+    "link": "https://www.elindependiente.com/de-tiendas/2026/12/26/mejores-ofertas-de-amazon-hoy-26-de-diciembre-hasta-un-62/",
+    "why": "Elegimos El Independiente porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-25T18:46:30+01:00",
-    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2025/01/25/6794b08378395.r_d.842-885-0.jpeg",
-    "image_source": "La Vanguardia",
+    "date": "2026-12-26T06:52:00+00:00",
+    "image": "https://www.elindependiente.com/wp-content/uploads/2026/10/amazon.jpg",
+    "image_source": "El Independiente",
     "others": [
      {
-      "source": "La Vanguardia",
-      "title": "Rescatan a dos personas atrapadas en el agua tras hundirse su embarcación en Roquetas de Mar",
-      "link": "https://www.lavanguardia.com/local/andalucia/20261225/11717020/rescatan-dos-personas-atrapadas-agua-hundirse-embarcacion-roquetas-mar.html"
+      "source": "La Razón",
+      "title": "Las 10 mejores ofertas de hoy (26 de diciembre) en Amazon: hasta un 65% de descuento en Levi's, Amazon, Puma y más",
+      "link": "https://www.larazon.es/compras/10-mejores-ofertas-hoy-26-diciembre-amazon-65-descuento-levis-amazon-puma-mas-3v3r_202612266b2f6602a7447d0a78ca4127.html"
      }
     ]
    },
@@ -578,22 +566,52 @@
     ]
    },
    {
-    "title": "Muere el velocista sudafricano Clarence Munyai a los 28 años",
-    "summary": "Luto en el atletismo sudafricano con la muerte de Clarence Munyai, olímpico en Río de Janeiro 2016 y Tokio 2020.",
-    "source": "Antena 3",
-    "link": "https://www.antena3.com/noticias/deportes/muere-velocista-sudafricano-clarence-munyai-28-anos_202612256b2ea041ca3ee244ee0b9d38.html",
-    "why": "Elegimos Antena 3 porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-25T17:56:52+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/12/25/7F72C0B8-3002-4B72-90DB-EF6749CFB456/clarence-munyai-derecha-tokio-2020_96.jpg?crop=3857,2170,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "Antena 3",
-    "others": [
-     {
-      "source": "20minutos",
-      "title": "Conmoción en el atletismo por la muerte de Clarence Munyai, velocista de 28 años",
-      "link": "https://www.20minutos.es/deportes/conmocion-atletismo-por-muerte-clarence-munyai-velocista-28-anos-fue-un-talento-excepcional-deja-un-gran-vacio_7077750_0.html"
-     }
-    ]
+    "title": "Josie, sobre el vestido de Cristina Pedroche en las Campanadas 2026: «Nadie en televisión ha llevado nunca algo así»",
+    "summary": "¿Qué llevará Cristina Pedroche ? Cada 31 de diciembre, esta pregunta se abre paso en conversaciones y redes sociales antes de que millones de españoles se preparen para tomar las doce uvas. Desde su debut en las Campanadas de La Sexta, en 2014, junto a Frank Blanco, la presentadora y colaboradora de 38 años ha conseguido convertir su vestido en uno de los grandes protagonistas de la Nochevieja .…",
+    "source": "ABC",
+    "link": "https://www.abc.es/gente/josie-sobre-vestido-cristina-pedroche-campanadas-2026-20261226010114-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T08:14:36+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/23/josie-pedroche-RwznwML97XWFi7PGWRq7VoL-1200x840@diario_abc.JPG",
+    "image_source": "ABC",
+    "others": []
+   },
+   {
+    "title": "Las siete claves de un discurso que marca deberes al nuevo Gobierno",
+    "summary": "En la Zarzuela saben que la Nochebuena no admite discursos de sobremesa largos, pero este año el recorte de extensión ha ido acompañado de un aumento de calado con la cuestión socioeconómica como mensaje principal.Con apenas 1.173 palabras —un 23 por ciento por debajo de la media de sus trece mensajes desde 2014 y muy lejos de las 1.809 de 2024—, Don Felipe consolida un formato sintético iniciado…",
+    "source": "ABC",
+    "link": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T07:58:12+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/image%20(1)-Rqm8tdS3g5qllpbpVb7PDKP-1200x840@diario_abc.png",
+    "image_source": "ABC",
+    "others": []
+   },
+   {
+    "title": "El edil del PSOE detenido por el caso Forestalia guardaba datos de obras públicas y copias de informes de la UCO",
+    "summary": "Los registros practicados el 14 de diciembre en el marco de la causa por el caso Forestalia han dejado un rastro documental que va mucho más allá de los expedientes ambientales. Entre los efectos intervenidos en el domicilio de Zaragoza del edil Alfonso Gómez Gámez —ex director general de Energía y Minas del Gobierno de Aragón y concejal en el consistorio zaragozano, ya fuera del grupo socialista…",
+    "source": "ABC",
+    "link": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T07:54:25+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/1503975679-RfnhG00ESXfOqXWNrZKbeBJ-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": []
+   },
+   {
+    "title": "Pedro Rollán, el valor seguro de Feijóo con altas dosis de ironía",
+    "summary": "Nadie había cuestionado el nombre de Pedro Rollán (Madrid, 57 años). Las dudas que surgían dentro del PP mirando al Congreso de los Diputados, los pros y contras de las posibles candidatas –siempre hubo mujeres en las quinielas– no existían en el Senado. Todo el mundo veía «a Pedro repitiendo». Tampoco las tuvo Alberto Núñez Feijóo. Hizo gala de una máxima en su carrera política, que además ha…",
+    "source": "ABC",
+    "link": "https://www.abc.es/espana/pedro-rollan-valor-seguro-feijoo-altas-dosis-20261226010838-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T07:53:00+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/1522013962-RBxTRcFKla5n8ye8qRAWUzO-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": []
    },
    {
     "title": "Una decisión religiosa de hace 1.700 años desajusta los datos económicos y el calendario escolar",
@@ -671,18 +689,6 @@
     "date": "2026-12-26T05:00:00+01:00",
     "image": "https://s3.elespanol.com/k/imgp/cms/elespanol/11432481.jpg?p=w:1706/h:960&h=VpbQxfmI",
     "image_source": "El Español",
-    "others": []
-   },
-   {
-    "title": "El edil del PSOE detenido por el caso Forestalia guardaba datos sobre obras públicas y copias de informes de la UCO",
-    "summary": "Los registros practicados el 14 de diciembre en el marco de la causa por el caso Forestalia han dejado un rastro documental que va mucho más allá de los expedientes ambientales. Entre los efectos intervenidos en el domicilio de Zaragoza del edil Alfonso Gómez Gámez —ex director general de Energía y Minas del Gobierno de Aragón y concejal en el consistorio zaragozano, ya fuera del grupo socialista…",
-    "source": "ABC",
-    "link": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T03:10:39+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/1503975679-RfnhG00ESXfOqXWNrZKbeBJ-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
     "others": []
    },
    {
@@ -780,55 +786,32 @@
     "image": "https://s1.abcstatics.com/abc/www/multimedia/ciencia/2026/12/25/didymos-low-phase-2026-12-14-00-25-afc1-18.ed8b02a8-R1FkHLOtLs2hpMU9Da1RrqL-1200x840@diario_abc.jpg",
     "image_source": "ABC",
     "others": []
-   },
-   {
-    "title": "Revolución a todo gas en el Mundial de MotoGP",
-    "summary": "El Campeonato del Mundo de MotoGP se prepara para vivir en 2027 la transformación más relevante de su historia moderna. Con el final de la era de los 1.000 cc., la categoría reina inaugura un nuevo ciclo reglamentario que no solo rediseña por completo la arquitectura técnica de los prototipos, sino que también altera de raíz la estructura de los Grandes Premios, el formato de las sesiones de…",
-    "source": "ABC",
-    "link": "https://www.abc.es/deportes/motos/motogp-inicia-revolucion-2027-motores-850-doble-20261226005825-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T01:14:33+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/26/pilotos-RERFLIxBT84WJ1Qy6xLQaUL-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "La venganza de Wembanyama llegó el día de Navidad",
-    "summary": "Entre las infinitas luces y adornos navideños de la ciudad de Nueva York, el Madison Square Garden se vistió de gala para acoger una reedición de la última final de la NBA que protagonizaron los Knicks y los San Antonio Spurs y que se llevaron los locales en cinco partidos para conquistar el tercer anillo de su historia y poner fin a una sequía de nada menos que 53 años.El primer choque de una…",
-    "source": "ABC",
-    "link": "https://www.abc.es/deportes/baloncesto/venganza-wembanyama-llego-dia-navidad-20261225205348-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T01:11:35+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/25/wembanyama-RC1PMQkIjhEsg1tiWp6eDgJ-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
    }
   ],
   "international": [
    {
-    "title": "EEUU aumenta su presencia militar en las proximidades de Cuba y redobla la amenaza de un ataque militar a la isla",
-    "summary": "El Ejército de EEUU \"está llevando a cabo una serie de ejercicios de entrenamiento marítimo y anfibio en el Caribe en las inmediaciones de la Base Naval de Estados Unidos en la Bahía de Guantánamo, Cuba\", ha declarado el Mando Sur de Estados Unidos (SOUTHCOM) El buque de guerra de la Armada de EEUU Hershel Woody Williams ha sido avistado estos días frente a las costas de Cuba por los pasajeros de…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "title": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+    "summary": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar estadounidense se apoderan de la isla gobernada por comunistas.",
+    "source": "France 24",
+    "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
+    "why": "Elegimos France 24 porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 3,
-    "date": "2026-12-26T03:14:52+00:00",
-    "image": "https://static.eldiario.es/clip/b021f87e-306c-42c0-9e94-6e16da057ba1_16-9-discover-aspect-ratio_default_0.jpg",
-    "image_source": "elDiario.es",
+    "date": "2026-12-26T03:05:15+00:00",
+    "image": "https://s.france24.com/media/display/c099e066-00d8-11f2-be73-216aed18483f/w:1024/p:16x9/buque-de-guerra-de-Estados-Unidos-frente-a-las-costas-de-Cuba.jpg",
+    "image_source": "France 24",
     "others": [
-     {
-      "source": "France 24",
-      "title": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
-      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar"
-     },
      {
       "source": "La Vanguardia",
       "title": "Avistan un buque de guerra estadounidense frente a la costa de Cuba",
       "link": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html"
+     },
+     {
+      "source": "El País",
+      "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+      "link": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
      }
-    ]
+    ],
+    "also": []
    },
    {
     "title": "El Ejército de Israel destruyó cinco túneles con puestos de mando de Hezbollah en el sur de Líbano",
@@ -965,6 +948,24 @@
     ]
    },
    {
+    "title": "Trump arremete contra los demócratas y los inmigrantes en su felicitación de Navidad",
+    "summary": "El mandatario publicó un mensaje, como suele hacer, en su red social, Truth Social, para desear feliz Navidad, excepto a aquellos que \"roban, asesinan y matan a inocentes sin ninguna razón\" a menos que \"sus cerebros están revueltos, confundidos y enfermos\" Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f627fe9cf4af2388b456d.html",
+    "why": "Elegimos El Mundo porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-26T07:46:47+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982675571701.jpg",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "El Confidencial",
+      "title": "Trump arremete contra demócratas e inmigrantes en su felicitación de Navidad",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-25/trump-navidad-inmigracion-criminalidad-1tps_4494137/"
+     }
+    ]
+   },
+   {
     "title": "Egipto pide la intervención del Consejo de Seguridad ante la posible expansión a Etiopía de la guerra en Sudán",
     "summary": "El Gobierno egipcio ha reclamado al Consejo de Seguridad que intervenga para prevenir la posible expansión a Etiopía de la guerra de Sudán tras la \"grave escalada\" que representan los últimos ataques de las paramilitares Fuerzas de Apoyo Rápido contra el Ejército sudanés desde el lado etíope de la frontera.",
     "source": "Europa Press",
@@ -1074,6 +1075,30 @@
     "also": []
    },
    {
+    "title": "Tel Aviv se prepara para una noche de protestas contra el Gobierno israelí tras la convocatoria de Netanyahu",
+    "summary": "La cita fue fijada por el ex primer ministro de Israel para este sábado a las 20:30 (horario local) en la calle Kaplan, después de dos semanas de movilizaciones de sus partidarios. El líder opositor insistió en que los participantes no alzarán la mano a nadie ni incitaran a ataques contra efectivos",
+    "source": "Infobae",
+    "link": "https://www.infobae.com/america/mundo/2026/12/26/tel-aviv-se-prepara-para-una-noche-de-protestas-contra-el-gobierno-israeli-tras-la-convocatoria-de-netanyahu/",
+    "why": "Elegimos Infobae porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T07:03:04+00:00",
+    "image": "https://www.infobae.com/resizer/v2/65KAO4IS6BFGTHFKOUURFMNCIE.JPG?auth=1089d9c112eef8beae9a80f72bff3f3f243a708f77171382636d2b14b638666c&smart=true&width=5000&height=3333",
+    "image_source": "Infobae",
+    "others": []
+   },
+   {
+    "title": "Desde el 'six seven' hasta 'farmear aura': las expresiones de la jerga juvenil más usadas en 2026",
+    "summary": "Estas expresiones procedentes de los videojuegos y redes sociales como TikTok incluyen palabras como 'looksmaxxing', 'lore' o el viral '6-7' y dominan las conversaciones de los más jóvenes en España en 2026 creando una brecha generacional entre ellos y los adultos.",
+    "source": "Euronews",
+    "link": "https://es.euronews.com/2026/12/26/desde-el-six-seven-hasta-farmear-aura-las-expresiones-de-la-jerga-juvenil-mas-usadas-en-20",
+    "why": "Elegimos Euronews porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T08:24:44+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
     "title": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
     "summary": "Los palestinos de Gaza se despertaron este 25 de diciembre ante un panorama de destrucción después de que los ataques aéreos israelíes alcanzaran tres lugares del territorio. Los residentes afirmaron que se les había advertido la noche anterior que evacuaran esas zonas. Los residentes evacuaron las zonas afectadas tras recibir las advertencias. No se han registrado víctimas. En la ciudad de Gaza,…",
     "source": "France 24",
@@ -1113,6 +1138,24 @@
     "others": []
    },
    {
+    "title": "Un hombre tira por el balcón a las bebés de su expareja en Francia: una ha fallecido y la otra está muy grave",
+    "summary": "El hombre, que había regresado al domicilio de su expareja tras varios meses alejado, está acusado de homicidio voluntario e intento de homicidio agravado.",
+    "source": "20minutos",
+    "link": "https://www.20minutos.es/internacional/un-hombre-tira-por-balcon-las-dos-bebes-su-expareja-francia-una-ha-fallecido-otra-esta-muy-grave_7077792_0.html",
+    "why": "Elegimos 20minutos porque tiene un titular claro y sobrio. laSexta usa un tono más sensacionalista.",
+    "covered_by": 2,
+    "date": "2026-12-25T21:46:00+01:00",
+    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2022/10/15/policia-francia.jpeg",
+    "image_source": "20minutos",
+    "others": [
+     {
+      "source": "laSexta",
+      "title": "Brutal agresión de un hombre a las bebés de su expareja en Francia: mata a una y hiere grave a la otra tras arrojarlas por el balcón de un tercer piso",
+      "link": "https://www.lasexta.com/noticias/internacional/brutal-agresion-hombre-bebes-expareja-francia-mata-hiere-grave-otra-arrojarlas-balcon-tercer-piso_202612256b2ee47da7447d0a78ca1670.html"
+     }
+    ]
+   },
+   {
     "title": "Bajo los adoquines, ¿el choque de civilizaciones?",
     "summary": "Cuando los jóvenes parisinos de mayo del 68 que levantaron el pavimento de sus calles para improvisar barricadas contra la Policía encontraron arena, exclamaron: «Sous les pavés, la plage!», («¡Bajo los adoquines, la playa!»). El grito celebraba lo que creían un augurio de que, si destruían un sistema que consideraban perverso, algo nuevo, puro y mejor surgiría solo.Sin embargo, la historia rara…",
     "source": "ABC",
@@ -1137,24 +1180,6 @@
     "others": []
    },
    {
-    "title": "Un hombre tira por el balcón a las bebés de su expareja en Francia: una ha fallecido y la otra está muy grave",
-    "summary": "El hombre, que había regresado al domicilio de su expareja tras varios meses alejado, está acusado de homicidio voluntario e intento de homicidio agravado.",
-    "source": "20minutos",
-    "link": "https://www.20minutos.es/internacional/un-hombre-tira-por-balcon-las-dos-bebes-su-expareja-francia-una-ha-fallecido-otra-esta-muy-grave_7077792_0.html",
-    "why": "Elegimos 20minutos porque tiene un titular claro y sobrio. laSexta usa un tono más sensacionalista.",
-    "covered_by": 2,
-    "date": "2026-12-25T21:46:00+01:00",
-    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2022/10/15/policia-francia.jpeg",
-    "image_source": "20minutos",
-    "others": [
-     {
-      "source": "laSexta",
-      "title": "Brutal agresión de un hombre a las bebés de su expareja en Francia: mata a una y hiere grave a la otra tras arrojarlas por el balcón de un tercer piso",
-      "link": "https://www.lasexta.com/noticias/internacional/brutal-agresion-hombre-bebes-expareja-francia-mata-hiere-grave-otra-arrojarlas-balcon-tercer-piso_202612256b2ee47da7447d0a78ca1670.html"
-     }
-    ]
-   },
-   {
     "title": "De la captura de Maduro a la cumbre de Shenzhen: el año en el que Donald Trump quiso cambiar el mundo a su imagen",
     "summary": "El presidente estadounidense empezó 2026 reclamando la primacía global y lo termina buscando el apoyo de China y Rusia. Más información: Europa frustra el plan de Trump de normalizar a Rusia en el G20 y deja a Putin sin pretextos para no negociar la paz con Ucrania",
     "source": "El Español",
@@ -1176,42 +1201,6 @@
     "date": "2026-12-26T07:00:14+01:00",
     "image": "https://fotografias.antena3.com/clipping/cmsimages02/2026/12/21/B0C7EFFA-8846-4E42-BD6B-00AE501B4868/35-anos-fin-union-sovietica-nacimiento-auge-caida-coloso_96.jpg?crop=640,360,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
     "image_source": "Antena 3",
-    "others": []
-   },
-   {
-    "title": "Cuatro provincias de RDC cumplen 42 días sin nuevos casos de ébola mientras el brote roza los 7.000 muertos",
-    "summary": "La Organización Mundial de la Salud (OMS) ha confirmado que ya son cuatro las provincias de República Democrática del Congo que llevan 42 días sin informar nuevos casos del brote de ébola que está asolando el este del país africano y está cerca de dejar más de 7.000 muertos confirmados desde su declaración en mayo.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/internacional/noticia-cuatro-provincias-rdc-cumplen-42-dias-nuevos-casos-ebola-mientras-brote-roza-7000-muertos-20261225113744.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T10:37:44+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225113744_120.jpg",
-    "image_source": "Europa Press",
-    "others": []
-   },
-   {
-    "title": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)",
-    "summary": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e inesperada, que se oficializó en la Navidad de 1991?",
-    "source": "BBC Mundo",
-    "link": "https://www.bbc.com/mundo/articles/c65y178j7zx5o?at_medium=RSS&at_campaign=rss",
-    "why": "Elegimos BBC Mundo porque ofrece un resumen más completo, incluye datos concretos.",
-    "covered_by": 1,
-    "date": "2026-12-26T04:59:27+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e8f8/live/e9fda270-f87d-11f1-9aef-8f395e25563d.jpg",
-    "image_source": "BBC Mundo",
-    "others": []
-   },
-   {
-    "title": "En imágenes: la vuelta de la Navidad y sus tradiciones por el mundo",
-    "summary": "Papá Noel, los árboles de Navidad, y los gorros rojos y blancos han ido apareciendo en lugares inesperados de todo en medio de la celebración. En Grecia, Santa cambió su trineo por una tabla de paddle surf; en San Petersburgo disparó el tradicional cañón del mediodía en una fortaleza; y en México nadó en el acuario de un zoológico. France 24 repasa algunas de las imágenes más llamativas de la…",
-    "source": "France 24",
-    "link": "https://www.france24.com/es/cultura/20261225-en-im%C3%A1genes-la-vuelta-de-la-navidad-y-sus-tradiciones-por-el-mundo",
-    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T17:40:45+00:00",
-    "image": "https://s.france24.com/media/display/f92b4f64-fedf-11f1-a164-dda51d11c6f2/w:1024/p:16x9/AP26354171466003.jpg",
-    "image_source": "France 24",
     "others": []
    }
   ],
@@ -1288,6 +1277,30 @@
       "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-25/6145403-mor-persona-lincendi-duna-caravana-cardedeu"
      }
     ]
+   },
+   {
+    "title": "La trama de cocaïna del port (III): Rubí i les cimeres entre clans albanesos, sud-americans i locals",
+    "summary": "És un migdia qualsevol al Quadrat d’Or de l’Eixample barceloní. Un Audi SQ5, sorollós pel motor d’alta cavalleria, però també per portar la música a tot drap, circula pel passeig de Gràcia. Passa per davant de la casa Milà, gira pel carrer Aragó, puja per Aribau, trenca a Còrsega. La conversa és en albanès i parlen dels vidres tintats del cotxe que donen a l’escena un aire encara més mafiós. Una…",
+    "source": "Ara",
+    "link": "https://www.ara.cat/societat/successos/trama-cocaina-port-iii-rubi-cimeres-clans-albanesos-sud-americans-locals_130_5949820.html",
+    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T07:00:10+00:00",
+    "image": "https://static1.ara.cat/clip/6ca93836-7c81-4929-a788-c9eb9d6d9780_source-aspect-ratio_default_0.jpg",
+    "image_source": "Ara",
+    "others": []
+   },
+   {
+    "title": "Els agents immobiliaris cada vegada tenen més feina, malgrat Idealista: per què?",
+    "summary": "L’aparició de portals web en què aparentment no calen intermediaris per llogar o comprar un pis no frena la projecció dels agents immobiliaris tradicionals, que cada vegada tenen més feina. Les consultes a l’Associació d’Agents Immobiliaris (API) han pujat un 76% des del 2023, segons dades dels col·legis. Si fa tres anys van rebre poc més de 8.000 consultes, entre el gener i el novembre d’enguany…",
+    "source": "Ara",
+    "link": "https://www.ara.cat/economia/immobiliari/agents-immobiliaris-vegada-tenen-mes-feina-malgrat-idealista_1_5951376.html",
+    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T07:00:08+00:00",
+    "image": "https://static1.ara.cat/clip/94a2de7c-fadd-4f8b-a08d-56872a9fcbc6_source-aspect-ratio_default_0.jpg",
+    "image_source": "Ara",
+    "others": []
    },
    {
     "title": "Casi 47.000 hogares esperan una vivienda protegida en Barcelona: las solicitudes crecen un 52 % en cuatro años",
@@ -1494,39 +1507,15 @@
     "others": []
    },
    {
-    "title": "Los riders de Glovo y Just Eat plantan cara a las plataformas con una huelga en Navidad en Barcelona",
-    "summary": "Un piquete de una veintena de repartidores se ha concentrado en la avenida Diagonal, a la altura de Glòries, para reclamar mejoras salariales y compensaciones por los gastos de trabajo Relacionada: Los trabajadores de Glovo y Just Eat, en huelga por Navidad y Año Nuevo en Barcelona",
-    "source": "Metrópoli Abierta",
-    "link": "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261225/riders-glovo-just-eat-plantan-cara-plataformas-huelga-navidad-barcelona/1003742823467_0.html",
-    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "title": "Nadal amb rècord de temperatura a Catalunya: nit tropical a l'Empordà",
+    "summary": "L'Observatori Fabra de Barcelona registra 22,6 graus, el més alt per un desembre en cent anys",
+    "source": "El Nacional",
+    "link": "https://www.elnacional.cat/ca/sostenibilitat/nadal-record-temperatura-catalunya-nit-tropical-emporda_1745262_102.html",
+    "why": "Elegimos El Nacional porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
-    "date": "2026-12-25T17:59:10+01:00",
-    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/583776.jpg?p=w:1706/h:960&h=48OqR7Y-",
-    "image_source": "Metrópoli Abierta",
-    "others": []
-   },
-   {
-    "title": "Les pistes de gel, un clàssic de Nadal a Barcelona: cinc llocs on patinar￼",
-    "summary": "Les pistes de gel per patinar són una de les propostes d’oci familiar habituals durant les festes de Nadal. Enguany, a Barcelona, n’hi haurà al Port Vell, el parc d’atraccions del Tibidabo, el centre comercial Westfield la Maquinista i a l’interior del recinte modernista de Sant Pau. Aquestes són les pistes de gel obertes exclusivament … Continued",
-    "source": "Tot Barcelona",
-    "link": "https://www.totbarcelona.cat/cultura-i-oci/pistes-gel-nadal-barcelona-cinc-llocs-patinar-762257/",
-    "why": "Elegimos Tot Barcelona porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T12:52:25+00:00",
-    "image": "https://www.totbarcelona.cat/app/uploads/sites/11/2026/12/pista-gel-tibidabo.jpg",
-    "image_source": "Tot Barcelona",
-    "others": []
-   },
-   {
-    "title": "Un motorista va morir aquest dijous en una sortida de via en la C-155 a Palau-solità (Barcelona)",
-    "summary": "Un motorista va morir aquest dijous en una sortida de via en la carretera C-155 a Palau-solità i Plegamans (Barcelona), ha informat el Servei Català de Trànsit en un comunicat aquest divendres.",
-    "source": "Europa Press Catalunya",
-    "link": "https://www.aldia.cat/gent/noticia-motorista-va-morir-aquest-dijous-sortida-via-155-palau-solita-barcelona-20261225133616.html",
-    "why": "Elegimos Europa Press Catalunya porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T12:36:16+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225133616_120.jpg",
-    "image_source": "Europa Press Catalunya",
+    "date": "2026-12-26T08:14:54+01:00",
+    "image": "https://www.elnacional.cat/uploads/s1/39/74/68/92/golf-de-roses.jpeg",
+    "image_source": "El Nacional",
     "others": []
    }
   ],
@@ -1556,18 +1545,6 @@
     "others": []
    },
    {
-    "title": "L’ACA identifica nous trams amb risc d’inundació a la Tordera i la riera d’Arbúcies",
-    "summary": "L’Agència Catalana de l’Aigua (ACA) ha incorporat dos nous trams fluvials de la comarca de la Selva als mapes de perillositat i risc d’inundació. Es tracta del riu Tordera, en el tram comprès entre Fogars de la Selva i Sant Feliu de Buixalleu, i de la riera d’Arbúcies, dins del terme municipal d’Arbúcies. La incorporació […] L'entrada L’ACA identifica nous trams amb risc d’inundació a la Tordera…",
-    "source": "marina360",
-    "link": "https://marina360.cat/laca-identifica-nous-trams-amb-risc-dinundacio-a-la-tordera-i-la-riera-darbucies/",
-    "why": "Elegimos marina360 porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T07:00:00+00:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
     "title": "El cel del Maresme, més fosc: s'amplia la zona de màxima protecció nocturna",
     "summary": "Diverses urbanitzacions de Sant Cebrià de Vallalta i els entorns del Montnegre i el Corredor a les àrees on es limita la contaminació lumínica per preservar la foscor natural i la biodiversitat",
     "source": "Capgròs",
@@ -1577,10 +1554,7 @@
     "date": "2026-12-24T09:31:48+01:00",
     "image": "https://capgros.elnacional.cat/uploads/s1/14/70/64/0/posta-de-sol-2_2_311x311.jpeg",
     "image_source": "Capgròs",
-    "others": [],
-    "also": [
-     "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcTdmY0Vrd1IyZlU0RFd2SThIbFBIUGtQSTdRVjZSX25DX0dabzRkRkVJMzAzU21EWThxakhsNjlMRzcwTDZyZTRSTk5lOWpfZl9RYXFhSTNHXzZPV0RGZ0Z0QVJRM3h4X3VCQnFRUDZhVWhuR1RRckJ3SFd6eGUyRVYtN21EbFVHRGM5Q1dzVHM5dlBNemlPYWhXRXgtNDZYajZIeUd5OW9tb18tbjJQaW5ibkI1M05VamMzcllGZk5Td9IBxwFBVV95cUxOZzk2VVo1YkZSY3ZoaldiRHZMcDN6Qy1hZTNWbkFIQ3FtdXNoMFkwVGVxdGhQOTM0ekt4MjVwMGVJWEgwWm81RGZzdzlpaHljbnBjNW1Bak1JN0lPS0g4WE1GWEwzNkR2dWZJa1VIRVlRMlhIRHloSjNEY1VHZnJoMjZVbkNDMGVTYWp1TjJRRXM0aTBMcDZrS1lSMEpfUnRmcjMwd3pIZlp1Y0hJSms2S1Y2Ukt1b1NwNGtaZzZJdlNad1RQTTdN?oc=5"
-    ]
+    "others": []
    },
    {
     "title": "CreuBlanca crece un 15% por el Hospital del Maresme",
@@ -1606,10 +1580,7 @@
     "date": "2026-12-24T19:23:29+01:00",
     "image": "https://capgros.elnacional.cat/uploads/s1/15/61/70/4/la-escuela-angela-bransuela-de-mataro_2_311x311.jpeg",
     "image_source": "Capgròs",
-    "others": [],
-    "also": [
-     "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObTBvWXkyOEZEbXppNlVwR09sX3Y2ZV9wV0ZnbjI4ZFlLQmF5SXg0ejhFRFhUMGVmVS1sTkVkYzVMazdnWVJTbXMwdE1PMk5GQVdRQmZndU9ONmt3TUlyYUx1WV9UOS1ueURDUlVlc3lYMFJ6RVpXQWdjYVNVazRua0pUV1Z0c3NOTXZFV2JKQWxIUDNzM0FnZmR1ZHJ5a2Y1a0RDMlByV1VnNVI5c3p0WWR3YWJzcjNIcWU0QkRrQzRCdG1nclBhZnYzN25DQ1M1Z0dIUtIB2gFBVV95cUxPalJuWnJONm83ZFQ5cGhQTTFadnZDMlg0ZWhickt3aHpDM25JOVdTaUd4cU1kZWFvNWprSl9CVjlmZXoxdG95RGViTDVLdXc3dTR4OEZUMndkLTQ0aTN0OVFJbk8wR1NRMVVFWmtGUlhvdGNmR0NWMUllODNsY0U4bjVoWHhWRjY0U1AtZm5kYUtSLVBPS0RlN25Xa3AyMzhpWHBxNmJMQzlQSHlsZUdNaW9weXdiUGxVRktMSGFla0U4SE84dUhMWkl3RjZwNEhXSTB3U0pFZ3A5Zw?oc=5"
-    ]
+    "others": []
    },
    {
     "title": "Preinscripció escolar a Mataró: mateixos grups i un criteri establert per tancar línies públiques",
@@ -1811,8 +1782,7 @@
     "name": "Europa Press"
    },
    {
-    "name": "El Confidencial",
-    "failed": true
+    "name": "El Confidencial"
    },
    {
     "name": "El Español"
@@ -1959,8 +1929,7 @@
   ],
   "catalonia": [
    {
-    "name": "El Punt Avui",
-    "failed": true
+    "name": "El Punt Avui"
    },
    {
     "name": "Ara"
@@ -1994,8 +1963,5 @@
    }
   ]
  },
- "errors": [
-  "El Confidencial: la fuente responde pero no publica noticias recientes",
-  "El Punt Avui: not well-formed (invalid token): line 17, column 88"
- ]
+ "errors": []
 }
