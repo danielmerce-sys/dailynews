@@ -1,14 +1,171 @@
 {
- "generated": "2026-12-26T08:47:01.397362+00:00",
+ "generated": "2026-12-26T10:34:48.720963+00:00",
  "sections": {
   "front": [
+   {
+    "title": "Ataques rusos contra Kiev en la noche del viernes marcan el fin de la tregua navideña",
+    "summary": "Rusia atacó Kiev con misiles balísticos la noche del viernes, dejando al menos 11 heridos, informaron las autoridades luego de que el Kremlin rechazara los llamados a prolongar una breve tregua navideña.",
+    "source": "RFI Español",
+    "link": "https://www.rfi.fr/es/europa/20261226-ataques-rusos-contra-kiev-en-la-noche-del-viernes-marcan-el-fin-de-la-tregua-navide%C3%B1a",
+    "why": "Elegimos RFI Español porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 14,
+    "date": "2026-12-26T10:10:43+00:00",
+    "image": "https://s.rfi.fr/media/display/945e39ac-0114-11f2-9e1d-216aed18483f/w:1024/p:16x9/2026-12-26T092113Z-1638305501-RC2KFPAYBRHA-RTRMADP-3-UKRAINE-CRISIS-ATTACK-KYIV.jpg",
+    "image_source": "RFI Español",
+    "others": [
+     {
+      "source": "Infobae",
+      "title": "Rusia atacó Ucrania con misiles balísticos tras el fin de la tregua navideña: al menos dos muertos y 15 heridos",
+      "link": "https://www.infobae.com/america/mundo/2026/12/26/rusia-ataco-kiev-con-misiles-balisticos-tras-el-fin-de-la-tregua-navidena/"
+     },
+     {
+      "source": "Euronews",
+      "title": "Rusia lanza misiles balísticos contra Kiev tras el fin de la tregua de Navidad",
+      "link": "https://es.euronews.com/2026/12/26/rusia-lanza-misiles-balisticos-contra-kiev-tras-el-fin-de-la-tregua-de-navidad"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Rusia lanza misiles contra Kiev tras el fin de la tregua por Navidad que dejan un muerto y 13 heridos",
+      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Fin de la tregua navideña en Ucrania: los ataque rusos sobre Kiev dejan 11 heridos",
+      "link": "https://www.antena3.com/noticias/mundo/fin-tregua-navidena-ucrania-ataque-rusos-kiev-dejan-11-heridos_202612266b2f74e7187d0d4959bfb399.html"
+     },
+     {
+      "source": "Libertad Digital",
+      "title": "Ataque con misiles de Rusia contra Kiev nada más terminar la tregua navideña",
+      "link": "https://www.libertaddigital.com/internacional/europa/2026-12-26/ataque-con-misiles-de-rusia-contra-kiev-nada-mas-terminar-la-tregua-navidena-7509819/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "Cadena SER",
+      "title": "El fin de la tregua navideña deja una oleada de ataques rusos en Ucrania con decenas de heridos en la capital",
+      "link": "https://cadenaser.com/nacional/2026/12/26/el-fin-de-la-tregua-navidena-deja-una-oleada-de-ataques-rusos-en-ucrania-con-decenas-de-heridos-en-la-capital-cadena-ser/"
+     },
+     {
+      "source": "ABC",
+      "title": "Rusia ataca Kiev con misiles después de concluir la tregua navideña y deja al menos 11 heridos",
+      "link": "https://www.abc.es/internacional/rusia-ataca-misiles-kiev-despues-concluir-tregua-20261226092626-nt.html"
+     },
+     {
+      "source": "Europa Press",
+      "title": "Un ataque ruso con misiles contra Kiev deja al menos once heridos tras concluir la tregua navideña",
+      "link": "https://www.europapress.es/internacional/noticia-ataque-ruso-misiles-contra-kiev-deja-menos-once-heridos-concluir-tregua-navidena-20261226084506.html"
+     },
+     {
+      "source": "laSexta",
+      "title": "Guerra Rusia - Ucrania, en directo | Al menos un muerto y 13 heridos en un ataque ruso nocturno contra Kyiv tras terminar la tregua de Navidad",
+      "link": "https://www.lasexta.com/noticias/internacional/guerra-rusia-ucrania-directo-rusia-ucrania-celebran-navidad-acusaciones-cruzadas-incumplir-alto-fuego-ataques-drones-fuego-artilleria_202612256b2e2204ca3ee244ee0b68cb.html"
+     },
+     {
+      "source": "El Confidencial",
+      "title": "Rusia ataca Kiev nada más expirar la tregua de Navidad y deja al menos un muerto y 13 heridos",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-26/rusia-confirma-ataque-kiev-fin-tregua-navidena_4494149/"
+     },
+     {
+      "source": "The Objective",
+      "title": "Al menos 11 heridos en Kiev en un ataque ruso tras el fin de la tregua de Navidad",
+      "link": "https://theobjective.com/internacional/2026-12-26/heridos-kiev-ataque-ruso/"
+     },
+     {
+      "source": "HuffPost",
+      "title": "Kiev sufre un ataque con misiles poco después de finalizar la tregua navideña entre Rusia y Ucrania",
+      "link": "https://www.huffingtonpost.es/global/kiev-sufre-ataque-misiles-poco-finalizar-tregua-navidena-rusia-ucrania-f202612.html"
+     },
+     {
+      "source": "elDiario.es",
+      "title": "Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
+      "link": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html"
+     }
+    ],
+    "also": [
+     "https://www.elmundo.es/internacional/2026/12/25/6b2e329021efa03f038b4582.html"
+    ],
+    "section": "international"
+   },
+   {
+    "title": "Avistan un buque de guerra de EE.UU. a 12 kilómetros de Cuba en medio de la escalada de tensión con Washington",
+    "summary": "Pasajeros de un crucero de MS Volendam han grabado el pasado 24 de diciembre un vídeo en el que se avista un buque de guerra de la Marina de Estados Unidos frente a la costa de Cuba en un momento en el que el temor a un posible ataque militar se extienda por la isla, aunque el presidente Donald Trump sigue manteniendo la incógnita sobre la intervención militar : «Cuba no tiene petróleo. Tiene una…",
+    "source": "ABC",
+    "link": "https://www.abc.es/internacional/avistan-buque-guerra-eeuu-kilometros-cuba-medio-20261226101059-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 13,
+    "date": "2026-12-26T10:27:37+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/12/26/MS-volendam-kZeC-U401062193616izC-1200x840@diario_abc.JPG",
+    "image_source": "ABC",
+    "others": [
+     {
+      "source": "El Confidencial",
+      "title": "Los pasajeros de un crucero graban un buque de guerra de EEUU frente a Cuba en plena amenaza de ataque de Donald Trump",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-26/crucero-graba-buque-guerra-eeuu-cuba-trump_4494158/"
+     },
+     {
+      "source": "France 24",
+      "title": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+      "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar"
+     },
+     {
+      "source": "El País",
+      "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+      "link": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
+     },
+     {
+      "source": "Libertad Digital",
+      "title": "Avistan un buque de guerra de Estados Unidos cerca de Cuba",
+      "link": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-26/avistan-un-buque-de-guerra-de-estados-unidos-cerca-de-cuba-7509804/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+     },
+     {
+      "source": "El Mundo",
+      "title": "Un buque de guerra de EEUU es avistado frente a Cuba mientras aumentan los temores a un ataque militar",
+      "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f9053e85ece6e528b458d.html"
+     },
+     {
+      "source": "Antena 3",
+      "title": "Avistan un buque de guerra estadounidense a 12 kilómetros de las costas de Cuba ante el temor de un posible ataque militar",
+      "link": "https://www.antena3.com/noticias/mundo/avistan-buque-guerra-estadounidense-12-kilometros-costas-cuba-temor-posible-ataque-militar_202612266b2f93abe379b114e4e4a477.html"
+     },
+     {
+      "source": "The Objective",
+      "title": "EEUU eleva la presión sobre Cuba con un buque de guerra frente a sus costas",
+      "link": "https://theobjective.com/internacional/2026-12-26/eeuu-presion-cuba-buque-guerra/"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Avistan un buque de guerra estadounidense frente a la costa de Cuba",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "Los pasajeros de un crucero captan un buque de guerra de EEUU frente a las costas de Cuba",
+      "link": "https://www.20minutos.es/internacional/los-pasajeros-un-crucero-captan-un-buque-guerra-eeuu-frente-las-costas-cuba_7077830_0.html"
+     },
+     {
+      "source": "El Debate",
+      "title": "Los pasajeros de un crucero graban un buque de guerra de Estados Unidos frente a la costa de Cuba",
+      "link": "https://www.eldebate.com/internacional/20261226/pasajeros-crucero-graban-buque-guerra-estados-unidos-frente-costa-cuba_495382.html"
+     },
+     {
+      "source": "elDiario.es",
+      "title": "EEUU aumenta su presencia militar en las proximidades de Cuba y redobla la amenaza de un ataque militar a la isla",
+      "link": "https://www.eldiario.es/internacional/presencia-militar-estadounidense-proximidades-cuba-alimenta-amenaza-ataque-militar_1_13759569.html"
+     },
+     {
+      "source": "Cadena SER",
+      "title": "EEUU refuerza su presencia militar en Cuba con la aparición de un buque de guerra en sus costas",
+      "link": "https://cadenaser.com/nacional/2026/12/26/eeuu-refuerza-su-presencia-militar-en-cuba-con-la-presencia-de-un-buque-de-guerra-en-sus-costas-cadena-ser/"
+     }
+    ],
+    "also": [],
+    "section": "international"
+   },
    {
     "title": "La UE condena la incursión del presunto misil ruso en Finlandia, una nueva \"temeridad\" de Moscú",
     "summary": "La presidenta de la Comisión Europea, Ursula von der Leyen, ha condenado sin paliativos la incursión del presunto misil de crucero ruso sobre espacio aéreo finlandés el pasado 23 de diciembre, tal y como ha sido descrita este viernes por el Gobierno finlandés en su presentación de su evaluación del incidente.",
     "source": "Europa Press",
     "link": "https://www.europapress.es/internacional/noticia-finlandia-ue-condena-incursion-presunto-misil-ruso-finlandia-nueva-temeridad-moscu-20261225134421.html",
     "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. France 24 aporta menos detalle.",
-    "covered_by": 12,
+    "covered_by": 11,
     "date": "2026-12-25T12:44:21+00:00",
     "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225134421_120.jpg",
     "image_source": "Europa Press",
@@ -30,8 +187,8 @@
      },
      {
       "source": "Libertad Digital",
-      "title": "Finlandia derriba un misil de crucero Kh-101 ruso cargado de explosivos y convoca al embajador",
-      "link": "https://www.libertaddigital.com/defensa/2026-12-25/finlandia-derriba-un-misil-de-crucero-kh-101-ruso-y-convoca-al-embajador-ante-este-incidente-excepcional-7509772/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+      "title": "Finlandia denuncia otra violación del espacio aéreo tras el \"excepcional\" incidente del misil ruso",
+      "link": "https://www.libertaddigital.com/defensa/2026-12-26/finlandia-denuncia-otra-violacion-del-espacio-aereo-tras-el-excepcional-incidente-del-misil-ruso-7509802/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
      },
      {
       "source": "El Confidencial",
@@ -62,78 +219,16 @@
       "source": "Euronews",
       "title": "El presidente de Finlandia, Stubb: \"El objeto derribado el miércoles probablemente era un misil ruso\"",
       "link": "https://es.euronews.com/2026/12/25/finlandia-afirma-que-el-objeto-que-ha-abatido-era-probablemente-un-misil-ruso"
-     },
-     {
-      "source": "Cadena SER",
-      "title": "Finlandia confirma que el proyectil que derribó su ejército sobre su territorio era un misil ruso con explosivos",
-      "link": "https://cadenaser.com/nacional/2026/12/25/finlandia-confirma-que-el-proyectil-que-derribo-su-ejercito-sobre-su-territorio-era-un-misil-ruso-con-explosivos-cadena-ser/"
      }
     ],
     "also": [
      "https://www.france24.com/es/europa/20261225-finlandia-convoca-al-embajador-ruso-tras-una-violaci%C3%B3n-grave-y-an%C3%B3mala-de-su-espacio-a%C3%A9reo",
-     "https://www.libertaddigital.com/defensa/2026-12-26/finlandia-denuncia-otra-violacion-del-espacio-aereo-tras-el-excepcional-incidente-del-misil-ruso-7509802/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+     "https://www.libertaddigital.com/defensa/2026-12-25/finlandia-derriba-un-misil-de-crucero-kh-101-ruso-y-convoca-al-embajador-ante-este-incidente-excepcional-7509772/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
      "https://www.france24.com/es/video/20261225-finlandia-el-objeto-volador-derribado-era-probablemente-un-misil-ruso-cargado-de-explosivos",
      "https://www.infobae.com/america/mundo/2026/12/26/finlandia-denuncio-una-nueva-incursion-de-un-avion-militar-ruso-horas-despues-de-confirmar-el-derribo-de-un-misil/",
      "https://es.euronews.com/2026/12/26/finlandia-detecta-una-nueva-presunta-incursion-aerea-rusa-tras-el-derribo-de-un-misil",
      "https://www.europapress.es/internacional/noticia-finlandia-identifica-incursion-23-diciembre-posible-misil-crucero-ruso-kh-101-20261225124719.html",
      "https://www.infobae.com/america/mundo/2026/12/25/finlandia-identifico-que-el-objeto-derribado-en-su-territorio-como-un-posible-misil-de-crucero-ruso-kh-101/"
-    ],
-    "section": "international"
-   },
-   {
-    "title": "Un ataque ruso con misiles contra Kiev deja al menos once heridos tras concluir la tregua navideña",
-    "summary": "Al menos once personas han resultado heridas en Kiev como consecuencia de un ataque con misiles perpetrado por Rusia horas después de que espirase el alto el fuego de dos días acordado con motivo de las fiestas navideñas con la mediación de Estados Unidos, según ha informado la Administración Militar de la capital ucraniana.",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/internacional/noticia-ataque-ruso-misiles-contra-kiev-deja-menos-once-heridos-concluir-tregua-navidena-20261226084506.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 9,
-    "date": "2026-12-26T07:45:06+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226084506_120.jpg",
-    "image_source": "Europa Press",
-    "others": [
-     {
-      "source": "El Confidencial",
-      "title": "Rusia confirma un ataque contra Kiev que deja al menos 11 heridos tras el fin de la primera tregua navideña",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-26/rusia-confirma-ataque-kiev-fin-tregua-navidena_4494149/"
-     },
-     {
-      "source": "The Objective",
-      "title": "Al menos once heridos en Kiev en un ataque ruso tras el fin de la tregua de Navidad",
-      "link": "https://theobjective.com/internacional/2026-12-26/heridos-kiev-ataque-ruso/"
-     },
-     {
-      "source": "HuffPost",
-      "title": "Kiev sufre un ataque con misiles poco después de finalizar la tregua navideña entre Rusia y Ucrania",
-      "link": "https://www.huffingtonpost.es/global/kiev-sufre-ataque-misiles-poco-finalizar-tregua-navidena-rusia-ucrania-f202612.html"
-     },
-     {
-      "source": "elDiario.es",
-      "title": "Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
-      "link": "https://www.eldiario.es/internacional/muertos-10-heridos-ucrania-durante-primera-jornada-tregua_1_13758854.html"
-     },
-     {
-      "source": "El Mundo",
-      "title": "Al menos dos muertos y 10 heridos en Ucrania durante la primera jornada de tregua",
-      "link": "https://www.elmundo.es/internacional/2026/12/25/6b2e329021efa03f038b4582.html"
-     },
-     {
-      "source": "Antena 3",
-      "title": "Fin de la tregua navideña en Ucrania: los ataque rusos sobre Kiev dejan 11 heridos",
-      "link": "https://www.antena3.com/noticias/mundo/fin-tregua-navidena-ucrania-ataque-rusos-kiev-dejan-11-heridos_202612266b2f74e7187d0d4959bfb399.html"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Rusia ataca Kyiv con misiles tras el fin de la tregua",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11717059/rusia-ataca-kyiv-misiles-tregua.html"
-     },
-     {
-      "source": "La Razón",
-      "title": "Rusia ataca Kiev con misiles minutos después de terminar la tregua de Navidad",
-      "link": "https://www.larazon.es/internacional/rusia-ataca-kiev-misiles-minutos-despues-terminar-tregua-navidad_202612266b2f63c4ca3ee244ee0bdd6e.html"
-     }
-    ],
-    "also": [
-     "https://www.elmundo.es/internacional/2026/12/26/6b2f5e4be85ecef6258b458f.html"
     ],
     "section": "international"
    },
@@ -185,88 +280,37 @@
     "section": "national"
    },
    {
-    "title": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
-    "summary": "El buque de guerra de la Armada estadounidense Hershel \"Woody\" Williams fue avistado durante las vacaciones de Navidad frente a la costa de Cuba por pasajeros de un crucero, según verificó la agencia Reuters. Mientras, los temores de un posible ataque militar estadounidense se apoderan de la isla gobernada por comunistas.",
-    "source": "France 24",
-    "link": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
-    "why": "Elegimos France 24 porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 7,
-    "date": "2026-12-26T03:05:15+00:00",
-    "image": "https://s.france24.com/media/display/c099e066-00d8-11f2-be73-216aed18483f/w:1024/p:16x9/buque-de-guerra-de-Estados-Unidos-frente-a-las-costas-de-Cuba.jpg",
-    "image_source": "France 24",
+    "title": "El mensaje del Rey logra su mejor cuota desde la pandemia y reúne al 66,1% de la audiencia",
+    "summary": "El discurso de Felipe VI , emitido en 31 cadenas de televisión la pasada Nochebuena, fue visto por 5.539.000 espectadores de media y registró un 66,1% de cuota de pantalla, sgún un informe elaborado por Dos30' sobre datos de Fifty5Blue.El decimotercer mensaje navideño de Su Majestad el Rey, en pleno traspaso de poderes tras las elecciones del pasado mes de noviembre, experimentó un descenso de…",
+    "source": "ABC",
+    "link": "https://www.abc.es/play/television/noticias/mensaje-rey-logra-mejor-cuota-pandemia-reune-20261226093129-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 5,
+    "date": "2026-12-26T11:11:24+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/26/rey2-ROxJMi7u0A8ijTraaVHoHlK-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
     "others": [
      {
-      "source": "Libertad Digital",
-      "title": "Avistan un buque de guerra de Estados Unidos cerca de Cuba",
-      "link": "https://www.libertaddigital.com/internacional/latinoamerica/2026-12-26/avistan-un-buque-de-guerra-de-estados-unidos-cerca-de-cuba-7509804/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+      "source": "La Razón",
+      "title": "El discurso del Rey logra su mejor audiencia desde la pandemia",
+      "link": "https://www.larazon.es/espana/discurso-rey-logra-mejor-audiencia-pandemia_202612266b2f95a9a7447d0a78ca5464.html"
      },
      {
-      "source": "La Vanguardia",
-      "title": "Avistan un buque de guerra estadounidense frente a la costa de Cuba",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11717056/avistan-buque-guerra-eeuu-cuba.html"
+      "source": "El Independiente",
+      "title": "El mensaje de Navidad del rey Felipe VI alcanza el 66,1% de audiencia, su mejor cuota desde 2020",
+      "link": "https://www.elindependiente.com/series-y-television/2026/12/26/el-mensaje-de-navidad-de-felipe-vi-alcanza-el-661-de-audiencia-su-mejor-cuota-desde-2020/"
      },
      {
       "source": "El País",
-      "title": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
-      "link": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
+      "title": "El mensaje del Rey en Nochebuena fue el menos visto de la historia, aunque con la mejor cuota desde la pandemia",
+      "link": "https://elpais.com/television/2026-12-26/el-mensaje-del-rey-en-nochebuena-fue-el-menos-visto-de-la-historia-aunque-con-la-mejor-cuota-desde-la-pandemia.html"
      },
      {
-      "source": "Cadena SER",
-      "title": "EEUU refuerza su presencia militar en Cuba con la aparición de un buque de guerra en sus costas",
-      "link": "https://cadenaser.com/nacional/2026/12/26/eeuu-refuerza-su-presencia-militar-en-cuba-con-la-presencia-de-un-buque-de-guerra-en-sus-costas-cadena-ser/"
-     },
-     {
-      "source": "Euronews",
-      "title": "EE.UU. aumenta la presión sobre Cuba situando un buque de guerra a pocos kilómetros",
-      "link": "https://es.euronews.com/2026/12/26/eeuu-aumenta-la-presion-sobre-cuba-situando-un-buque-de-guerra-a-pocos-kilometros"
-     },
-     {
-      "source": "The Objective",
-      "title": "EEUU eleva la presión sobre Cuba con un buque de guerra frente a sus costas",
-      "link": "https://theobjective.com/internacional/2026-12-26/eeuu-presion-cuba-buque-guerra/"
+      "source": "20minutos",
+      "title": "El discurso de Navidad del rey reúne a más de 5,5 millones de espectadores y alcanza un 66,1% de cuota",
+      "link": "https://www.20minutos.es/television/discurso-navidad-rey-felipe-vi-reune-mas-5-5-millones-espectadores-alcanza-un-66-1-cuota-pantalla_7077832_0.html"
      }
     ],
-    "also": [],
-    "section": "international"
-   },
-   {
-    "title": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes",
-    "summary": "La multinacional sueca comunica que la incidencia afecta a los usuarios a quienes Ikea contactó para que proporcionaran una opinión sobre artículos comprados en 2024 o en años anteriores Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes Ikea ha informado a sus clientes de un acceso no autorizado a sus datos personales tras sufrir un…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 6,
-    "date": "2026-12-25T11:51:37+00:00",
-    "image": "https://static.eldiario.es/clip/6fddac45-179b-49d7-823c-b0fe9012a2aa_16-9-discover-aspect-ratio_default_0.jpg",
-    "image_source": "elDiario.es",
-    "others": [
-     {
-      "source": "El Español",
-      "title": "Ikea sufre un ciberataque que expone los datos personales de miles de compradores",
-      "link": "https://www.elespanol.com/invertia/empresas/distribucion/20261225/ikea-sufre-ciberataque-expone-datos-personales-miles-compradores/1003744507446_0.html"
-     },
-     {
-      "source": "HuffPost",
-      "title": "Ikea también es víctima de un ciberataque que expone datos de sus clientes: a quién afecta",
-      "link": "https://www.huffingtonpost.es/tecnologia/ikea-victima-ciberataque-expone-datos-clientes-afecta-f202612.html"
-     },
-     {
-      "source": "Antena 3",
-      "title": "Iberia alerta de un ciberataque en su sistema de gestión de equipaje extraviado",
-      "link": "https://www.antena3.com/noticias/tecnologia/iberia-alerta-ciberataque-sistema-gestion-equipaje-extraviado_202612256b2eacf4ca3ee244ee0ba1c0.html"
-     },
-     {
-      "source": "Libertad Digital",
-      "title": "Otro ciberataque destapa datos de clientes de Iberia con equipaje extraviado",
-      "link": "https://www.libertaddigital.com/libremercado/2026-12-25/otro-ciberataque-destapa-datos-de-clientes-de-iberia-con-equipaje-extraviado-7509776/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
-     },
-     {
-      "source": "Euronews",
-      "title": "Un ciberataque al sistema de equipajes de Iberia expone datos personales y dispara la alerta por fraudes",
-      "link": "https://es.euronews.com/2026/12/25/ciberataque-sistema-equipajes-iberia-expone-datos-personales-dispara-alerta-fraudes"
-     }
-    ],
-    "also": [],
     "section": "national"
    },
    {
@@ -307,39 +351,39 @@
     "section": "international"
    },
    {
-    "title": "La Copa Nadal 2026 ja té propietaris: Guillem Pujol i Laura Rodríguez tornen a guanyar",
-    "summary": "Guillem Pujol i Laura Rodríguez són els reis de la Copa Nadal. El nedador del CN Mataró i la nedadora del CN Barcelona han estat els guanyadors de la 117a edició de la Copa Nadal, que s’ha disputat en aigües del port de Barcelona. Pujol ha recorregut els 200 metres en un temps d’2 minuts […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/esports/copa-nadal-2026-guanyadors-pujol-rodriguez/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Barcelona amplia un any les ajudes a les comunitats de propietaris que prohibeixin pisos turístics",
+    "summary": "L'Ajuntament de Barcelona ha ampliat a l'any 2027 el termini de la convocatòria de subvencions per sufragar les despeses derivades de prohibir els pisos turístics en els estatuts de les comunitats de veïns.",
+    "source": "Europa Press Catalunya",
+    "link": "https://www.aldia.cat/catalunya/noticia-barcelona-amplia-any-les-ajudes-les-comunitats-propietaris-prohibeixin-pisos-turistics-20261226111047.html",
+    "why": "Elegimos Europa Press Catalunya porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 5,
-    "date": "2026-12-25T12:39:09+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/copa-nadal-portada-aigua-1-2026-12-25.jpeg",
-    "image_source": "Betevé",
+    "date": "2026-12-26T10:10:47+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226111047_120.jpg",
+    "image_source": "Europa Press Catalunya",
     "others": [
      {
-      "source": "Ara",
-      "title": "Guillem Pujol i Laura Rodríguez mantenen el domini a la Copa Nadal",
-      "link": "https://www.ara.cat/esports/guillem-pujol-laura-rodriguez-mantenen-domini-copa-nadal_25_5953804.html"
+      "source": "Betevé",
+      "title": "S’amplien un any els ajuts a les comunitats de propietaris per prohibir els pisos turístics",
+      "link": "https://beteve.cat/economia/ajuts-comunitats-propietaris-prohibicio-pisos-turistics-2027/"
      },
      {
-      "source": "El Punt Avui",
-      "title": "Guillem Pujol i Laura Rodríguez revaliden triomf en la 117a copa Nadal",
-      "link": "http://www.lesportiudecatalunya.cat/mes-esport/article/2701081-guillem-pujol-i-laura-rodriguez-revaliden-triomf-en-la-117a-copa-nadal.html"
+      "source": "Ajuntament de Barcelona",
+      "title": "Barcelona amplia un any la convocatòria d’ajuts a les comunitats de propietaris que prohibeixin els pisos turístics",
+      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/26/barcelona-amplia-un-any-la-convocatoria-dajuts-a-les-comunitats-de-propietaris-que-prohibeixin-els-pisos-turistics/"
      },
      {
-      "source": "El Nacional",
-      "title": "Guillem Pujol i Laura Rodríguez regnen de nou en una Copa Nadal amb més de 400 participants",
-      "link": "https://www.elnacional.cat/ca/esports/guillem-pujol-laura-rodriguez-regnen-nou-en-copa-nadal-mes-400-participants_1745181_102.html"
+      "source": "Catalunya Press",
+      "title": "Barcelona amplia fins al 2027 les ajudes als veïns",
+      "link": "https://www.catalunyapress.cat/article/municipis/2026-12-26/6145759-barcelona-amplia-fins-2027-ajudes-als-vens"
      },
      {
-      "source": "Metrópoli Abierta",
-      "title": "Casi 300 personas se lanzan al agua en la tradicional Copa Nadal de Barcelona",
-      "link": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261225/personas-lanzan-agua-tradicional-copa-nadal-barcelona/1003742823461_0.html"
+      "source": "La Vanguardia Barcelona",
+      "title": "Barcelona amplía un año las ayudas a comunidades de propietarios que veten los pisos turísticos",
+      "link": "https://www.lavanguardia.com/local/barcelona/20261226/11717070/barcelona-amplia-ano-ayudas-comunidades-propietarios-veten-pisos-turisticos.html"
      }
     ],
     "also": [],
-    "section": "mataro"
+    "section": "barcelona"
    },
    {
     "title": "La Guardia Civil localiza a un niño de 4 años deambulando descalzo solo por la calle en plena madrugada",
@@ -371,34 +415,34 @@
     "section": "national"
    },
    {
-    "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso contra Begoña Gómez",
-    "summary": "El juez Carlos Valle Muñoz, que instruye el caso de Begoña Gómez, la esposa del presidente del Gobierno en funciones, ha archivado la causa contra el empresario Juan Carlos Barrabés porque \"no existen motivos\" para seguir un proceso penal por los contratos que él recibió de la administración. ]]>",
-    "source": "HuffPost",
-    "link": "https://www.huffingtonpost.es/politica/el-juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-f202612.html",
-    "why": "Elegimos HuffPost porque ofrece un resumen más completo, tiene un titular claro y sobrio. 20minutos aporta menos detalle.",
+    "title": "Centenars de persones s’apleguen pel tradicional botellot de Mandri de Nadal",
+    "summary": "(ACN) Centenars de persones s’han reunit al carrer de Mandri per fer-hi un botellot per sisè any consecutiu amb motiu del dia de Nadal. La convocatòria espontània del 2021 ha anat guanyant cos i presència i, per segona vegada, l’Ajuntament ha instal·lat lavabos portàtils a la zona, alhora que la Guàrdia Urbana ha tallat al […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/societat/botellot-mandri-nadal-2026/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 4,
-    "date": "2026-12-25T14:11:18+01:00",
-    "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/06/21/6a37ab6eb9dd2.jpeg",
-    "image_source": "La Vanguardia",
+    "date": "2026-12-26T09:08:29+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/botellot-mandri-2026-2026-12-26.jpg",
+    "image_source": "Betevé",
     "others": [
      {
-      "source": "La Vanguardia",
-      "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
-      "link": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html"
+      "source": "Nació Digital",
+      "title": "Centenars de joves es reuneixen per sisè any consecutiu al botellot de Nadal del carrer Mandri de Barcelona",
+      "link": "https://naciodigital.cat/societat/centenars-de-joves-es-reuneixen-per-sise-any-consecutiu-al-botellot-de-nadal-del-carrer-mandri-de-barcelona.html"
      },
      {
-      "source": "20minutos",
-      "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés dentro del caso de Begoña Gómez",
-      "link": "https://www.20minutos.es/nacional/juez-archiva-causa-contra-empresario-juan-carlos-barrabes-caso-begona-gomez_7077735_0.html"
+      "source": "La Vanguardia Barcelona",
+      "title": "Cientos de jóvenes se reúnen por sexto año consecutivo en el botellón de Mandri para celebrar la Navidad",
+      "link": "https://www.lavanguardia.com/local/barcelona/20261225/11717041/cientos-jovenes-reunen-sexto-ano-consecutivo-botellon-mandri-celebrar-navidad.html"
      },
      {
-      "source": "El Español",
-      "title": "Barrabés se libra de sus causas en España pero la Fiscalía Europea aún le investiga por fraude con los fondos NextGen",
-      "link": "https://www.elespanol.com/espana/tribunales/20261226/barrabes-libra-causas-espana-fiscalia-europea-investiga-fraude-fondos-nextgen/1003744489362_0.html"
+      "source": "VilaWeb",
+      "title": "L’entrompada multitudinària de Nadal torna a omplir el carrer de Mandri de Barcelona",
+      "link": "https://www.vilaweb.cat/noticies/entrompada-multitudinaria-nadal-carrer-mandri-barcelona/"
      }
     ],
     "also": [],
-    "section": "national"
+    "section": "barcelona"
    },
    {
     "title": "Sant Egidi aplega “en una única taula” més de 1.500 persones en el dinar de Nadal més solidari",
@@ -431,6 +475,30 @@
     "section": "barcelona"
    },
    {
+    "title": "Así han cambiado los protagonistas de 'Harry Potter': del reparto de las películas al de la nueva serie de HBO",
+    "summary": "Hay historias que no terminan de contarse, sino que se pasan de generación a generación. Este pasado viernes 25 de diciembre, mientras miles de familias celebraban el día de Navidad con sus seres queridos, 'Harry Potter y la piedra filosofal' llegó a HBO Max con dos episodios en estreno mundial , como la primera de ocho entregas que adaptan la novela de J. K. Rowling.La serie promete ser « una…",
+    "source": "ABC",
+    "link": "https://www.abc.es/play/series/noticias/cambiado-protagonistas-harry-potter-reparto-peliculas-nueva-20261226070000-nt.html",
+    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-26T07:00:20+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/26/harry-potter-serie-personajes-k9EC-U401042517264mSF-1200x840@diario_abc.jpg",
+    "image_source": "ABC",
+    "others": [
+     {
+      "source": "HuffPost",
+      "title": "J. K. Rowling ve el estreno de la serie 'Harry Potter' en HBO con su familia y saca un veredicto claro",
+      "link": "https://www.huffingtonpost.es/virales/j-k-rowling-ve-estreno-serie-harry-potter-hbo-familia-saca-veredicto-claro-f202612.html"
+     },
+     {
+      "source": "20minutos",
+      "title": "'Harry Potter': así se ha rodado la serie que nos devuelve a Hogwarts 25 años después",
+      "link": "https://www.20minutos.es/cinemania/series/harry-potter-rodaje-serie-que-nos-devuelve-hogwarts_7076586_0.html"
+     }
+    ],
+    "section": "national"
+   },
+   {
     "title": "Muere una bebé de un año al caer a una piscina en Cádiz el día de Navidad",
     "summary": "Los detalles: Fue sobre las 17:30 horas de este viernes cuando el 112 recibió la primera de varias llamadas en las que se solicitaba asistencia sanitaria urgente para una niña de un año a la que habían sacado del agua y estaba inconsciente.",
     "source": "laSexta",
@@ -453,49 +521,29 @@
      }
     ],
     "section": "national"
-   },
-   {
-    "title": "La CNT convoca vaga als teatres Goya i Condal de Barcelona per Cap d’Any",
-    "summary": "La CNT ha convocat vaga als teatres Goya i Condal de Barcelona per Cap d’Any per denunciar que els treballadors no cobren “ni un euro més” per treballar en una data assenyalada com la del 31 de desembre, o bé que no s’aplica “cap plus de nocturnitat” ni cap complement salarial específic.",
-    "source": "Ara",
-    "link": "https://www.ara.cat/cultura/cnt-convoca-vaga-als-teatres-goya-condal-barcelona-cap-d-any_25_5953814.html",
-    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-25T13:36:09+00:00",
-    "image": "https://static1.ara.cat/clip/61570d0f-9121-4c7a-be36-a1b7c52059a3_source-aspect-ratio_default_0.jpg",
-    "image_source": "Ara",
-    "others": [
-     {
-      "source": "La Vanguardia Barcelona",
-      "title": "CNT convoca una huelga para el día 31 de diciembre en los teatros Goya y Condal de Barcelona",
-      "link": "https://www.lavanguardia.com/cultura/20261225/11717037/cnt-convoca-huelga-dia-31-diciembre-teatros-goya-condal-barcelona.html"
-     }
-    ],
-    "also": [],
-    "section": "barcelona"
    }
   ],
   "national": [
    {
-    "title": "Quevedo actuará en el carnaval de Las Palmas de Gran Canaria y en el de Santa Cruz de Tenerife",
-    "summary": "El artista canario asegura que estará \"tenso\" pero quiere disfrutar de esa actuación ya que el carnaval \"es el momento de hermandad de todo el mundo, de pasárselo bien y disfrutar\". El 22 de febrero será la actuación de Tenerife y el 27 la de Gran Canaria Quevedo y el valor de cuidar la tierra y a su gente Quevedo actuará en los carnavales de Santa Cruz de Tenerife y en Las Palmas de Gran Canaria…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/canariasahora/cultura/quevedo-actuara-carnaval-palmas-gran-canaria-santa-cruz-tenerife_1_13759372.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. Libertad Digital usa un tono más sensacionalista. Cadena SER aporta menos detalle.",
+    "title": "Morante de la Puebla toreará seis tardes en la Maestranza de Sevilla en 2027",
+    "summary": "Lances de Futuro cierra el cartel del Domingo de Resurrección, el 28 de marzo, con tres toreros que salieron por la Puerta del Príncipe en 2026.",
+    "source": "Libertad Digital",
+    "link": "https://www.libertaddigital.com/cultura/toros/2026-12-26/morante-de-la-puebla-toreara-seis-tardes-en-la-maestranza-de-sevilla-en-2027-7509813/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "why": "Elegimos Libertad Digital porque incluye datos concretos, tiene un titular claro y sobrio. Cadena SER aporta menos detalle.",
     "covered_by": 3,
-    "date": "2026-12-25T17:03:57+00:00",
-    "image": "https://static.eldiario.es/clip/f08f0f9e-9108-48f8-a303-8731991747be_16-9-discover-aspect-ratio_default_0_x922y288.jpg",
-    "image_source": "elDiario.es",
+    "date": "2026-12-26T10:16:23+01:00",
+    "image": "https://s1.staticld.com/2026/12/26/antoniomorante-torero-granada-06062026-16-9.jpg",
+    "image_source": "Libertad Digital",
     "others": [
      {
       "source": "Cadena SER",
-      "title": "Quevedo revoluciona los Carnavales y anuncia un concierto en los de Santa Cruz de Tenerife y Las Palmas de Gran Canaria",
-      "link": "https://cadenaser.com/canarias/2026/12/26/quevedo-revoluciona-los-carnavales-y-anuncia-un-concierto-en-los-de-santa-cruz-de-tenerife-y-las-palmas-de-gran-canaria-radio-club-tenerife/"
+      "title": "Morante toreará seis tardes en la Maestranza en la temporada 2027",
+      "link": "https://cadenaser.com/andalucia/2026/12/26/morante-toreara-seis-tardes-en-la-maestranza-para-la-temporada-2027-radio-sevilla/"
      },
      {
-      "source": "Libertad Digital",
-      "title": "Quevedo da la sorpresa en Navidad y anuncia su regreso a Tenerife y Gran Canaria: estas son las fechas",
-      "link": "https://www.libertaddigital.com/canarias/2026-12-25/quevedo-da-la-sorpresa-en-navidad-y-anuncia-su-regreso-a-tenerife-y-gran-canaria-estas-son-las-fechas-7509789/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+      "source": "El País",
+      "title": "Morante de la Puebla se anunciará seis tardes en el abono de La Maestranza",
+      "link": "https://elpais.com/cultura/2026-12-26/morante-de-la-puebla-se-anunciara-seis-tardes-en-el-abono-de-la-maestranza.html"
      }
     ]
    },
@@ -541,43 +589,116 @@
     ]
    },
    {
-    "title": "Así han cambiado los protagonistas de 'Harry Potter': del reparto de las películas al de la nueva serie de HBO",
-    "summary": "Hay historias que no terminan de contarse, sino que se pasan de generación a generación. Este pasado viernes 25 de diciembre, mientras miles de familias celebraban el día de Navidad con sus seres queridos, 'Harry Potter y la piedra filosofal' llegó a HBO Max con dos episodios en estreno mundial , como la primera de ocho entregas que adaptan la novela de J. K. Rowling.La serie promete ser « una…",
-    "source": "ABC",
-    "link": "https://www.abc.es/play/series/noticias/cambiado-protagonistas-harry-potter-reparto-peliculas-nueva-20261226070000-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "El Supremo critica recursos \"de mala fe\" que buscan \"negocio\" y no el interés del consumidor frente a cláusulas abusivas",
+    "summary": "El Tribunal Supremo ha recriminado que se presenten recursos \"en masa\" en nombre de afectados por cláusulas bancarias abusivas para generar honorarios, desde una \"mala fe\" con la que no se defienden los intereses del consumidor para que por la vía judicial recupere dinero, sino que se busca hacer \"negocio\" a su costa.",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/nacional/noticia-supremo-critica-recursos-mala-fe-buscan-negocio-no-interes-consumidor-frente-clausulas-abusivas-20261226104851.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-26T07:00:20+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/play/2026/12/26/harry-potter-serie-personajes-k9EC-U401042517264mSF-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
+    "date": "2026-12-26T09:48:51+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226104851_120.jpg",
+    "image_source": "Europa Press",
     "others": [
      {
-      "source": "20minutos",
-      "title": "'Harry Potter': así se ha rodado la serie que nos devuelve a Hogwarts 25 años después",
-      "link": "https://www.20minutos.es/cinemania/series/harry-potter-rodaje-serie-que-nos-devuelve-hogwarts_7076586_0.html"
+      "source": "La Razón",
+      "title": "El Supremo lamenta que el uso \"torticero\" de la Justicia dispare \"indebidamente\" la carga de trabajo",
+      "link": "https://www.larazon.es/espana/supremo-lamenta-que-uso-torticero-justicia-dispare-indebidamente-carga-trabajo_202612266b2f91ca182d56027db8e305.html"
      }
     ]
    },
    {
-    "title": "Saqueo en una residencia de mayores en Nochebuena: los ladrones se llevaron todo el marisco... y la olla exprés",
-    "summary": "Gracias a la colaboración vecinal que aportó maquinaria necesaria para elaborar ciertas comidas los ancianos no se han quedado sin cena de Nochebuena ni almuerzo de Navidad.",
-    "source": "20minutos",
-    "link": "https://www.20minutos.es/andalucia/saqueo-una-residencia-mayores-huelva-plena-nochebuena-los-ladrones-se-llevaron-marisco-olla-expres_7077688_0.html",
-    "why": "Elegimos 20minutos porque tiene un titular claro y sobrio. Cadena SER, Antena 3 aportan menos detalle.",
+    "title": "Iberia alerta de un ciberataque en su sistema de gestión de equipaje extraviado",
+    "summary": "Este inconveniente \"no ha sido masivo\" y el número de clientes afectados ha sido \"muy limitado\".",
+    "source": "Antena 3",
+    "link": "https://www.antena3.com/noticias/tecnologia/iberia-alerta-ciberataque-sistema-gestion-equipaje-extraviado_202612256b2eacf4ca3ee244ee0ba1c0.html",
+    "why": "Elegimos Antena 3 porque tiene un titular claro y sobrio.",
     "covered_by": 3,
-    "date": "2026-12-25T10:39:31+01:00",
-    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2e3781b26896-62223941.jpeg",
-    "image_source": "20minutos",
+    "date": "2026-12-25T18:55:19+01:00",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2021/05/21/F74A3DB5-A071-4997-BA24-F2AADF46FC14/96.jpg?crop=643,362,x0,y19&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "Antena 3",
     "others": [
      {
-      "source": "Cadena SER",
-      "title": "\"Se han llevado hasta la olla exprés\": desvalijan la cocina de una residencia de mayores en Huelva a escasas horas de Nochebuena",
-      "link": "https://cadenaser.com/andalucia/2026/12/25/se-han-llevado-hasta-la-olla-expres-desvalijan-la-cocina-de-una-residencia-de-mayores-en-huelva-a-escasas-horas-de-nochebuena-radio-huelva/"
+      "source": "Libertad Digital",
+      "title": "Otro ciberataque destapa datos de clientes de Iberia con equipaje extraviado",
+      "link": "https://www.libertaddigital.com/libremercado/2026-12-25/otro-ciberataque-destapa-datos-de-clientes-de-iberia-con-equipaje-extraviado-7509776/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
      },
      {
-      "source": "Antena 3",
-      "title": "Un robo en la cocina de la residencia de mayores de la Orden, en Huelva, deja a los ancianos sin comida en plena Nochebuena",
-      "link": "https://www.antena3.com/noticias/sociedad/robo-cocina-residencia-mayores-orden-huelva-deja-ancianos-comida-plena-nochebuena_202612256b2e35ab182d56027db8650d.html"
+      "source": "Euronews",
+      "title": "Un ciberataque al sistema de equipajes de Iberia expone datos personales y dispara la alerta por fraudes",
+      "link": "https://es.euronews.com/2026/12/25/ciberataque-sistema-equipajes-iberia-expone-datos-personales-dispara-alerta-fraudes"
+     }
+    ],
+    "also": []
+   },
+   {
+    "title": "Ikea informa de un ciberataque que expone nombres y correos electrónicos de sus clientes",
+    "summary": "La multinacional sueca comunica que la incidencia afecta a los usuarios a quienes Ikea contactó para que proporcionaran una opinión sobre artículos comprados en 2024 o en años anteriores Endesa denuncia el ciberataque a uno de sus proveedores y el robo de datos y números de teléfono de sus clientes Ikea ha informado a sus clientes de un acceso no autorizado a sus datos personales tras sufrir un…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/tecnologia/ikea-sufre-ciberataque-expone-nombres-correos-electronicos-clientes_1_13759101.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-25T11:51:37+00:00",
+    "image": "https://static.eldiario.es/clip/6fddac45-179b-49d7-823c-b0fe9012a2aa_16-9-discover-aspect-ratio_default_0.jpg",
+    "image_source": "elDiario.es",
+    "others": [
+     {
+      "source": "HuffPost",
+      "title": "Ikea también es víctima de un ciberataque que expone datos de sus clientes: a quién afecta",
+      "link": "https://www.huffingtonpost.es/tecnologia/ikea-victima-ciberataque-expone-datos-clientes-afecta-f202612.html"
+     }
+    ]
+   },
+   {
+    "title": "Andalucía destina 30 millones a sumar unas 300 casas de alquiler social",
+    "summary": "La Consejería de Vivienda, Juventud y Ordenación del Territorio de la Junta de Andalucía destinará 30 millones de euros hasta 2030 a un programa de ayudas […]",
+    "source": "The Objective",
+    "link": "https://theobjective.com/espana/andalucia/2026-12-26/andalucia-millones-casas-alquiler-social/",
+    "why": "Elegimos The Objective porque incluye datos concretos, tiene un titular claro y sobrio. La Razón aporta menos detalle.",
+    "covered_by": 2,
+    "date": "2026-12-26T10:09:07+00:00",
+    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/10/concentracion-atxuri-evitar-dasahucio-469x317.jpg",
+    "image_source": "The Objective",
+    "others": [
+     {
+      "source": "La Razón",
+      "title": "Casi 30 millones para incorporar 300 viviendas a la oferta de alquiler social de Andalucía",
+      "link": "https://www.larazon.es/andalucia/casi-30-millones-incorporar-300-viviendas-oferta-alquiler-social-andalucia_202612266b2f8af3187d0d4959bfbbd3.html"
+     }
+    ]
+   },
+   {
+    "title": "Detenidas 19 personas por pertenecer a una organización criminal que cultivaba marihuana en Toledo",
+    "summary": "El despliegue policial culmina con 30 arrestos, 18 cultivos clandestinos desmantelados, armas incautadas y tres encarcelamientos provisionales en Toledo",
+    "source": "El Confidencial",
+    "link": "https://www.elconfidencial.com/espana/2026-12-26/guardia-civil-marihuana-toledo-1tna-1tps_4494187/",
+    "why": "Elegimos El Confidencial porque incluye datos concretos, tiene un titular claro y sobrio. La Razón aporta menos detalle.",
+    "covered_by": 2,
+    "date": "2026-12-26T10:27:00+01:00",
+    "image": "https://images.ecestaticos.com/Rlq3M321kOndOWX0LrYAAwvlKYo=/0x0:2272x1278/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F821%2F443%2Fd57%2F821443d57bfb5eb3f7c9a1c64b1006a4.jpg",
+    "image_source": "El Confidencial",
+    "others": [
+     {
+      "source": "La Razón",
+      "title": "19 detenidos de una red que cultivaba marihuana en Toledo",
+      "link": "https://www.larazon.es/sociedad/19-detenidos-red-que-cultivaba-marihuana-toledo_202612266b2f8b6eca3ee244ee0bebf1.html"
+     }
+    ]
+   },
+   {
+    "title": "Los auriculares JBL Live 780NC aguantan 50 horas con la cancelación puesta y ya cuestan menos de 150 euros",
+    "summary": "Sin cancelación llegan a las 80 horas, pero el número que de verdad cuenta es el otro, el que se mide con el ruido de fuera apagado",
+    "source": "La Razón",
+    "link": "https://www.larazon.es/compras/auriculares-jbl-live-780nc-aguantan-50-horas-cancelacion-puesta-cuestan-menos-150-euros-3v3r_202612266b2ba0d7182d56027db74fd5.html",
+    "why": "Elegimos La Razón porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-26T10:00:29+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/23/2B91B51F-EBD0-48D8-B219-AE58C3BEE1BA/auriculares-jbl-live-780nc-aguantan-50-horas-cancelacion-puesta-cuestan-menos-150-euros_96.jpg?crop=1920,1080,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "La Razón",
+    "others": [
+     {
+      "source": "El Independiente",
+      "title": "De 120 a menos de 70 euros: los JBL Tune 780NC suman cancelación de ruido adaptativa, Bluetooth 6.0 y 76 horas",
+      "link": "https://www.elindependiente.com/de-tiendas/2026/12/25/jbl-tune-780nc-cancelacion-adaptativa-y-76-horas-de-bateria/"
      }
     ]
    },
@@ -600,170 +721,188 @@
     ]
    },
    {
-    "title": "Las 10 mejores ofertas de hoy (26 de diciembre) en Amazon: hasta un -62% en Puma, Tommy Hilfiger, Skechers y más",
-    "summary": "Zapatillas, vaqueros, un móvil y hasta un juego de brocas a buen precio para cerrar la carta de los Reyes sin salir de casa",
-    "source": "El Independiente",
-    "link": "https://www.elindependiente.com/de-tiendas/2026/12/26/mejores-ofertas-de-amazon-hoy-26-de-diciembre-hasta-un-62/",
-    "why": "Elegimos El Independiente porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Detenido por hacerse pasar por policía en El Ejido y robar un móvil de alta gama a punta de cuchillo",
+    "summary": "El detenido, que ha ingresado en prisión, amenazó a la víctima con un arma blanca para robarle un móvil valorado en más de 1.000 euros.",
+    "source": "20minutos",
+    "link": "https://www.20minutos.es/andalucia/almeria/detenido-por-hacerse-pasar-por-policia-ejido-robar-un-movil-alta-gama-punta-cuchillo_7077838_0.html",
+    "why": "Elegimos 20minutos porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-26T06:52:00+00:00",
-    "image": "https://www.elindependiente.com/wp-content/uploads/2026/10/amazon.jpg",
-    "image_source": "El Independiente",
+    "date": "2026-12-26T10:42:42+01:00",
+    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/26/6b2f8bbfcb9910-80952641.jpeg",
+    "image_source": "20minutos",
     "others": [
      {
-      "source": "La Razón",
-      "title": "Las 10 mejores ofertas de hoy (26 de diciembre) en Amazon: hasta un 65% de descuento en Levi's, Amazon, Puma y más",
-      "link": "https://www.larazon.es/compras/10-mejores-ofertas-hoy-26-diciembre-amazon-65-descuento-levis-amazon-puma-mas-3v3r_202612266b2f6602a7447d0a78ca4127.html"
+      "source": "El Confidencial",
+      "title": "Detenido por hacerse pasar por policía en El Ejido y robar un iPhone a punta de cuchillo",
+      "link": "https://www.elconfidencial.com/espana/andalucia/2026-12-26/detenido-falso-policia-robo-violencia-iphone-1tna-1tps_4494205/"
      }
     ]
    },
    {
-    "title": "¿Es obligatorio presentar el ticket para devolver un regalo de Navidad? Esto es lo que dice la ley en España",
-    "summary": "Con el arranque de las devoluciones, muchos consumidores se enfrentan a la duda de si pueden cambiar o recuperar el dinero de un producto sin conservar el comprobante de compra en papel",
-    "source": "La Razón",
-    "link": "https://www.larazon.es/sociedad/obligatorio-presentar-ticket-devolver-regalo-navidad-esto-que-dice-ley-espana_202612266b2f6fa3182d56027db8d599.html",
-    "why": "Elegimos La Razón porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "title": "Ayuso exige a los profesores que en huelga poner las notas antes del 12 de enero",
+    "summary": "La Consejería de Educación ha enviado un nuevo requerimiento a los centros públicos",
+    "source": "La Vanguardia",
+    "link": "https://www.lavanguardia.com/local/madrid/20261226/11717104/ayuso-exige-profesores-huelga-poner-notas-12-enero.html",
+    "why": "Elegimos La Vanguardia porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-26T08:41:23+01:00",
-    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/25/20DEE623-B0C2-41B4-B501-2B83B3D8F850/96.jpg?crop=6000,3375,x0,y313&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "La Razón",
+    "date": "2026-12-26T10:34:17+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/12/21/6b290aa3e6ea3.jpeg",
+    "image_source": "La Vanguardia",
     "others": [
      {
-      "source": "El Independiente",
-      "title": "¿Se puede devolver un regalo de Navidad sin ticket de compra? Esto dice la ley",
-      "link": "https://www.elindependiente.com/sociedad/2026/12/25/devolver-regalo-navidad-sin-ticket-compra/"
+      "source": "laSexta",
+      "title": "Nuevo choque educativo en Madrid: Ayuso exige ahora a los profesores en huelga evaluar a los alumnos antes del 12 de enero",
+      "link": "https://www.lasexta.com/noticias/nacional/nuevo-choque-educativo-madrid-ayuso-obliga-ahora-docentes-huelga-poner-notas-antes-12-enero_202612256b2ebf90187d0d4959bf774a.html"
      }
     ]
    },
    {
-    "title": "Óscar Freire cumple una semana en prisión a la espera de una nueva vista judicial el 13 de enero",
-    "summary": "El exciclista cántabro y tricampeón del mundo lleva una semana en la prisión de El Dueso tras la presunta agresión a su expareja y a un hombre que se encontraba con ella.",
+    "title": "'El abrazo', el cuadro por el que Juan Genovés estuvo preso y que ahora reivindican el rey y la derecha",
+    "summary": "Una reciente biografía del pintor explicó el proceso por el que pasó por culpa de esta pintura para honrar la amnistía a los presos políticos y acabó convirtiéndose en símbolo de la lucha por la democracia El rey reclama “proteger los derechos básicos de los inmigrantes” en plena ofensiva de las derechas Un término ha resonado tras el discurso de Nochebuena del rey: abrazo. Lo usó el jefe del…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/cultura/abrazo-cuadro-juan-genoves-estuvo-preso-ahora-reivindican-rey-derecha_1_13759062.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, tiene un titular claro y sobrio. El Debate usa un tono más sensacionalista. El Debate aporta menos detalle.",
+    "covered_by": 2,
+    "date": "2026-12-25T12:35:59+00:00",
+    "image": "https://static.eldiario.es/clip/59c3edcb-a9a4-45e3-85ae-7a56945c21b0_16-9-discover-aspect-ratio_default_1116281.jpg",
+    "image_source": "elDiario.es",
+    "others": [
+     {
+      "source": "El Debate",
+      "title": "Así es ‘El abrazo’ de Genovés, el cuadro con el que el Rey reivindicó la reconciliación entre españoles",
+      "link": "https://www.eldebate.com/cultura/20261226/asi-abrazo-genoves-cuadro-rey-reivindico-reconciliacion-entre-espanoles_495404.html"
+     }
+    ]
+   },
+   {
+    "title": "Recogen a un hombre con el camión de la basura en Jaén y resulta herido",
+    "summary": "El herido tuvo que ser rescatado por los bomberos con posibles fracturas, por lo que fue trasladado con una ambulancia hasta el Hospital Neurotraumatológico de Jaén.",
     "source": "Antena 3",
-    "link": "https://www.antena3.com/noticias/deportes/ciclismo/oscar-freire-cumple-semana-prision-espera-nueva-vista-judicial-13-enero_202612256b2e4f21ca3ee244ee0b7c03.html",
-    "why": "Elegimos Antena 3 porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "link": "https://www.antena3.com/noticias/sociedad/recogen-hombre-camion-basura-jaen-resulta-herido_202612266b2f921b187d0d4959bfbf18.html",
+    "why": "Elegimos Antena 3 porque tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-25T12:10:45+01:00",
-    "image": "https://fotografias.antena3.com/clipping/cmsimages01/2025/02/05/B6869EB8-B146-4139-AD81-255A08D86B7A/oscar-freire-imagen-archivo_96.jpg?crop=4928,2772,x0,y0&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "date": "2026-12-26T11:09:36+01:00",
+    "image": "https://fotografias.antena3.com/clipping/cmsimages02/2025/10/26/AC50CFB2-1BBE-4937-A32C-206999B1A125/imagen-camion-basura_96.jpg?crop=1920,1080,x0,y84&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
     "image_source": "Antena 3",
     "others": [
      {
       "source": "20minutos",
-      "title": "Freire cumple una semana en prisión: la presunta agresión a su ex y su pareja, la vista judicial, el divorcio...",
-      "link": "https://www.20minutos.es/deportes/oscar-freire-cumple-una-semana-prision-presunta-agresion-su-ex-su-pareja-vista-judicial-demanda-divorcio_7077720_0.html"
+      "title": "Herido un hombre en Jaén al ser recogido por un camión de la basura mientras estaba dentro de un contenedor",
+      "link": "https://www.20minutos.es/andalucia/jaen/herido-un-hombre-jaen-ser-recogido-por-un-camion-basura-mientras-estaba-dentro-un-contenedor_7077844_0.html"
      }
     ]
    },
    {
-    "title": "El mayor atraco realizado en Cataluña: los Mossos detienen a dos personas y recuperan 600.000 euros",
-    "summary": "El juzgado de Sant Feliu de Llobregat ha decretado prisión provisional, comunicada y sin fianza para ambos detenidos.",
-    "source": "20minutos",
-    "link": "https://www.20minutos.es/nacional/los-mossos-detienen-dos-personas-recuperan-600-000-euros-robados-atraco-un-banco-barcelona_7077791_0.html",
-    "why": "Elegimos 20minutos porque incluye datos concretos, tiene un titular claro y sobrio. HuffPost usa un tono más sensacionalista.",
+    "title": "Las nucleares notificaron al menos 26 sucesos al CSN en 2026, dos de nivel 1 de seguridad y otro de nivel 2",
+    "summary": "Los titulares de las centrales nucleares notificaron al menos 26 sucesos al Consejo de Seguridad Nuclear (CSN) durante 2026, según recoge el regulador en su web. De ellos, un total de doce tuvieron una duración de cuatro horas y 14, de 24 horas. De entre los que el CSN ya ha clasificado según la Escala Internacional de Sucesos Nucleares y Radiológicos (INES), ha habido dos de nivel 1…",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/sociedad/noticia-nucleares-notificaron-menos-26-sucesos-csn-2026-dos-nivel-seguridad-otro-nivel-20261226104448.html",
+    "why": "Elegimos Europa Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T09:44:48+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226104448_120.jpg",
+    "image_source": "Europa Press",
+    "others": []
+   },
+   {
+    "title": "PP y Vox alargan los plazos para su pacto programático mientras Abascal mantiene la incógnita de si gobernará con Feijóo",
+    "summary": "Reconocen fricciones y altibajos en algunas cuestiones porque son partidos \"distintos\" pero se ven con capacidad de superarlos",
+    "source": "Europa Press",
+    "link": "https://www.europapress.es/nacional/noticia-pp-vox-alargan-plazos-pacto-programatico-mientras-abascal-mantiene-incognita-si-gobernara-feijoo-20261226092951.html",
+    "why": "Elegimos Europa Press porque tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-25T21:14:04+01:00",
-    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2026/12/25/6b2ecddbc05f33-44079536.jpeg",
-    "image_source": "20minutos",
+    "date": "2026-12-26T08:29:51+00:00",
+    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226092951_120.jpg",
+    "image_source": "Europa Press",
     "others": [
      {
-      "source": "HuffPost",
-      "title": "'GTA BCN': dos detenidos por el atraco a un banco con un botín de 600.000 euros en Barcelona",
-      "link": "https://www.huffingtonpost.es/sociedad/gta-bcn-dos-detenidos-atraco-banco-botin-600000-euros-barcelona-f202612.html"
+      "source": "The Objective",
+      "title": "PP y Vox alargan las negociaciones, y Abascal mantiene la incógnita de entrar en el Gobierno",
+      "link": "https://theobjective.com/espana/politica/2026-12-26/pp-vox-negociaciones-abascal-gobierno/"
      }
     ]
    },
    {
-    "title": "Suecia oscurece su Navidad debido a los precios de la electricidad",
-    "summary": "Sarah Nielsen y Martin Magnuson tienen dos hijos y viven en Vallakra, en el sur de Suecia. En noviembre, les llegó una factura de electricidad de 1.470 euros , a pesar de haber bajado el termostato de la calefacción hasta los 14 grados y de utilizar los electrodomésticos por la noche. «Regalos, cena, todo ha quedado en segundo plano porque debemos destinar el presupuesto de la Navidad para pagar…",
-    "source": "ABC",
-    "link": "https://www.abc.es/economia/suecia-oscurece-navidad-debido-precios-electricidad-20261226010418-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T09:28:51+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/economia/2026/12/26/suecia-RAMixz7ukEkGkwWH1CG2FDJ-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
+    "title": "Hilary Swank recibe el regalo más especial de Navidad: la actriz anuncia el nacimiento de su tercer hijo",
+    "summary": "La ganadora de dos premios Oscar ha compartido una tierna imagen con el recién nacido y ha celebrado su llegada con un mensaje lleno de emoción.",
+    "source": "La Razón",
+    "link": "https://www.larazon.es/gente/famosos/hilary-swank-recibe-regalo-mas-especial-navidad-actriz-anuncia-nacimiento-tercer-hijo_202612266b2f8bcee379b114e4e4a120.html",
+    "why": "Elegimos La Razón porque tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-26T10:41:34+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/52DBF323-1866-4B5F-BD97-923B166BAFD0/actriz-hillary-swank_96.jpg?crop=2048,1152,x0,y223&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "image_source": "La Razón",
+    "others": [
+     {
+      "source": "El País",
+      "title": "“El mejor regalo de Navidad”: Hilary Swank se convierte en madre de su tercer hijo a los 52 años",
+      "link": "https://elpais.com/us/entretenimiento/2026-12-25/el-mejor-regalo-de-navidad-hilary-swank-se-convierte-en-madre-de-su-tercer-hijo-a-los-52-anos.html"
+     }
+    ]
    },
    {
-    "title": "Dioni Martín: «Desayuno un café con leche omega-3 y un par de magdalenas»",
-    "summary": "Camela lleva 33 años sonando en fiestas y verbenas de toda España. A lo largo de su extensa trayectoria, Dioni Martín y Ángeles Muñoz han reivindicado su trabajo, asegurando «muy orgullosos de nuestra música de gasolinera y mercadillo».Ahora, el popular dúo se encuentra en plena gira por España para presentar su último trabajo discográfico, 'Titánicos' . Una vuelta a la carretera que llega…",
-    "source": "ABC",
-    "link": "https://www.abc.es/gente/dioni-martin-anos-camela-desayuno-cafe-leche-20261226080000-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T08:44:31+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/26/dioni-camela-RCEltiOJ0mjo8G8N6Zb5J1H-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
+    "title": "Adiós a ‘Emily en París’: la tendencia que deja Lily Collins y que ya puedes encontrar en Zara",
+    "summary": "La despedida de Emily en París llega con algo más que nuevos romances y escenarios de película. La serie de Netflix vuelve a convertir el vestuario […]",
+    "source": "The Objective",
+    "link": "https://theobjective.com/lifestyle/moda/2026-12-26/adios-a-emily-en-paris-la-tendencia-que-deja-lily-collins-y-que-ya-puedes-encontrar-en-zara/",
+    "why": "Elegimos The Objective porque tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-26T06:30:00+00:00",
+    "image": "https://theobjective.com/theobjective.com/wp-content/uploads/2026/12/marta-ortega-tienda-kings-road-469x317.jpg",
+    "image_source": "The Objective",
+    "others": [
+     {
+      "source": "El Independiente",
+      "title": "De despedirse de 'Emily en París' a ser Audrey Hepburn: 'Golightly', la película de Lily Collins sobre 'Desayuno con diamantes'",
+      "link": "https://www.elindependiente.com/tendencias/2026/12/26/final-emily-paris-lily-collins-audrey-hepburn-golightly/"
+     }
+    ]
    },
    {
-    "title": "Revolución a todo gas en el Mundial de MotoGP",
-    "summary": "El Campeonato del Mundo de MotoGP se prepara para vivir en 2027 la transformación más relevante de su historia moderna. Con el final de la era de los 1.000 cc., la categoría reina inaugura un nuevo ciclo reglamentario que no solo rediseña por completo la arquitectura técnica de los prototipos, sino que también altera de raíz la estructura de los Grandes Premios, el formato de las sesiones de…",
-    "source": "ABC",
-    "link": "https://www.abc.es/deportes/motos/motogp-inicia-revolucion-2027-motores-850-doble-20261226005825-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T08:34:29+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/deportes/2026/12/26/pilotos-RERFLIxBT84WJ1Qy6xLQaUL-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
+    "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso contra Begoña Gómez",
+    "summary": "El juez Carlos Valle Muñoz, que instruye el caso de Begoña Gómez, la esposa del presidente del Gobierno en funciones, ha archivado la causa contra el empresario Juan Carlos Barrabés porque \"no existen motivos\" para seguir un proceso penal por los contratos que él recibió de la administración. ]]>",
+    "source": "HuffPost",
+    "link": "https://www.huffingtonpost.es/politica/el-juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez-f202612.html",
+    "why": "Elegimos HuffPost porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-25T14:11:18+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/uploads/2026/06/21/6a37ab6eb9dd2.jpeg",
+    "image_source": "La Vanguardia",
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "El juez archiva la causa contra el empresario Juan Carlos Barrabés del caso Begoña Gómez",
+      "link": "https://www.lavanguardia.com/politica/20261225/11717018/juez-archiva-causa-empresario-juan-carlos-barrabes-caso-begona-gomez.html"
+     }
+    ]
    },
    {
-    "title": "La cultura en 2026: la próspera industria de la discordia",
-    "summary": "Pocos acontecimientos permiten apreciar mejor las contradicciones de la cultura española en 2026 que 'La bola negra' , de Javier Calvo y Javier Ambrossi. De los 19,5 millones de entradas vendidas en un año en el que el cine español ha batido su récord histórico de recaudación (133 millones de euros), más de seis corresponden a la película de Los Javis. Con 41,8 millones de euros de ingresos,…",
-    "source": "ABC",
-    "link": "https://www.abc.es/cultura/cultural/cultura-2026-prospera-industria-discordia-20261223194930-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T08:32:22+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/cultura/2026/12/24/1520141621-RanyBJF6AvMcxa4V5pwTf5I-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
+    "title": "Nueva alerta alimentaria por semillas \"altamente tóxicas\": ahora, un aceite picante",
+    "summary": "La AESAN pide no consumir las botellas de 250 mililitros de los lotes Q0929A y Q1123A, que se están retirando de las tiendas.",
+    "source": "Libertad Digital",
+    "link": "https://www.libertaddigital.com/sociedad/2026-12-25/nueva-alerta-alimentaria-por-semillas-altamente-toxicas-ahora-un-aceite-picante-7509779/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red",
+    "why": "Elegimos Libertad Digital porque incluye datos concretos, tiene un titular claro y sobrio. El Debate aporta menos detalle.",
+    "covered_by": 2,
+    "date": "2026-12-25T17:48:37+01:00",
+    "image": "https://s1.staticld.com/2026/12/25/semillas-aesan251226.jpg",
+    "image_source": "Libertad Digital",
+    "others": [
+     {
+      "source": "El Debate",
+      "title": "El aceite que Consumo ha pedido retirar por la presencia de semillas «altamente tóxicas»",
+      "link": "https://www.eldebate.com/sociedad/20261226/aceite-consumo-pedido-retirar-presencia-semillas-altamente-toxicas_495395.html"
+     }
+    ]
    },
    {
-    "title": "De Fuerteventura al Atlántico: tres tortugas bobas ayudan a los científicos a estudiar la temperatura del océano",
-    "summary": "Los tres ejemplareshan recorrido más de 800 kilómetros con dispositivos satelitales que registran sus movimientos y las condiciones térmicas del agua La tortuga marina que ha perdido más del 90% de su población encuentra ahora una nueva oportunidad Tres tortugas bobas ( Caretta caretta ) nacidas en Fuerteventura se han convertido en unas particulares aliadas de la investigación científica.…",
-    "source": "elDiario.es",
-    "link": "https://www.eldiario.es/spin/mundo-animal/fuerteventura-atlantico-tres-tortugas-bobas-ayudan-cientificos-estudiar-temperatura-oceano-pm_1_13757351.html",
-    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T07:30:01+00:00",
-    "image": "https://static.eldiario.es/clip/4c64d773-f353-425a-bb39-2329cd3964ad_16-9-discover-aspect-ratio_default_0.jpg",
-    "image_source": "elDiario.es",
-    "others": []
-   },
-   {
-    "title": "De la reconciliación con Gabriela Guillén a su presunto noviazgo con una chica de 29 años",
-    "summary": "Ha sido un año convulso y lleno de sucesos para Bertín Osborne , aunque no tan malo como 2025, que despidió con cierta tristeza y deseando un 2026 mejor. El cierre no ha sido nada tranquilo. Se reconcilió con Gabriela Guillén, madre de su último hijo, y acabó el año rompiendo con una chica brasileña de 29 años después de un suceso extraño que incluyó una portada de revista con la madre de su…",
+    "title": "2026, en imágenes: el inaudito poder de los 'amos' de la inteligencia artificial",
+    "summary": "Jensen Huang —CEO de Nvidia, la empresa que produce los microchips que hacen posible la IA— dimitió el 12 de noviembre tras conocerse que mantenía una relación con una presunta espía china, lo que habría permitido que el gigante asiático disponga de sus chips más avanzados, algo prohibido por el Gobierno de Donald Trump. Pese a ello, once días después, Huang recuperó el cargo a instancias del…",
     "source": "ABC",
-    "link": "https://www.abc.es/gente/convulso-2026-bertin-osborne-reconciliacion-gabriela-guillen-20261226204423-nt.html",
+    "link": "https://www.abc.es/xlsemanal/2026-imagenes--poder-amos-inteligencia-artificial-20261221134754-garc.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
-    "date": "2026-12-26T08:27:51+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/14/bertin-2026-RCrp9E5rE4KBWSBv0YxBfqL-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "Josie, sobre el vestido de Cristina Pedroche en las Campanadas 2026: «Nadie en televisión ha llevado nunca algo así»",
-    "summary": "¿Qué llevará Cristina Pedroche ? Cada 31 de diciembre, esta pregunta se abre paso en conversaciones y redes sociales antes de que millones de españoles se preparen para tomar las doce uvas. Desde su debut en las Campanadas de La Sexta, en 2014, junto a Frank Blanco, la presentadora y colaboradora de 38 años ha conseguido convertir su vestido en uno de los grandes protagonistas de la Nochevieja .…",
-    "source": "ABC",
-    "link": "https://www.abc.es/gente/josie-sobre-vestido-cristina-pedroche-campanadas-2026-20261226010114-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T08:14:36+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/gente/2026/12/23/josie-pedroche-RwznwML97XWFi7PGWRq7VoL-1200x840@diario_abc.JPG",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "Las siete claves de un discurso que marca deberes al nuevo Gobierno",
-    "summary": "En la Zarzuela saben que la Nochebuena no admite discursos de sobremesa largos, pero este año el recorte de extensión ha ido acompañado de un aumento de calado con la cuestión socioeconómica como mensaje principal.Con apenas 1.173 palabras —un 23 por ciento por debajo de la media de sus trece mensajes desde 2014 y muy lejos de las 1.809 de 2024—, Don Felipe consolida un formato sintético iniciado…",
-    "source": "ABC",
-    "link": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T07:58:12+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/image%20(1)-Rqm8tdS3g5qllpbpVb7PDKP-1200x840@diario_abc.png",
+    "date": "2026-12-26T11:14:41+01:00",
+    "image": "https://static.vocento.com/xlsemanal/2026/12/21/xlsemanal-imagenes-2026-huang-nvidia-kNuC-U40944919675uUG-1200x840@RC.jpg",
     "image_source": "ABC",
     "others": []
    },
@@ -774,98 +913,115 @@
     "link": "https://www.abc.es/espana/aragon/concejal-detenido-forestalia-guardaba-casa-pen-sobre-20261226010843-nt.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
-    "date": "2026-12-26T07:54:25+01:00",
+    "date": "2026-12-26T11:00:47+01:00",
     "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/1503975679-RfnhG00ESXfOqXWNrZKbeBJ-1200x840@diario_abc.jpg",
     "image_source": "ABC",
     "others": []
    },
    {
-    "title": "Pedro Rollán, el valor seguro de Feijóo con altas dosis de ironía",
-    "summary": "Nadie había cuestionado el nombre de Pedro Rollán (Madrid, 57 años). Las dudas que surgían dentro del PP mirando al Congreso de los Diputados, los pros y contras de las posibles candidatas –siempre hubo mujeres en las quinielas– no existían en el Senado. Todo el mundo veía «a Pedro repitiendo». Tampoco las tuvo Alberto Núñez Feijóo. Hizo gala de una máxima en su carrera política, que además ha…",
+    "title": "Las siete claves de un discurso que marca deberes al nuevo Gobierno",
+    "summary": "En la Zarzuela saben que la Nochebuena no admite discursos de sobremesa largos, pero este año el recorte de extensión ha ido acompañado de un aumento de calado con la cuestión socioeconómica como mensaje principal.Con apenas 1.173 palabras —un 23 por ciento por debajo de la media de sus trece mensajes desde 2014 y muy lejos de las 1.809 de 2024—, Don Felipe consolida un formato sintético iniciado…",
     "source": "ABC",
-    "link": "https://www.abc.es/espana/pedro-rollan-valor-seguro-feijoo-altas-dosis-20261226010838-nt.html",
+    "link": "https://www.abc.es/espana/casa-real/siete-claves-discurso-marca-deberes-nuevo-gobierno-20261226010728-nt.html",
     "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
-    "date": "2026-12-26T07:53:00+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/26/1522013962-RBxTRcFKla5n8ye8qRAWUzO-1200x840@diario_abc.jpg",
+    "date": "2026-12-26T10:45:42+01:00",
+    "image": "https://s1.abcstatics.com/abc/www/multimedia/espana/2026/12/25/image%20(1)-Rqm8tdS3g5qllpbpVb7PDKP-1200x840@diario_abc.png",
     "image_source": "ABC",
     "others": []
    },
    {
-    "title": "Si el móvil de Reyes es para fotos, estos modelos con teleobjetivo en AliExpress entran en lista",
-    "summary": "Con los Reyes a la vuelta de la esquina, el móvil vuelve a colarse en muchas cartas, y la cámara suele ser lo primero por lo que preguntamos. Por eso he querido buscar en AliExpress modelos con teleobjetivo , la lente que acerca lo que tenemos lejos sin perder tanto detalle como cuando ampliamos la foto con los dedos.Para acertar, lo primero es mirar los aumentos. Un zoom de 3x viene muy bien…",
-    "source": "ABC",
-    "link": "https://www.abc.es/favorito/moviles-con-teleobjetivo-por-menos-de-800-euros-xiaomi-nothing-vivo-reyes-20261223061301-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Rockstar no se ha inventado los monos salvajes de 'GTA 6': Florida tiene los suyos gracias a una disparatada ocurrencia",
+    "summary": "Fauna invasora - La introducción de primates asiáticos durante los años 30 originó una población de monos salvajes cuya expansión ha generado problemas ambientales y riesgos para la salud humana Las trampas destinadas a reducir la población de macacos de Silver Springs acabaron atrapando también a sus responsables en una polémica que paralizó las capturas. La Universidad de Florida explica que…",
+    "source": "elDiario.es",
+    "link": "https://www.eldiario.es/spin/mundo-animal/rockstar-no-inventado-monos-salvajes-gta-6-florida-gracias-disparatada-ocurrencia-pm_1_13731446.html",
+    "why": "Elegimos elDiario.es porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
-    "date": "2026-12-26T06:13:01+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/favorito/2026/12/23/moviles-con-teleobjetivo-por-menos-de-800-euros-xiaomi-nothing-vivo-reyes-portada-RIkDmTVSkeVTmmCwYHVNGmN-1200x840@diario_abc.jpg",
-    "image_source": "ABC",
-    "others": []
-   },
-   {
-    "title": "Una decisión religiosa de hace 1.700 años desajusta los datos económicos y el calendario escolar",
-    "summary": "En 2027, la Semana Santa será la más temprana desde hace once años . El domingo de Ramos caerá el 21 de marzo y el domingo de Resurrección el 28 de marzo. Por tanto, el periodo comprendido entre los Reyes y Pascua será el más corto desde 2016 , un fenómeno que no volverá a repetirse hasta 2032. Todo este baile de fechas se remonta al Concilio de Nicea, celebrado en el año 325 . Hoy, 1.700 años…",
-    "source": "infoLibre",
-    "link": "https://www.infolibre.es/economia-y-sociedad/decision-religiosa-1-700-anos-desajusta-datos-economicos-calendario-escolar_1_2243277.html",
-    "why": "Elegimos infoLibre porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T05:00:33+00:00",
-    "image": "https://static.infolibre.es/clip/52d00c76-5574-4526-99da-b862c623cca4_16-9-aspect-ratio_default_0.jpg",
-    "image_source": "infoLibre",
-    "others": []
-   },
-   {
-    "title": "Todo lo que quisimos saber en 2026: la crónica del año según las consultas españolas a Wikipedia",
-    "summary": "¿Qué tienen en común Cayetana Álvarez de Toledo, Judeline, Pablo Bustinduy, Vito Quiles y Pedro Porro? Y no, no es un chiste. La respuesta es que todos ellos han sido al menos durante un día de 2026 lo más leído en Wikipedia desde España. Así se puede ver en el repaso día a día que ha hecho infoLibre para ver cómo lo que hemos leído en la enciclopedia digital permite ilustrar cómo ha sido el año…",
-    "source": "infoLibre",
-    "link": "https://www.infolibre.es/medios/quisimos-2026-cronica-ano-consultas-espanolas-wikipedia_1_2243278.html",
-    "why": "Elegimos infoLibre porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T05:00:29+00:00",
-    "image": "https://static.infolibre.es/clip/eef900b0-3140-471d-be1e-54e51fce8859_16-9-aspect-ratio_default_0.jpg",
-    "image_source": "infoLibre",
-    "others": []
-   },
-   {
-    "title": "El nuevo canon del Reina Sofía: 40 obras para los 40 años del museo",
-    "summary": "Del ‘Guernica’ a Nan Goldin, artistas, cineastas, comisarios e historiadores del arte nacidos después de su inauguración escogen sus obras favoritas de la colección del museo, que este año ha celebrado su 40º aniversario. El resultado es una selección iconoclasta y paritaria, con ausencias sorprendentes y nombres inesperados, que refleja el cambio generacional en la forma de mirar el arte",
-    "source": "El País",
-    "link": "https://elpais.com/babelia/2026-12-26/el-nuevo-canon-del-reina-sofia-40-obras-para-los-40-anos-del-museo.html",
-    "why": "Elegimos El País porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T04:30:00+00:00",
-    "image": "https://imagenes.elpais.com/resizer/v2/VXQDTUS3YZBMBC642CC7XZO4F4.jpg?auth=7c3ea8c383d597eb586505c0047a9bca3a0ec5ff37616e8a874dde8fac93b98e",
-    "image_source": "El País",
+    "date": "2026-12-26T09:01:00+00:00",
+    "image": "https://static.eldiario.es/clip/a8c6d272-9cff-4d7a-9d5c-750d12fa5b2b_16-9-discover-aspect-ratio_default_0_x1026y187.jpg",
+    "image_source": "elDiario.es",
     "others": []
    }
   ],
   "international": [
    {
-    "title": "Kim Jong Un inaugura un nuevo complejo turístico de esquí en el norte del país",
-    "summary": "El recinto de deportes de invierno incluye pistas de esquí, alojamientos, centros de servicios y espacios comerciales y de restauración y se ha construido en un entorno boscoso próximo al monte Peaktu",
+    "title": "Irán afirma que seis petroleros chocaron contra minas en el estrecho de Ormuz",
+    "summary": "En lo que va diciembre se han registrado 37 incidentes en el golfo Pérsico, el estrecho de Ormuz y el golfo de Omán, lo que muestra una tendencia al alza, al pasar de 14 en agosto a 22 en septiembre y 34 en noviembre",
     "source": "La Razón",
-    "link": "https://www.larazon.es/internacional/kim-jong-inaugura-nuevo-complejo-turistico-esqui-norte-pais_202612266b2f6e36187d0d4959bfb105.html",
-    "why": "Elegimos La Razón porque ofrece un resumen más completo, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
+    "link": "https://www.larazon.es/internacional/iran-afirma-que-seis-petroleros-chocaron-minas-estrecho-ormuz_202612266b2f9303e379b114e4e4a455.html",
+    "why": "Elegimos La Razón porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 4,
-    "date": "2026-12-26T08:35:39+01:00",
-    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/26/930EDBDF-9F23-43C2-8F13-32087B7267F3/96.jpg?crop=779,438,x0,y41&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
+    "date": "2026-12-26T11:12:39+01:00",
+    "image": "https://fotografias-2.larazon.es/clipping/cmsimages02/2026/12/25/26894D8A-E9CB-4E72-B918-84965AD6C20B/96.jpg?crop=1920,1080,x0,y80&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
     "image_source": "La Razón",
     "others": [
      {
       "source": "Infobae",
-      "title": "El dictador norcoreano Kim Jong-un inauguró un complejo de esquí “revolucionario” cerca de la frontera con China",
-      "link": "https://www.infobae.com/america/mundo/2026/12/26/el-dictador-norcoreano-kim-jong-un-inauguro-un-complejo-de-esqui-revolucionario-cerca-de-la-frontera-con-china/"
+      "title": "El régimen de Irán afirmó que seis petroleros chocaron contra minas en el estrecho de Ormuz",
+      "link": "https://www.infobae.com/america/mundo/2026/12/26/el-regimen-de-iran-afirmo-que-seis-petroleros-chocaron-contra-minas-en-el-estrecho-de-ormuz/"
+     },
+     {
+      "source": "laSexta",
+      "title": "Guerra en Irán en directo | El estrecho de Ormuz vuelve a arder: Irán cifra en seis los petroleros incendiados en las últimas horas",
+      "link": "https://www.lasexta.com/noticias/internacional/guerra-iran-directo-eisenkot-felicita-navidad-cristianos-tierra-santa-sois-parte-integral-historia-israeli_202612256b2e2709a7447d0a78c9caaf.html"
+     },
+     {
+      "source": "Europa Press",
+      "title": "Un tercer petrolero se incendia tras impactar contra una mina marítima en el este del estrecho de Ormuz",
+      "link": "https://www.europapress.es/internacional/noticia-tercer-petrolero-incendia-impactar-contra-mina-maritima-estrecho-ormuz-20261226111307.html"
+     }
+    ],
+    "also": []
+   },
+   {
+    "title": "Mortíferas inundaciones en Ecuador: los deslizamientos de lodo dejan al menos 17 muertos",
+    "summary": "Las lluvias obligan a suspender las operaciones de la mayor refinería del país mientras Perú y Paraguay también sufren graves inundaciones",
+    "source": "Euronews",
+    "link": "https://es.euronews.com/2026/12/26/mortiferas-inundaciones-en-ecuador-los-deslizamientos-de-lodo-dejan-al-menos-17-muertos",
+    "why": "Elegimos Euronews porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-26T11:01:59+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/26/6b2f7624bd8c7.r_d.1914-1553-1188.jpeg",
+    "image_source": "La Vanguardia",
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "Las fuertes lluvias en Ecuador dejan al menos 17 muertos",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717072/fuertes-lluvias-ecuador-dejan-17-muertos.html"
+     },
+     {
+      "source": "DW Español",
+      "title": "Al menos 17 muertos en Ecuador por lluvias asociadas a El Niño",
+      "link": "https://www.dw.com/es/al-menos-17-muertos-en-ecuador-por-lluvias-asociadas-a-el-niño/a-80296571?maca=spa-rss-sp-top-547-rdf"
+     },
+     {
+      "source": "HuffPost",
+      "title": "Al menos 17 muertos por los deslizamientos de tierra provocados por las fuertes lluvias en Ecuador",
+      "link": "https://www.huffingtonpost.es/global/al-17-muertos-deslizamientos-tierra-provocados-fuertes-lluvias-ecuador-f202612.html"
+     }
+    ],
+    "also": []
+   },
+   {
+    "title": "Al menos 14 muertos y ocho heridos en el incendio de una residencia de ancianos en el sur de Brasil",
+    "summary": "Los bomberos han logrado controlar las llamas y continúan buscando posibles víctimas entre los escombros del edificio en la localidad costera de Porto Belo Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f8f75e9cf4a4e218b45a5.html",
+    "why": "Elegimos El Mundo porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-26T11:01:40+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982791641499.jpg",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "laSexta",
+      "title": "Al menos 13 muertos por un incendio en una residencia de mayores en el sur de Brasil en Navidad",
+      "link": "https://www.lasexta.com/noticias/internacional/menos-13-muertos-incendio-mayores-sur-brasil-navidad_202612266b2f77fde379b114e4e49968.html"
      },
      {
       "source": "El Confidencial",
-      "title": "Kim Jong Un inaugura un nuevo complejo turístico de esquí en el norte del país",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-26/kim-jong-un-complejo-esqui-1tps_4494152/"
-     },
-     {
-      "source": "La Vanguardia",
-      "title": "Kim Jong Un inaugura un complejo de esquí junto a la frontera china",
-      "link": "https://www.lavanguardia.com/internacional/20261226/11717054/kim-jong-inaugura-complejo-esqui-frontera-china.html"
+      "title": "Al menos 13 muertos y ocho heridos tras un incendio en una residencia de ancianos en el sur de Brasil",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-26/incendio-residencia-ancianos-porto-belo-1tps_4494154/"
      }
     ]
    },
@@ -890,9 +1046,6 @@
       "title": "Rusia y Ucrania se acusan de violar el alto el fuego navideño en su primer día",
       "link": "https://es.euronews.com/2026/12/25/rusia-y-ucrania-se-acusan-de-violar-el-alto-el-fuego-navideno-en-su-primer-dia"
      }
-    ],
-    "also": [
-     "https://www.france24.com/es/video/20261226-ucrania-celebra-la-navidad-bajo-una-tregua-marcada-por-la-desconfianza"
     ]
    },
    {
@@ -919,14 +1072,78 @@
     ]
    },
    {
-    "title": "Sheikh Hasina volverá a Bangladesh pese a su condena a muerte, anuncia su partido",
-    "summary": "La ex primera ministra Sheikh Hasina planea regresar a Bangladesh el 28 de diciembre, pese a haber sido condenada a muerte por crímenes de lesa humanidad, según su partido, hoy apartado del poder. Tras más de dos años de exilio en India, su posible retorno ha agravado las tensiones políticas en el país, donde al menos 26 personas han muerto en enfrentamientos desde noviembre.",
+    "title": "El dictador norcoreano Kim Jong-un inauguró un complejo de esquí “revolucionario” cerca de la frontera con China",
+    "summary": "Las imágenes difundidas por el régimen mostraron al líder de Corea del Norte acompañado por su esposa, su hija adolescente y posible sucesora, y altos dirigentes del Ejército",
+    "source": "Infobae",
+    "link": "https://www.infobae.com/america/mundo/2026/12/26/el-dictador-norcoreano-kim-jong-un-inauguro-un-complejo-de-esqui-revolucionario-cerca-de-la-frontera-con-china/",
+    "why": "Elegimos Infobae porque tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
+    "covered_by": 3,
+    "date": "2026-12-26T04:08:29+00:00",
+    "image": "https://www.infobae.com/resizer/v2/GV2ORCFCZJHSXKLAQHY2FS23BM.JPG?auth=19510ccc1b219e34a40efd24e9ba2511f08977ee006f8974e6156fc67e43cb2c&smart=true&width=4056&height=2649",
+    "image_source": "Infobae",
+    "others": [
+     {
+      "source": "El Confidencial",
+      "title": "Kim Jong Un inaugura un nuevo complejo turístico de esquí en el norte del país",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-26/kim-jong-un-complejo-esqui-1tps_4494152/"
+     },
+     {
+      "source": "La Vanguardia",
+      "title": "Kim Jong Un inaugura un complejo de esquí junto a la frontera china",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717054/kim-jong-inaugura-complejo-esqui-frontera-china.html"
+     }
+    ]
+   },
+   {
+    "title": "China prevé \"caos\" si Trump firma la ley de restricción de chips",
+    "summary": "El ministerio chino de Comercio advirtió que adoptará sin duda “contramedidas firmes” y “defenderá con determinación sus intereses de desarrollo”.",
+    "source": "DW Español",
+    "link": "https://www.dw.com/es/china-prevé-caos-si-trump-firma-la-ley-de-restricción-de-chips/a-80296674?maca=spa-rss-sp-top-547-rdf",
+    "why": "Elegimos DW Español porque tiene un titular claro y sobrio.",
+    "covered_by": 3,
+    "date": "2026-12-26T04:03:00+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+    "image_source": "BBC Mundo",
+    "others": [
+     {
+      "source": "BBC Mundo",
+      "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+      "link": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss"
+     },
+     {
+      "source": "20minutos",
+      "title": "China prevé el \"caos\" en cadenas de suministro si Trump firma la ley de restricción de chips",
+      "link": "https://www.20minutos.es/internacional/china-preve-caos-cadenas-suministro-si-trump-firma-ley-restriccion-chips_7077846_0.html"
+     }
+    ]
+   },
+   {
+    "title": "Informe desde Asunción: Río Paraguay alcanza récord histórico por estragos de El Niño",
+    "summary": "El río Paraguay llegó a los 9,03 metros en Asunción y superó el máximo registrado en 1983. Más de 45.000 familias han sido afectadas por las inundaciones que el fenómeno de El Niño ha provocado en el territorio paraguayo, y 28 personas han perdido la vida, directa o indirectamente, en el marco de la crisis climática. Según el reporte del Gobierno nacional, en un solo día más de 2.000 personas…",
     "source": "France 24",
-    "link": "https://www.france24.com/es/video/20261225-heikh-hasina-volver%C3%A1-a-bangladesh-pese-a-su-condena-a-muerte-anuncia-su-partido",
+    "link": "https://www.france24.com/es/video/20261226-informe-desde-asunci%C3%B3n-r%C3%ADo-paraguay-alcanza-r%C3%A9cord-hist%C3%B3rico-por-estragos-de-el-ni%C3%B1o",
     "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-25T20:46:20+00:00",
-    "image": "https://s.france24.com/media/display/b7c33510-00a0-11f2-bb6d-dda51d11c6f2/w:1024/p:16x9/ES-20261225-141117-141307-CS.jpg",
+    "date": "2026-12-26T00:27:03+00:00",
+    "image": "https://s.france24.com/media/display/e6d8ce82-00be-11f2-a0a5-b345180e84f4/w:1024/p:16x9/ES-20261225-183610-183750-CS.jpg",
+    "image_source": "France 24",
+    "others": [
+     {
+      "source": "RFI Español",
+      "title": "El río Paraguay supera altura récord y profundiza la emergencia del fenómeno de El Niño",
+      "link": "https://www.rfi.fr/es/programas/noticias-de-am%C3%A9rica/20261226-el-r%C3%ADo-paraguay-supera-altura-r%C3%A9cord-y-profundiza-la-emergencia-del-fen%C3%B3meno-de-el-ni%C3%B1o"
+     }
+    ]
+   },
+   {
+    "title": "Sheikh Hasina prepara su regreso a Bangladesh en medio de tensiones políticas y una condena a muerte",
+    "summary": "La ex primera ministra bangladesí Sheikh Hasina tiene previsto regresar a su país el 28 de diciembre de 2026, después de más de dos años de exilio en India. Su decisión se produce en medio de las tensiones políticas, con enfrentamientos entre sus simpatizantes y las fuerzas de seguridad, un partido prohibido y una sentencia de muerte en su contra por la represión de las protestas estudiantiles de…",
+    "source": "France 24",
+    "link": "https://www.france24.com/es/asia-pac%C3%ADfico/20261225-sheikh-hasina-prepara-su-regreso-a-bangladesh-en-medio-de-tensiones-pol%C3%ADticas-y-una-condena-a-muerte",
+    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-25T18:56:01+00:00",
+    "image": "https://s.france24.com/media/display/a93e3c3e-0090-11f2-9b27-c96e65c7c051/w:1024/p:16x9/AP26337197460786-1.jpg",
     "image_source": "France 24",
     "others": [
      {
@@ -937,20 +1154,38 @@
     ]
    },
    {
-    "title": "Al menos 13 muertos por un incendio en una residencia de mayores en el sur de Brasil en Navidad",
-    "summary": "Los detalles: Las autoridades investigan las causas del fuego, que también dejó ocho heridos en la localidad de Porto Belo, en el estado de Santa Catarina.",
-    "source": "laSexta",
-    "link": "https://www.lasexta.com/noticias/internacional/menos-13-muertos-incendio-mayores-sur-brasil-navidad_202612266b2f77fde379b114e4e49968.html",
-    "why": "Elegimos laSexta porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "title": "Indignación por un 'selfie' de policías israelíes junto a una mujer palestina inconsciente",
+    "summary": "Su hijo contó que los agentes registraron la casa hace unas semanas sin encontrar nada, golpearon a su madre, enferma del corazón, se hicieron la foto con ella y la publicaron \"con orgullo, como si hubieran sometido a un enemigo\" y no avisaron a una ambulancia Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f86e4e4d4d82d7c8b4571.html",
+    "why": "Elegimos El Mundo porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
     "covered_by": 2,
-    "date": "2026-12-26T09:17:01+01:00",
-    "image": "https://fotografias.lasexta.com/clipping/cmsimages02/2026/12/26/30C25D3C-CB8F-45EA-8607-95A91C7C19DE/incendio-residencia-brasil_96.jpg?crop=1920,1080,x0,y99&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
-    "image_source": "laSexta",
+    "date": "2026-12-26T10:41:14+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982780284200.jpg",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "Indignación en Israel por un selfie de dos policías junto a una palestina inconsciente",
+      "link": "https://www.20minutos.es/internacional/indignacion-israel-por-un-selfie-dos-policias-junto-una-palestina-inconsciente_7077845_0.html"
+     }
+    ]
+   },
+   {
+    "title": "Trump arremete contra los demócratas y los inmigrantes en su felicitación de Navidad",
+    "summary": "El mandatario publicó un mensaje, como suele hacer, en su red social, Truth Social, para desear feliz Navidad, excepto a aquellos que \"roban, asesinan y matan a inocentes sin ninguna razón\" a menos que \"sus cerebros están revueltos, confundidos y enfermos\" Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f627fe9cf4af2388b456d.html",
+    "why": "Elegimos El Mundo porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-26T07:46:47+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982675571701.jpg",
+    "image_source": "El Mundo",
     "others": [
      {
       "source": "El Confidencial",
-      "title": "Al menos 13 muertos y ocho heridos tras un incendio en una residencia de ancianos en el sur de Brasil",
-      "link": "https://www.elconfidencial.com/mundo/2026-12-26/incendio-residencia-ancianos-porto-belo-1tps_4494154/"
+      "title": "Trump arremete contra demócratas e inmigrantes en su felicitación de Navidad",
+      "link": "https://www.elconfidencial.com/mundo/2026-12-25/trump-navidad-inmigracion-criminalidad-1tps_4494137/"
      }
     ]
    },
@@ -969,6 +1204,24 @@
       "source": "Infobae",
       "title": "Egipto pidió al Consejo de Seguridad de la ONU frenar la expansión regional de la guerra en Sudán",
       "link": "https://www.infobae.com/america/mundo/2026/12/26/egipto-pidio-al-consejo-de-seguridad-de-la-onu-frenar-la-expansion-regional-de-la-guerra-en-sudan/"
+     }
+    ]
+   },
+   {
+    "title": "Un ataque de Boko Haram en Chad mata a 56 soldados y hiere a 145",
+    "summary": "Un comunicado del ejército indica que 200 insurgentes murieron durante los combates y otros 79 resultaron heridos Leer",
+    "source": "El Mundo",
+    "link": "https://www.elmundo.es/internacional/2026/12/26/6b2f78dbe85ecedd0c8b456d.html",
+    "why": "Elegimos El Mundo porque incluye datos concretos, tiene un titular claro y sobrio. La Vanguardia aporta menos detalle.",
+    "covered_by": 2,
+    "date": "2026-12-26T09:20:45+01:00",
+    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/26/17982731890426.jpg",
+    "image_source": "El Mundo",
+    "others": [
+     {
+      "source": "La Vanguardia",
+      "title": "Boko Haram mata a 56 soldados y hiere a 145 en Chad",
+      "link": "https://www.lavanguardia.com/internacional/20261226/11717105/boko-haram-mata-soldados-chad.html"
      }
     ]
    },
@@ -1009,25 +1262,6 @@
     ]
    },
    {
-    "title": "Al menos 17 muertos en Ecuador por lluvias asociadas a El Niño",
-    "summary": "Las autoridades ecuatorianas declararon hace una semana emergencia nacional por 90 días ante los fuertes aguaceros en todo el país.",
-    "source": "DW Español",
-    "link": "https://www.dw.com/es/al-menos-17-muertos-en-ecuador-por-lluvias-asociadas-a-el-niño/a-80296571?maca=spa-rss-sp-top-547-rdf",
-    "why": "Elegimos DW Español porque incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-26T01:05:00+00:00",
-    "image": null,
-    "image_source": null,
-    "others": [
-     {
-      "source": "HuffPost",
-      "title": "Al menos 17 muertos por los deslizamientos de tierra provocados por las fuertes lluvias en Ecuador",
-      "link": "https://www.huffingtonpost.es/global/al-17-muertos-deslizamientos-tierra-provocados-fuertes-lluvias-ecuador-f202612.html"
-     }
-    ],
-    "also": []
-   },
-   {
     "title": "Las buenas noticias a nivel internacional en un 2026 marcado por los conflictos y la caída de la ayuda humanitaria",
     "summary": "El año 2026 se acerca a su final tras doce meses marcados por el aumento de los conflictos, alcanzando un año más su máximo desde la Segunda Guerra Mundial, y la continuada bajada de los niveles de ayuda internacional al desarrollo, en un contexto de crecientes necesidades que está acentuando una hiperpriorización ya muy marcada durante el último lustro.",
     "source": "Europa Press",
@@ -1038,6 +1272,25 @@
     "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226090250_120.jpg",
     "image_source": "Europa Press",
     "others": []
+   },
+   {
+    "title": "Un año del naufragio de Indonesia en el que fallecieron un padre y tres niños españoles",
+    "summary": "La investigación atribuyó la tragedia a la falta de formación de la tripulación y acabó con condenas para dos responsables y el dueño de la agencia turística",
+    "source": "El Confidencial",
+    "link": "https://www.elconfidencial.com/mundo/2026-12-26/naufragio-komodo-familia-espanola-1tps_4494168/",
+    "why": "Elegimos El Confidencial porque tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-26T09:36:00+01:00",
+    "image": "https://images.ecestaticos.com/n23blgG1DBjvl9_JRUmUuFD4GB8=/0x0:2272x1515/1600x900/filters:fill(white):format(jpg)/f.elconfidencial.com%2Foriginal%2F5d9%2F394%2F24f%2F5d939424f30b669b6348efca893b1023.jpg",
+    "image_source": "El Confidencial",
+    "others": [
+     {
+      "source": "20minutos",
+      "title": "Un año del trágico naufragio de Indonesia en el que fallecieron un padre y tres niños españoles",
+      "link": "https://www.20minutos.es/nacional/un-ano-tragico-naufragio-indonesia-que-fallecieron-un-padre-tres-ninos-espanoles_7077829_0.html"
+     }
+    ],
+    "also": []
    },
    {
     "title": "Al menos 19 muertos y 12 heridos en Nigeria por una estampida en un reparto de alimentos",
@@ -1054,24 +1307,6 @@
       "source": "20minutos",
       "title": "Al menos 19 muertos y 12 heridos en una estampida durante un reparto navideño de alimentos en Nigeria",
       "link": "https://www.20minutos.es/internacional/menos-19-muertos-12-heridos-una-estampida-durante-un-reparto-navideno-alimentos-nigeria_7077768_0.html"
-     }
-    ]
-   },
-   {
-    "title": "China prevé \"caos\" si Trump firma la ley de restricción de chips",
-    "summary": "El ministerio chino de Comercio advirtió que adoptará sin duda “contramedidas firmes” y “defenderá con determinación sus intereses de desarrollo”.",
-    "source": "DW Español",
-    "link": "https://www.dw.com/es/china-prevé-caos-si-trump-firma-la-ley-de-restricción-de-chips/a-80296674?maca=spa-rss-sp-top-547-rdf",
-    "why": "Elegimos DW Español porque tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-26T04:03:00+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
-    "image_source": "BBC Mundo",
-    "others": [
-     {
-      "source": "BBC Mundo",
-      "title": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
-      "link": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss"
      }
     ]
    },
@@ -1125,24 +1360,6 @@
     "others": []
    },
    {
-    "title": "Eisenkot convoca una reunión del Consejo de Seguridad Nacional ante la violencia antiárabe",
-    "summary": "Ha advertido, en una aparente alusión a Netanyahu, de que \"no se puede intentar apagar un fuego con una mano mientras se sigue avivando con la otra\" Leer",
-    "source": "El Mundo",
-    "link": "https://www.elmundo.es/internacional/2026/12/25/6b2eae1ffdddff941d8b45a3.html",
-    "why": "Elegimos El Mundo porque tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-25T18:55:59+01:00",
-    "image": "https://e00-elmundo.uecdn.es/assets/multimedia/imagenes/2026/12/25/17982212536981.jpg",
-    "image_source": "El Mundo",
-    "others": [
-     {
-      "source": "laSexta",
-      "title": "Eisenkot reúne de urgencia al Consejo de Seguridad ante la violencia antiárabe y acusa a Netanyahu de \"avivar el odio\"",
-      "link": "https://www.lasexta.com/noticias/internacional/eisenkot-reune-urgencia-consejo-seguridad-violencia-antiarabe-acusa-netanyahu-avivar-odio-acusa-netanyahu-avivar-odio_202612256b2ea0a1182d56027db8905a.html"
-     }
-    ]
-   },
-   {
     "title": "Desde el 'six seven' hasta 'farmear aura': las expresiones de la jerga juvenil más usadas en 2026",
     "summary": "Estas expresiones procedentes de los videojuegos y redes sociales como TikTok incluyen palabras como 'looksmaxxing', 'lore' o el viral '6-7' y dominan las conversaciones de los más jóvenes en España en 2026 creando una brecha generacional entre ellos y los adultos.",
     "source": "Euronews",
@@ -1177,110 +1394,67 @@
     "image": "https://fotografias-2.larazon.es/clipping/cmsimages01/2026/06/08/6E2F5EDB-BF10-4D14-8E0C-B81A41538390/96.jpg?crop=1920,1080,x0,y100&amp;width=1200&amp;height=675&amp;optimize=low&amp;format=webply",
     "image_source": "La Razón",
     "others": []
-   },
-   {
-    "title": "Informe desde Asunción: Río Paraguay alcanza récord histórico por estragos de El Niño",
-    "summary": "El río Paraguay llegó a los 9,03 metros en Asunción y superó el máximo registrado en 1983. Más de 45.000 familias han sido afectadas por las inundaciones que el fenómeno de El Niño ha provocado en el territorio paraguayo, y 28 personas han perdido la vida, directa o indirectamente, en el marco de la crisis climática. Según el reporte del Gobierno nacional, en un solo día más de 2.000 personas…",
-    "source": "France 24",
-    "link": "https://www.france24.com/es/video/20261226-informe-desde-asunci%C3%B3n-r%C3%ADo-paraguay-alcanza-r%C3%A9cord-hist%C3%B3rico-por-estragos-de-el-ni%C3%B1o",
-    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T00:27:03+00:00",
-    "image": "https://s.france24.com/media/display/e6d8ce82-00be-11f2-a0a5-b345180e84f4/w:1024/p:16x9/ES-20261225-183610-183750-CS.jpg",
-    "image_source": "France 24",
-    "others": []
-   },
-   {
-    "title": "Perú: letal alud deja ya más de 70 muertos, otros derrumbes mantienen varados a cientos de personas",
-    "summary": "Este viernes 25 de diciembre ascendió a 73 la cifra de fallecidos por el alud de lodo y rocas que cayó el lunes sobre una carretera en el sur de los Andes peruanos, según informaron las autoridades locales. Otros huaicos, como llaman a estos derrumbes en Perú, han dejado a cientos de personas varadas en los departamentos de Lima y Arequipa.",
-    "source": "France 24",
-    "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-per%C3%BA-letal-alud-deja-ya-m%C3%A1s-de-70-muertos-otros-derrumbes-mantienen-varados-a-cientos-de-personas",
-    "why": "Elegimos France 24 porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T00:26:46+00:00",
-    "image": "https://s.france24.com/media/display/e406fedc-00c2-11f2-b240-c96e65c7c051/w:1024/p:16x9/2026-12-25T005939Z-1482857723-RC2DEPA9VRMM-RTRMADP-3-PERU-WEATHER.jpg",
-    "image_source": "France 24",
-    "others": []
-   },
-   {
-    "title": "Un hombre tira por el balcón a las bebés de su expareja en Francia: una ha fallecido y la otra está muy grave",
-    "summary": "El hombre, que había regresado al domicilio de su expareja tras varios meses alejado, está acusado de homicidio voluntario e intento de homicidio agravado.",
-    "source": "20minutos",
-    "link": "https://www.20minutos.es/internacional/un-hombre-tira-por-balcon-las-dos-bebes-su-expareja-francia-una-ha-fallecido-otra-esta-muy-grave_7077792_0.html",
-    "why": "Elegimos 20minutos porque tiene un titular claro y sobrio. laSexta usa un tono más sensacionalista.",
-    "covered_by": 2,
-    "date": "2026-12-25T21:46:00+01:00",
-    "image": "https://imagenes.20minutos.es/files/image_1920_1080/uploads/imagenes/2022/10/15/policia-francia.jpeg",
-    "image_source": "20minutos",
-    "others": [
-     {
-      "source": "laSexta",
-      "title": "Brutal agresión de un hombre a las bebés de su expareja en Francia: mata a una y hiere grave a la otra tras arrojarlas por el balcón de un tercer piso",
-      "link": "https://www.lasexta.com/noticias/internacional/brutal-agresion-hombre-bebes-expareja-francia-mata-hiere-grave-otra-arrojarlas-balcon-tercer-piso_202612256b2ee47da7447d0a78ca1670.html"
-     }
-    ]
-   },
-   {
-    "title": "Serbia decide si revalida el nuevo rumbo en unas presidenciales en pleno shock por la explosión de Baric",
-    "summary": "Serbia vivirá este domingo sus segundas elecciones en tan solo dos meses, con una cita presidencial en la que el país tendrá ante sí la opción de revalidar el rumbo político tomado en las elecciones legislativas de finales de octubre, marcadas por la caída del Partido Progresista Serbio (SNS) del expresidente Aleksandar Vucic, y en pleno shock nacional por la explosión de la fabrica de armamento…",
-    "source": "Europa Press",
-    "link": "https://www.europapress.es/internacional/noticia-serbia-decide-si-revalida-nuevo-rumbo-presidenciales-pleno-shock-explosion-baric-20261226082958.html",
-    "why": "Elegimos Europa Press porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T07:29:58+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261226082958_120.jpg",
-    "image_source": "Europa Press",
-    "others": []
-   },
-   {
-    "title": "Bajo los adoquines, ¿el choque de civilizaciones?",
-    "summary": "Cuando los jóvenes parisinos de mayo del 68 que levantaron el pavimento de sus calles para improvisar barricadas contra la Policía encontraron arena, exclamaron: «Sous les pavés, la plage!», («¡Bajo los adoquines, la playa!»). El grito celebraba lo que creían un augurio de que, si destruían un sistema que consideraban perverso, algo nuevo, puro y mejor surgiría solo.Sin embargo, la historia rara…",
-    "source": "ABC",
-    "link": "https://www.abc.es/internacional/juan-luis-lopez-aranguren-bajo-adoquines-choque-civilizaciones-20261226010446-nt.html",
-    "why": "Elegimos ABC porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-26T01:09:13+01:00",
-    "image": "https://s1.abcstatics.com/abc/www/multimedia/internacional/2026/10/26/francia6-RNq2a7vaLAftJ7BRza4uV7L-1200x840@diario_abc.JPG",
-    "image_source": "ABC",
-    "others": []
    }
   ],
   "barcelona": [
    {
-    "title": "Barcelona ha executat el 53 % dels projectes dels pressupostos participatius",
-    "summary": "A mig any d’acabar el mandat, l’Ajuntament de Barcelona ha executat el 53 % dels treballs dels 76 projectes dels pressupostos participatius del període 2024-2027, el doble respecte a l’abril d’enguany. Actualment, ja s’han completat del tot nou d’aquests projectes, entre els quals destaca la rehabilitació del Centre de Formació de Persones Adultes Madrid i […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/politica/pressupostos-participatius-barcelona-executa-53-per-cent/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio. Ajuntament de Barcelona usa un tono más sensacionalista.",
-    "covered_by": 2,
-    "date": "2026-12-25T10:20:09+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2024/01/gotic-aerea-100124.jpg",
-    "image_source": "Betevé",
+    "title": "Guillem Pujol i Laura Rodríguez mantenen el domini a la Copa Nadal",
+    "summary": "Guillem Pujol i Laura Rodríguez han revalidat el triomf a la Copa Nadal celebrada al port de Barcelona. Els dos nedadors s’han imposat als més de 400 participants de la 117a edició. La prova consisteix en nedar 200 metres en aigües obertes.",
+    "source": "Ara",
+    "link": "https://www.ara.cat/esports/guillem-pujol-laura-rodriguez-mantenen-domini-copa-nadal_25_5953804.html",
+    "why": "Elegimos Ara porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 4,
+    "date": "2026-12-25T12:39:49+00:00",
+    "image": "https://static1.ara.cat/clip/7c5b6c5d-40fb-46ae-b1df-8f8e31b2f43a_source-aspect-ratio_default_0.jpg",
+    "image_source": "Ara",
     "others": [
      {
-      "source": "Ajuntament de Barcelona",
-      "title": "[INCLOU MATERIAL AUDIOVISUAL] L’Ajuntament assoleix el 53% de l’execució del conjunt dels projectes dels pressupostos participatius 2024-2027",
-      "link": "https://ajuntament.barcelona.cat/premsa/2026/12/25/inclou-material-audiovisual-lajuntament-assoleix-el-53-de-lexecucio-del-conjunt-dels-projectes-dels-pressupostos-participatius-2024-2027/"
+      "source": "El Punt Avui",
+      "title": "Guillem Pujol i Laura Rodríguez revaliden triomf en la 117a copa Nadal",
+      "link": "http://www.lesportiudecatalunya.cat/mes-esport/article/2701081-guillem-pujol-i-laura-rodriguez-revaliden-triomf-en-la-117a-copa-nadal.html"
+     },
+     {
+      "source": "El Nacional",
+      "title": "Guillem Pujol i Laura Rodríguez regnen de nou en una Copa Nadal amb més de 400 participants",
+      "link": "https://www.elnacional.cat/ca/esports/guillem-pujol-laura-rodriguez-regnen-nou-en-copa-nadal-mes-400-participants_1745181_102.html"
+     },
+     {
+      "source": "Metrópoli Abierta",
+      "title": "Casi 300 personas se lanzan al agua en la tradicional Copa Nadal de Barcelona",
+      "link": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261225/personas-lanzan-agua-tradicional-copa-nadal-barcelona/1003742823461_0.html"
+     }
+    ],
+    "also": []
+   },
+   {
+    "title": "CNT convoca una huelga para el día 31 de diciembre en los teatros Goya y Condal de Barcelona",
+    "summary": "Además de reclamar el respeto a los descansos de los trabajadores, el sindicato pide mejoras salariales y “el fin de la temporalidad injustificada en los teatros gestionados por el Grup Focus”",
+    "source": "La Vanguardia Barcelona",
+    "link": "https://www.lavanguardia.com/cultura/20261225/11717037/cnt-convoca-huelga-dia-31-diciembre-teatros-goya-condal-barcelona.html",
+    "why": "Elegimos La Vanguardia Barcelona porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 2,
+    "date": "2026-12-25T20:59:25+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2024/09/06/66daf765b3d7a.r_d.3312-2864-748.jpeg",
+    "image_source": "La Vanguardia Barcelona",
+    "others": [
+     {
+      "source": "Metrópoli Abierta",
+      "title": "Los trabajadores de los teatros Goya y Comtal se plantan y harán huelga en Nochevieja: \"La cultura se vende a precio de oro\"",
+      "link": "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261226/trabajadores-teatros-goya-comtal-plantan-haran-huelga-nochevieja-cultura-vende-precio-oro/1003742823507_0.html"
      }
     ]
    },
    {
-    "title": "Presó provisional i sense fiança per a dos detinguts per presumptament atracar un banc a Barcelona",
-    "summary": "El Tribunal d'Instància de Sant Feliu de Llobregat (Barcelona) ha decretat presó provisional, comunicada i sense fiança per a dos detinguts per presumptament atracar una sucursal bancària a la Palma de Cervelló (Barcelona).",
-    "source": "Europa Press Catalunya",
-    "link": "https://www.aldia.cat/gent/noticia-preso-provisional-sense-fianca-per-dos-detinguts-per-presumptament-atracar-banc-barcelona-20261225155319.html",
-    "why": "Elegimos Europa Press Catalunya porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 2,
-    "date": "2026-12-25T14:53:19+00:00",
-    "image": "https://img.europapress.es/fotoweb/fotonoticia_20261225155319_120.jpg",
-    "image_source": "Europa Press Catalunya",
-    "others": [
-     {
-      "source": "Catalunya Press",
-      "title": "Presó sense fiança per a dos detinguts per un atracament",
-      "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-25/6145457-preso-sense-fianca-per-detinguts-per-atracament"
-     }
-    ]
+    "title": "Rècord fulminant de desembre: l’Observatori Fabra arriba als 22,6 ºC al vespre",
+    "summary": "La tarda de Nadal ja deixava rècords destacables, amb més de 18 a 20 ºC al pla de Barcelona o un rècord absolut al Raval. Les dades eren destacables, però sense rècords centenaris fins que va arribar el vespre. La inversió tèrmica típica de l’anticicló va ser molt destacable el vespre de Nadal. Els valors […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/medi-ambient/record-absolut-desembre-observatori-fabra/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T09:42:31+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2022/06/sortida-sol-juny-2022-Observatori-Fabra-1.jpg",
+    "image_source": "Betevé",
+    "others": []
    },
    {
     "title": "Muere una persona en el incendio de una caravana en la localidad barcelonesa de Cardedeu",
@@ -1299,6 +1473,18 @@
       "link": "https://www.catalunyapress.cat/article/successos-catalunya/2026-12-25/6145403-mor-persona-lincendi-duna-caravana-cardedeu"
      }
     ]
+   },
+   {
+    "title": "Els canelons refrigerats guanyen terreny, però els tradicionals aguanten als mercats",
+    "summary": "Passejar-se aquests dies per la secció de refrigerats de botigues d’alimentació de la ciutat és sinònim d’un tràfec constant de clients emportant-se safates de canelons. Es tracta d’apostar per la tradició gastronòmica per Nadal i Sant Esteve sense l’inconvenient de passar-se hores enrotllant canelons i farcint-los a casa. El 30% dels canelons refrigerats de Catalunya […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/estils-de-vida/canelons-refrigerats-guanyen-terreny-tradicionals-aguanten-mercats/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T09:15:49+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/CANELONS_REFRIGERATS_AMETLLER_01-2026-12-23.jpg",
+    "image_source": "Betevé",
+    "others": []
    },
    {
     "title": "«La meva generació sent nostàlgia per la vida dels ‘boomers’»",
@@ -1373,6 +1559,30 @@
     "others": []
    },
    {
+    "title": "De can Seixanta a can Pistraus: les dites populars i frases fetes genuïnes de Barcelona",
+    "summary": "Sabies que Barcelona té una bona col·lecció de dites i frases fetes que amaguen històries de traca i mocador? Segur que alguna vegada has dit Això sembla can Seixanta! sense tenir ni idea de qui era aquest tal Seixanta. O has enviat algú a can Pistraus, sense saber on l’estàs enviant o a la quinta […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/historia/can-seixanta-can-pistraus-dites-populars-frases-fetes-de-barcelona/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T10:15:35+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/dites-barcelonines-mosaic-2026-12-10.jpg",
+    "image_source": "Betevé",
+    "others": []
+   },
+   {
+    "title": "Alerten que tenir animals s’ha convertit en un repte i un luxe que porta a abandonar-los",
+    "summary": "(ACN) Tenir un animal s’ha convertit en un repte i un luxe per a moltes famílies. Les dificultats per assumir les despeses veterinàries i trobar un pis que els accepti condicionen les adopcions i empenyen algunes persones a renunciar als seus companys. La situació pren especial rellevància per Nadal, quan moltes famílies decideixen adquirir un […]",
+    "source": "Betevé",
+    "link": "https://beteve.cat/societat/animals-companyia-repte-luxe-abandonament/",
+    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T10:01:43+00:00",
+    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/gos-protectora-2026-12-26.jpg",
+    "image_source": "Betevé",
+    "others": []
+   },
+   {
     "title": "Sant Esteve suau, però amb una màxima no tan desorbitada",
     "summary": "Mentre encara païm l’escudella i els rècords d’aquest Nadal, arriba el Sant Esteve i els canelons. Així doncs, la previsió meteorològica per a aquest dissabte, 26 de desembre, anuncia una desinflada tímida de la màxima, tot i que la suavitat i la calma seguiran sent protagonistes. Previsió horària per a Barcelona: Petita davallada del termòmetre […]",
     "source": "Betevé",
@@ -1397,6 +1607,18 @@
     "others": []
    },
    {
+    "title": "Barcelona adaptarà 50 vivendes per prevenir la dependència i millorar l'autonomia personal",
+    "summary": "La Fundació Mutual Mèdica i l'Associació per a la Vida Independent engeguen un projecte pilot que combina l'adaptació de les llars amb la coordinació dels professionals d'atenció primària.",
+    "source": "Catalunya Press",
+    "link": "https://www.catalunyapress.cat/article/barcelona/2026-12-26/6141440-barcelona-adaptar-50-vivendes-per-prevenir-dependncia-i-millorar-lautonomia-personal",
+    "why": "Elegimos Catalunya Press porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T11:00:00+01:00",
+    "image": "https://www.catalunyapress.cat/images/showid/8282598",
+    "image_source": "Catalunya Press",
+    "others": []
+   },
+   {
     "title": "El carrer de Sant Martí que homenatja l'home que va voler que tothom parlés el mateix idioma",
     "summary": "El nomenclàtor de Barcelona amaga nombrosos homenatges a personatges que, d'una manera o una altra, van intentar transformar el món en què vivien. Entre ells trobem un metge polonès que va dedicar bona part de la seva vida a desenvolupar un idioma que permetés a persones de qualsevol nacionalitat comunicar-se entre si. El seu ambiciós projecte no va aconseguir convertir-se en la llengua universal…",
     "source": "El Nacional",
@@ -1406,42 +1628,6 @@
     "date": "2026-12-26T08:55:00+01:00",
     "image": "https://www.elnacional.cat/uploads/s1/50/21/53/16/punts-d-interes-districte-sant-marti29.jpeg",
     "image_source": "El Nacional",
-    "others": []
-   },
-   {
-    "title": "La història de Sant Andreu, a través de l’òpera al Liceu: neix ‘La rosa dels set pètals’",
-    "summary": "Després de l’èxit que va suposar La gata perduda, òpera comunitària que el Liceu va dedicar al barri del Raval, el Gran Teatre reivindicarà la vida del districte de Sant Andreu amb La rosa dels set pètals, una obra que narra la història dels set barris andreuencs i que es podrà veure els propers 4, […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/cultura/opera-liceu-sant-andreu-rosa-set-petals/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T12:56:50+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/opera-set-petals-2026-12-17.jpg",
-    "image_source": "Betevé",
-    "others": []
-   },
-   {
-    "title": "Els Mossos busquen un home de 70 anys desaparegut al districte d’Horta-Guinardó",
-    "summary": "Els Mossos d’Esquadra han fet una crida per trobar l’Eugenio, un home de 70 desaparegut el dilluns 14 de desembre al districte d’Horta-Guinardó. La policia ha publicat la seva fotografia a les xarxes socials i ha detallat la roba que portava el dia de la desaparició: una jaqueta polar de color grana i uns pantalons […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/societat/mossos-desaparegut-home-70-anys-districte-horta-guinardo/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T09:24:36+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/eugenio-desaparegut-horta-2026-12-25.jpg",
-    "image_source": "Betevé",
-    "others": []
-   },
-   {
-    "title": "El 20% dels ascensors de les estacions de Rodalies estan fora de servei",
-    "summary": "La xarxa de Rodalies de Catalunya és un forat negre d’incidències que afecten dia sí i dia també els usuaris que la fan servir per anar a treballar, per anar al metge o per a altres qüestions personals. Però, a banda del maldecap que suposa estar pendent si el tren passarà o no, les estacions … Continued",
-    "source": "El Món",
-    "link": "https://elmon.cat/societat/transports/el-20-dels-ascensors-de-les-estacions-de-rodalies-estan-fora-de-servei-1218031/",
-    "why": "Elegimos El Món porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T09:08:21+00:00",
-    "image": "https://elmon.cat/app/uploads/sites/15/2026/11/hxyxxw_wwaa5nsw.jpeg",
-    "image_source": "El Món",
     "others": []
    },
    {
@@ -1466,6 +1652,30 @@
     "date": "2026-12-25T06:00:28+00:00",
     "image": "https://static1.ara.cat/clip/70857f59-6aba-416f-9a06-39ce07423936_source-aspect-ratio_default_0_x1877y795.jpg",
     "image_source": "Ara",
+    "others": []
+   },
+   {
+    "title": "El 20% dels ascensors de les estacions de Rodalies estan fora de servei",
+    "summary": "La xarxa de Rodalies de Catalunya és un forat negre d’incidències que afecten dia sí i dia també els usuaris que la fan servir per anar a treballar, per anar al metge o per a altres qüestions personals. Però, a banda del maldecap que suposa estar pendent si el tren passarà o no, les estacions … Continued",
+    "source": "El Món",
+    "link": "https://elmon.cat/societat/transports/el-20-dels-ascensors-de-les-estacions-de-rodalies-estan-fora-de-servei-1218031/",
+    "why": "Elegimos El Món porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-25T09:08:21+00:00",
+    "image": "https://elmon.cat/app/uploads/sites/15/2026/11/hxyxxw_wwaa5nsw.jpeg",
+    "image_source": "El Món",
+    "others": []
+   },
+   {
+    "title": "Barcelona pulveriza su récord histórico de calor en diciembre en plena noche de Navidad: más de 20 grados",
+    "summary": "El Observatorio Fabra marcó 22,6 grados a las 22:24 horas, el registro más alto en un mes de diciembre en los últimos 113 años",
+    "source": "Metrópoli Abierta",
+    "link": "https://metropoliabierta.elespanol.com/vivir-en-barcelona/20261226/barcelona-pulveriza-record-historico-calor-diciembre-plena-noche-navidad-grados/1003742823517_0.html",
+    "why": "Elegimos Metrópoli Abierta porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "covered_by": 1,
+    "date": "2026-12-26T11:04:33+01:00",
+    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/557634.jpg?p=w:1706/h:960&h=kr6m6YDn",
+    "image_source": "Metrópoli Abierta",
     "others": []
    },
    {
@@ -1503,54 +1713,6 @@
     "image": "https://img.beteve.cat/wp-content/uploads/2026/12/vaga-repartidors-Nadal-2026-12-25.jpg",
     "image_source": "Betevé",
     "others": []
-   },
-   {
-    "title": "Cientos de jóvenes se reúnen por sexto año consecutivo en el botellón de Mandri para celebrar la Navidad",
-    "summary": "La convocatoria espontánea del 2021 ha ido ganando cuerpo y presencia y este año el Ayuntamiento ha instalado aseos portátiles, al tiempo que la Guardia Urbana ha cortado el tráfico",
-    "source": "La Vanguardia Barcelona",
-    "link": "https://www.lavanguardia.com/local/barcelona/20261225/11717041/cientos-jovenes-reunen-sexto-ano-consecutivo-botellon-mandri-celebrar-navidad.html",
-    "why": "Elegimos La Vanguardia Barcelona porque ofrece un resumen más completo, incluye datos concretos, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T22:04:01+01:00",
-    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/25/6b2eda0d2106d.r_d.2913-2787-876.jpeg",
-    "image_source": "La Vanguardia Barcelona",
-    "others": []
-   },
-   {
-    "title": "La última noche de Diamond, el teckel de 17 años que salió de urgencias con paracetamol: el Colegio de Veterinarios archiva el caso pese a las dudas de su dueña",
-    "summary": "El Col·legi Oficial de Veterinaris de Barcelona (COVB) descarta mala praxis en la UAB, pero la dueña del perro mantiene las discrepancias en los informes y denuncia que ningún colegio veterinario aporte guías para mascotas ancianas",
-    "source": "Metrópoli Abierta",
-    "link": "https://metropoliabierta.elespanol.com/el-pulso-de-la-ciudad/20261226/ultima-noche-diamond-teckel-anos-salio-urgencias-paracetamol-colegio-veterinarios-archiva-caso-pese-dudas-duena/1003742819278_0.html",
-    "why": "Elegimos Metrópoli Abierta porque ofrece un resumen más completo, incluye datos concretos.",
-    "covered_by": 1,
-    "date": "2026-12-26T06:00:00+01:00",
-    "image": "https://a2.elespanol.com/k/imgp/cms/asociados/581305.png?p=w:1706/h:960&h=2_XulDFz",
-    "image_source": "Metrópoli Abierta",
-    "others": []
-   },
-   {
-    "title": "Els dinars de Nadal poden provocar tensió i angoixa a les persones amb trastorns alimentaris",
-    "summary": "(ACN) Els àpats de Nadal poden convertir-se en un moment especialment difícil per a les persones que pateixen un trastorn de la conducta alimentària (TCA). Les trobades familiars, les taules abundants i els comentaris sobre el menjar o el cos poden generar angoixa, por i malestar en unes dates que socialment s’associen a la celebració. […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/societat/dinars-nadal-provocar-tensio-angoixa-persones-trastorns-alimentaris/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-25T16:37:57+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2026/12/trastorn-conducta-alimentaria-nadal-2026-12-25.jpg",
-    "image_source": "Betevé",
-    "others": []
-   },
-   {
-    "title": "Catakrac",
-    "summary": "El Catakrac es vesteix de Nadal amb un programa especial ple d’alegria, amor i molta màgia! La Cata i el Krac pujaran a la cadira a recitar poemes, cantarem nadales, parlarem de pessebres i dels Reis d’Orient i descobrirem un munt de sorpreses! I no hi faltareu vosaltres, els nens i nenes que ens heu […]",
-    "source": "Betevé",
-    "link": "https://beteve.cat/catakrac/catakrac/",
-    "why": "Elegimos Betevé porque ofrece un resumen más completo.",
-    "covered_by": 1,
-    "date": "2026-12-26T08:00:00+00:00",
-    "image": "https://img.beteve.cat/wp-content/uploads/2017/04/betevé-print-horitzontal-02.jpg",
-    "image_source": "Betevé",
-    "others": []
    }
   ],
   "maresme": [
@@ -1567,27 +1729,15 @@
     "others": []
    },
    {
-    "title": "La Policia Local i els Mossos intensifiquen els patrullatges conjunts a Tordera per Nadal",
-    "summary": "La Policia Local de Tordera ha activat un dispositiu especial de seguretat per prevenir robatoris i furts als establiments comercials del municipi durant les festes de Nadal. La iniciativa, emmarcada en la campanya Comerç Segur, compta amb la col·laboració dels Mossos d’Esquadra i busca donar resposta a l’increment de l’activitat comercial propi d’aquestes dates. El […] L'entrada La Policia Local…",
-    "source": "marina360",
-    "link": "https://marina360.cat/la-policia-local-i-els-mossos-intensifiquen-els-patrullatges-conjunts-a-tordera-per-nadal/",
-    "why": "Elegimos marina360 porque ofrece un resumen más completo, tiene un titular claro y sobrio.",
-    "covered_by": 1,
-    "date": "2026-12-24T09:00:00+00:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
     "title": "CreuBlanca crece un 15% por el Hospital del Maresme",
-    "summary": "CreuBlanca crece un 15% por el Hospital del Maresme La Vanguardia",
-    "source": "La Vanguardia",
-    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOF9zMGNkcmt6NEt2LTc5WVVZbFBaOGl6aGpfa1FFTzNzZHBIc2V1cXlpNER5OC0wVF8wRW4yNGlEU2VCUk5KZU5SMnZYaFN3TTUxeGpBbm9QRDBVZjNjQlRua3AxWEhIVkxELXVFSTVMdzl4T1RJSGtfS0R6X3FPbTZuczJoLWdKZldheVVzUmxCRjd3S01ZcjlfVdIBoAFBVV95cUxNWVE3Ylg5MVdOMzVCTF9CLWdGRk5kWmt4cTdXS3A5djRnLTltMDBhZlIzT0pJeE5wemdqZGg4aVhkMHBjSlFTaG9NYWxJNzRlMVNuVWxEQkJoNGxUd0p4NWRlS0ZtS3JHZW1RY3JxNUlZWjBQWC1MbjZQRHBkSjNJN0pPTUVVb1BwZjZKd0E3bnRYM2VMTGdtZ3QwTmNORXlJ?oc=5",
-    "why": "Elegimos La Vanguardia porque incluye datos concretos, tiene un titular claro y sobrio.",
+    "summary": "La compañía familiar alcanza los 55 millones de ventas",
+    "source": "La Vanguardia Maresme",
+    "link": "https://www.lavanguardia.com/dinero/20261225/11716687/creublanca-crece-15-hospital-maresme.html",
+    "why": "Elegimos La Vanguardia Maresme porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
-    "date": "2026-12-25T05:00:00+00:00",
-    "image": null,
-    "image_source": null,
+    "date": "2026-12-25T06:00:00+01:00",
+    "image": "https://www.lavanguardia.com/files/og_thumbnail/files/fp/uploads/2026/12/24/6b2d321ac8195.r_d.2176-1450-1031.jpeg",
+    "image_source": "La Vanguardia Maresme",
     "others": []
    }
   ],
@@ -1602,18 +1752,6 @@
     "date": "2026-12-24T19:23:29+01:00",
     "image": "https://capgros.elnacional.cat/uploads/s1/15/61/70/4/la-escuela-angela-bransuela-de-mataro_2_311x311.jpeg",
     "image_source": "Capgròs",
-    "others": []
-   },
-   {
-    "title": "Aida Soriano, impulsora de la 1ª Mitja de Mataró contra el Abuso Sexual Infantil 2027: \"Soy superviviente de abuso sexual infantil y a través del 'running' es como he podido empezar a reconectar con mi cuerpo\"",
-    "summary": "Aida Soriano, impulsora de la 1ª Mitja de Mataró contra el Abuso Sexual Infantil 2027: \"Soy superviviente de abuso sexual infantil y a través del 'running' es como he podido empezar a reconectar con mi cuerpo\" Mundo Deportivo",
-    "source": "Mundo Deportivo",
-    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNdnk5YWZLVnBXVUtkc2pzSVk3YTJvVlBlaThPVkg1RDlEWHFLZ1N6Nm5vZ1pMR3dmMktFcVl6U0g4MXBjY09RWGZJdTFHcG9mTXY5amVSaV9FcWlZMEJ1X0JxU05KM2VfWmZ6UE41VjVIT3luWVdSd0U2X1NnTHBUNWhBby13eTgtR2ZmVExnVldRT3d0NFZYcm5yRDZnbFdHZUhYbFY4Q09YMzk2bmNlcVA0cGtJak9IUU10bWFjZFJFYlNielBXLU1lYlo2SGdSS1RVdkpWTdIB5AFBVV95cUxQNHZsRnA2UnVYWXFOUWsxU2cwTF9TbXVwSFU3ZTAzS2loZUplNUszVHh5RjNGdWpIOExEY1JONUx5cndibXdOaHJDdElRajdobkRPbkFGSGVrTWFjQ1ZmVHhVZzc4aW5rUEpqY0VUNHVKWGF4Mm9nSVV2Sl9WakdVeFBZaFdRM09wZW1QRGk2dzR6SDViMG1ma2h4VmhUVFlTWW1DQ0FkcFpmWVZXUnZTQ0doUzFRREd3WXlTVGVGdURjM3BlS0N5bnNlOFg0bmFpMXJQbFFqSW9DdEwtR1RYeHVxbGI?oc=5",
-    "why": "Elegimos Mundo Deportivo porque ofrece un resumen más completo, incluye datos concretos.",
-    "covered_by": 1,
-    "date": "2026-12-24T09:55:54+00:00",
-    "image": null,
-    "image_source": null,
     "others": []
    }
   ],
@@ -1638,18 +1776,6 @@
     "why": "Elegimos boletinbien.com porque incluye datos concretos, tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-24T09:55:59+00:00",
-    "image": null,
-    "image_source": null,
-    "others": []
-   },
-   {
-    "title": "Pessebre Vivent",
-    "summary": "Lloc: Als jardinets del voltant de l'Església",
-    "source": "Ajuntament de Sant Vicenç de Montalt",
-    "link": "http://www.svmontalt.cat/document.php?id=24636",
-    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque fue la versión mejor valorada según nuestros criterios.",
-    "covered_by": 1,
-    "date": "2026-12-25T19:00:00+01:00",
     "image": null,
     "image_source": null,
     "others": []
@@ -1702,6 +1828,18 @@
     "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque tiene un titular claro y sobrio.",
     "covered_by": 1,
     "date": "2026-12-22T00:00:00+01:00",
+    "image": null,
+    "image_source": null,
+    "others": []
+   },
+   {
+    "title": "Pessebre Vivent",
+    "summary": "Lloc: Als jardinets del voltant de l'Església",
+    "source": "Ajuntament de Sant Vicenç de Montalt",
+    "link": "http://www.svmontalt.cat/document.php?id=24636",
+    "why": "Elegimos Ajuntament de Sant Vicenç de Montalt porque fue la versión mejor valorada según nuestros criterios.",
+    "covered_by": 1,
+    "date": "2026-12-25T19:00:00+01:00",
     "image": null,
     "image_source": null,
     "others": []
